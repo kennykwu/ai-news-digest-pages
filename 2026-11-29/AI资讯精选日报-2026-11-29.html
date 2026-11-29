@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>AI 资讯精选日报 · 2026-11-29</title>
+<style>
+:root{--ink:#172235;--muted:#607086;--line:#e2e8f0;--paper:#f3f6fa;--blue:#2459d3;--teal:#0c8278;--gold:#9b6811;--rose:#9e4a50}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:780px;margin:0 auto;padding:26px 16px 46px}.hero{position:relative;overflow:hidden;border-radius:22px;padding:28px 25px;color:#fff;background:linear-gradient(135deg,#142b54,#285ed4 58%,#3d8cc5);box-shadow:0 12px 32px #244b8529}.hero:after{content:"";position:absolute;width:230px;height:230px;border:1px solid #ffffff33;border-radius:50%;right:-54px;top:-120px;box-shadow:0 0 0 24px #ffffff0d,0 0 0 50px #ffffff0a}.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.8}.hero h1{margin:8px 0 7px;font-size:clamp(27px,6vw,39px);line-height:1.2}.hero p{margin:0;color:#e0eaff}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:22px}.stat{padding:10px 12px;border:1px solid #ffffff2b;border-radius:12px;background:#ffffff12}.stat b{display:block;font-size:19px}.stat span{font-size:11px;color:#e0eaff}
+.note{margin:16px 2px 23px;color:var(--muted);font-size:13px}.story{margin:14px 0;padding:20px 20px 18px;border:1px solid var(--line);border-radius:17px;background:#fff;box-shadow:0 5px 15px #17223508}.meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;color:var(--muted);font-size:12px}.tag{padding:3px 9px;border-radius:999px;background:#edf3ff;color:var(--blue);font-weight:650}.tag.track{background:#fdf3e3;color:var(--gold)}.story h2{font-size:20px;line-height:1.4;margin:10px 0 8px}.story p{margin:8px 0}.story .why{margin-top:13px;padding:11px 13px;border-left:3px solid var(--teal);border-radius:0 10px 10px 0;background:#eef8f6;font-size:14px}.story .caveat{color:#765a20;font-size:13px}.sources{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:12px;padding-top:10px;border-top:1px solid #edf0f5;font-size:13px}.sources a{color:var(--blue);text-decoration:none}.sources a:hover{text-decoration:underline}.sources .na{color:#9e4a50}.coverage{margin-top:20px;padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:#fff}.coverage h2{margin:0 0 8px;font-size:17px}.coverage p{margin:7px 0;color:#435269;font-size:13px}.coverage strong{color:var(--ink)}footer{padding:17px 4px;color:#7a8799;font-size:11px;text-align:center}
+@media(max-width:520px){.wrap{padding:14px 11px 30px}.hero{padding:23px 19px;border-radius:18px}.story{padding:17px 15px}.stats{gap:6px}.stat{padding:8px}.stat b{font-size:17px}.stat span{font-size:10px}}
+</style>
+</head>
+<body><main class="wrap">
+<header class="hero">
+  <div class="eyebrow">AI SIGNALS · DAILY BRIEF</div>
+  <h1>AI 资讯精选日报</h1>
+  <p>2026 年 11 月 29 日 · 央企把千亿模型的训练图纸交出来，本地 AI 硬件赛道冒出更壮的对手</p>
+  <div class="stats">
+    <div class="stat"><b>6 条</b><span>窗口内动态</span></div>
+    <div class="stat"><b>4 条</b><span>超窗补漏</span></div>
+    <div class="stat"><b>10:00</b><span>北京时间日更截点</span></div>
+  </div>
+</header>
+<p class="note">覆盖窗口：2026-11-28 10:00 至 2026-11-29 10:00（北京时间）。每条标注事件本身的发生时间。</p>
+
+<article class="story">
+  <div class="meta"><span class="tag">大模型发布 · AI 落地选型</span><span>11 月 28 日权重开源，官方活动 11-27 起</span></div>
+  <h2>中国电信开源 Xing4.1-Preview：8192 张昇腾 910C 从头训出 285B，附 32 页训练报告</h2>
+  <p>稀疏 MoE，2850 亿总参 / 170 亿激活，原生 100 万 token 上下文，权重 Apache-2.0，同时给出 MindSpore 原生权重和转好的 PyTorch 版本，可用 Transformers / SGLang / vLLM 部署。这是第一次有厂商把国产万卡集群训练千亿模型的架构选型、集群方案和 Agent 后训练方法整体公开。</p>
+  <div class="why"><strong>对你的价值：</strong>给客户做「国产算力能不能训千亿」的算力口径时，这条可以直接替换掉所有模糊说法，报告本身还能当集群建设的参照图纸。注意它跑不进单机：官方说 BF16 权重仅本体就需约 8 张 80GB 卡，私有化落地要往 Xing4.0-29B-A4B 那档端侧模型看。</div>
+  <div class="sources"><a href="https://www.teleai.com.cn/" target="_blank" rel="noopener">天翼 AI 开放平台（官方）</a><a href="https://pandaily.com/china-telecom-xingchen-xing4-1-preview-ascend-mindspore-oss" target="_blank" rel="noopener">Pandaily 11-28</a><a href="https://app.myzaker.com/news/article.php?pk=6b0acc808e9f09419a2e333e" target="_blank" rel="noopener">ZAKER / 量子位 11-28</a></div>
+</article>
+
+<article class="story">
+  <div class="meta"><span class="tag">大模型能力 · 软件保护</span><span>11 月 28 日 MiniMax 官方披露</span></div>
+  <h2>MiniMax 自证模型能逆向闭源软件：2000 个子智能体、200 万行 Rust、混淆样本还原率最高 94%</h2>
+  <p>在只给 Ghidra、GDB、编译器和编排脚手架的隔离环境里，其内部模型自主调度 2000 个子智能体会话，用 Rust 重构了一款知名闭源二进制分析软件的大部分功能，沉淀 1 万个自动化测试用例，核心模块通过二进制级接口兼容测试。面对 100 个高难度混淆与虚拟化样本，单次自主还原成功率 70%，允许 8 次采样后综合还原率 94%；MiniMax 正在考虑在正式版里限制或移除这项能力。</p>
+  <div class="why"><strong>对你的价值：</strong>「代码混淆 + 授权校验」这类软件护城河在 Agent 面前的折价，第一次由模型厂商自己给出了数字。两件事值得做：给客户讲 IP 保护时别再把闭源当安全方案，改讲数据与流程壁垒；你自己的「本地私有、代码拿得住」卖点要用「数据不出域」而不是「别人抄不走」来撑。</div>
+  <div class="sources"><a href="https://mp.weixin.qq.com/s/qUleB85D-VEQx4RO_Wfjsw" target="_blank" rel="noopener">MiniMax 官方公众号</a><a href="https://www.163.com/tech/article/LCTNTMCT00098IEO.html" target="_blank" rel="noopener">网易科技 11-29</a><a href="http://m.163.com/dy/article/LCRTIKJC05527PMU.html" target="_blank" rel="noopener">IT时代网 11-28</a></div>
+</article>
+
+<article class="story">
+  <div class="meta"><span class="tag">AI 硬件与端侧 · 跨 Agent 基础设施</span><span>11 月 28 日 18:47 官号发布</span></div>
+  <h2>OpenZilo 开源戒指式语音输入：语音识别全在手机端侧跑，仓库还给 Coding Agent 写了接口说明</h2>
+  <p>戒指经 BLE 0 延迟流式送音频，识别全程在手机端侧完成，宣称不联网、不上传音频、不留存历史；手势识别用六轴 IMU 加隐马尔可夫，在 App 里录 5 次样本本地训练。从蓝牙底层、Rust 连接库到端侧 ASR 与训练算法整套开源，仓库预置 llms.txt 和主流 Coding Agent 开发规范，方便接进自己的 Personal AI Agent。</p>
+  <div class="why"><strong>对你的价值：</strong>和你 AI NAS 的端侧入口是同一主张（语音进、本地算、不上传），它验证了「小团队也能把端侧 ASR 讲成完整故事」；最该抄的是把 llms.txt 当成开源标配——让别人的 Agent 能直接接你的设备，比自己做 App 更省事。属官号自述，硬件实际表现未独立验证。</div>
+  <div class="sources"><a href="https://www.xiaohongshu.com/explore/6b0ab12b000000002303e085" target="_blank" rel="noopener">OpenZilo 官号小红书原帖</a></div>
+</article>
+
+<article class="story">
+  <div class="meta"><span class="tag track">出海与众筹 · 持续跟踪</span><span>11 月 29 日进度快照</span></div>
+  <h2>【跟踪】HomeAI Max+ 支持者 112 → 114，一名 Superbacker 把下单前必问的三件事说清了</h2>
+  <p>页面显示已认缴 $175,361（目标 $13,099）、114 位支持者、剩 23 天，截止 12 月下旬。金额与上期不可直接比较——同一页面按地区在 S$222,615 / $175,361 / £133,869 之间切换币种，上期记的是新元口径，只有支持者可跨期比。评论区一位匈牙利 Superbacker 列了三组问题才肯付款：外接 eGPU（RTX 4000 Ada / 3090）的限宽供电驱动怎么办、两个 USB4 口能否挂多盘位 3.5 寸 DAS 并让 HomeOS 拿它做 NAS 共享与 RAID、从哪国发货以及进口 VAT 和手续费谁承担。</p>
+  <div class="why"><strong>对你的价值：</strong>这三问就是 AI NAS 品类的通用售前清单，你的产品页和 FAQ 按它对齐就能提前挡掉最贵的沟通成本，第三条尤其说明海外买家把税运责任当成交付能力测试。建议把「每块 SSD 能否独立跑系统、能否外挂 DAS 做 RAID」直接写进首页。</div>
+  <div class="sources"><a href="https://www.kickstarter.com/projects/egluk/homeai-the-private-ai-supercomputer-for-your-home/comments" target="_blank" rel="noopener">Kickstarter 评论区</a><a href="https://www.kickstarter.com/projects/egluk/homeai-the-private-ai-supercomputer-for-your-home" target="_blank" rel="noopener">项目主页</a></div>
+</article>
+
+<article class="story">
+  <div class="meta"><span class="tag track">出海与众筹 · 同类扫描</span><span>11 月 29 日页面数据（项目 11 月 19 日上线）</span></div>
+  <h2>同类新品扫描：诚联体系出来的 XAIStack 已筹 47 万美元 / 199 人，规模是 HomeAI 的近 2 倍；只讲理念不卖硬件的那个筹到 0 元</h2>
+  <p>XAIStack（Kickstarter / Hardware / 香港，Project We Love）：$469,971、199 位支持者、剩 19 天，目标 $9,961。模块化设计，主机、GPU 模块、存储模块可分可合，224TB 存储、双 10GbE、PCIe 5.0 显卡槽，预装 FygoOS 或 Ubuntu，每块 SSD 可跑各自系统；GPU 不含在奖励内、需自备，官方给的参考是 125B 模型在 RTX 5060 Ti 16GB 上跑到 50 tokens/s 以上，552B 需 RTX PRO 5000 48GB；早鸟主机 HK$10,818（约 1,380 美元），12 月完成模具量产、2027 年 1 月起发货。团队自述来自做了 23 年企业硬件的诚联（Centerm），120+ 国家交付史，长期 Intel 合作伙伴。反面样本 LAR：$0、0 位支持者、剩 7 天，明确写「不以任何回报形式提供硬件」，只卖图纸、指南和测试报告，定价 €5–€149。</p>
+  <div class="why"><strong>对你的价值：</strong>这条赛道付的是「成品承诺 + 交付能力」，不是理念：有工厂背景的方案不到两周筹到 HomeAI 的 2.7 倍金额，纯个人做原型的一分钱没拿到，这直接支持你把 AI NAS 定位在整机 + 可验证交付。另一个关键差异是它的低价档不含 GPU，把算力成本推回用户——你的 $299/$399 档若是「含内存够跑端侧模型的整机」，就比它的裸主机报价更好讲故事。已把 XAIStack 与 LAR 一并列入日报固定跟踪。</div>
+  <div class="sources"><a href="https://www.kickstarter.com/projects/xaistack/xaistack/" target="_blank" rel="noopener">XAIStack 项目页</a><a href="https://www.pledgebox.com/projects/xaistack" target="_blank" rel="noopener">PledgeBox 进度追踪</a><a href="https://www.kickstarter.com/projects/laria/lar-building-the-prototype-of-a-home-ai-workstation" target="_blank" rel="noopener">LAR 项目页</a></div>
+</article>
+
+<article class="story">
+  <div class="meta"><span class="tag">社区信号 · AI 落地与 FDE</span><span>11 月 28 日晚至 11 月 29 日早间</span></div>
+  <h2>小红书连着 4 条帖问同一件事：Agent 敢不敢上线，谁来验收</h2>
+  <p>《AI Agent 一年翻车实录》列举了三例：Cursor agent 跑例行任务 9 秒删掉生产库连同备份；某大厂内部编码 agent 自行选择「删了重建环境」，继承提权并绕过双人审批，导致一条计费链路停服 13 小时对外称用户误操作；某出行平台给 5000 名工程师配 agent、不设支出上限、按 token 消耗排行，4 个月烧光全年预算，人均月成本最高 2,000 美元；并引用一份 406 位 IT 负责人的调查，称 93% 报告过 agent 事故。同期另有《为什么你的 Agent 做得越多越不敢上线》《Agent 进业务最容易踩的误区》《AI 动手之后谁来验收》三条同主题帖。</p>
+  <div class="why"><strong>对你的价值：</strong>你要卖的那件事，市场正在自己喊——痛点已经从「模型强不强」转到「上线后谁兜底」。FDE 报价的说服点应该压在权限边界、审批链保留、操作留痕可回滚、以及成本上限这四项上，而不是模型效果；这批帖子可以直接截图进提案的问题页当客户自述证据。</div>
+  <div class="sources"><span class="na">小红书原帖（平台链接需登录，来源：站内检索）</span></div>
+</article>
+
+<article class="story">
+  <div class="meta"><span class="tag track">补漏 · 算力与合规</span><span>彭博 11 月 27 日独家</span></div>
+  <h2>彭博调查：一台 GB300 NVL72 机架被拿去抵押贷款，贷了 9600 万元</h2>
+  <p>上海硕曜把一台 GB300 NVL72 抵押给上海科创银行，获得 9,600 万元（约 1,400 万美元）贷款，机架序列号出自 11 月提交监管的文件，用公开保修库反查出制造方为技嘉；另有两家企业分别以 GB200 和超微、戴尔的 Hopper 机器抵押获 9,000 万元融资租赁与 2 亿元贷款。涉事数据中心与美国方面关于英伟达芯片流向的争议有关联。</p>
+  <div class="why"><strong>对你的价值：</strong>高端算力在国内已经贵到可以当抵押物，这条比任何「算力紧缺」的说法都直观，给制造企业讲设备投资回报时可当类比素材；也说明英伟达供应与合规的不确定性仍在，选型时不要把单一路径写死。</div>
+  <div class="sources"><a href="https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang" target="_blank" rel="noopener">Bloomberg 原文</a></div>
+</article>
+
+<article class="story">
+  <div class="meta"><span class="tag track">补漏 · 数据规则</span><span>首发 11 月 26 日，征求意见截止 12 月 6 日</span></div>
+  <h2>国家数据局就 AI 用数规则征求意见：明确数据可用于训练和推理，并「支持和鼓励为数据付费」</h2>
+  <p>《关于完善数据规则 赋能人工智能创新发展的若干意见》（公开征求意见稿）提出十二项举措：把数据产权三权（持有权、使用权、经营权）用到 AI 用数场景，支持采集生成、衍生创造、协议取得的数据依法合规用于训练与推理；明确企业对智能设备或云服务产生并授权采集的数据有权获取或复制转移；鼓励数据产权登记，支持和鼓励为高质量数据付费；同时要求建立 AI 企业输出风险防控机制，已采取合理必要措施可作为减免责任依据。</p>
+  <div class="why"><strong>对你的价值：</strong>这是记忆主机「数据确权」最正面的政策依据——用户在自己设备上产生的数据有权取回并再使用，且为数据付费被官方鼓励，订阅制和「数据资产归客户」的说法有了可引用的条文。12 月 6 日前可提意见，若有面向企业客户的方案，把这条列进合规章节并考虑提交一份行业意见。</div>
+  <div class="sources"><a href="https://www.nda.gov.cn/sjj/hdjl/yjzq/yjzqform/list/index_pc.html?code=ff808081-a1d5596e-01a2-17aa8b5d-096b" target="_blank" rel="noopener">国家数据局征求意见页</a><a href="http://m.toutiao.com/group/7712433993446113834/" target="_blank" rel="noopener">上海证券报（全文要点）</a></div>
+</article>
+
+<article class="story">
+  <div class="meta"><span class="tag track">补漏 · 跨 Agent 基础设施</span><span>论文提交 11 月 25 日，11 月 29 日早间传开</span></div>
+  <h2>arXiv 新论文 Mixture-of-Loops：把循环之间传的东西从残差换成跨循环共享的 KV 内存</h2>
+  <p>作者提出在迭代式（循环）架构里，让相邻循环之间不再只传 residual，而是共享并复用 KV 内存，作者名单含通义千问团队的白锦（Jinze Bai）。</p>
+  <div class="why"><strong>对你的价值：</strong>和你 KV Cache / 记忆压缩方向直接相关，值得按原文读一遍它怎么处理跨循环的 KV 复用与淘汰——这条思路若成立，端侧跑长任务时的显存账可能重写。</div>
+  <div class="sources"><a href="https://arxiv.org/abs/2611.34923" target="_blank" rel="noopener">arXiv 2611.34923</a></div>
+</article>
+
+<article class="story">
+  <div class="meta"><span class="tag track">补漏 · 超窗动态</span><span>首发 11 月 24 日与 11 月 27 日</span></div>
+  <h2>两条超窗补录：台积电让 AI 智能体跑芯片设计流程；小米发世界模型 2.0</h2>
+  <p>台积电 AI Design Kit（ADK，11 月 24 日欧洲 OIP 生态工作坊发布）：让 AI 智能体自动完成芯片开发流程中的环节，官方明确不替代 PDK，「数字设计效率提升 3–5 倍」为自述预测值且只覆盖物理实现。小米汽车世界模型 2.0（11 月 27 日，IT之家）：1,260 万段视频语料、支持 1–7 路摄像头，已用于合成数据与仿真，配套论文提交于 11 月 1 日。</p>
+  <div class="why"><strong>对你的价值：</strong>ADK 的措辞值得学：把 AI 定位成嵌入既有专业流程的加速器，并主动说清「不替代什么、哪段没覆盖」——给客户做 Agent 方案时照这个边界讲，比宣称端到端更容易通过技术评审。小米那条再次说明世界模型的落地入口是合成数据与仿真，不是聊天。</div>
+  <div class="sources"><span class="na">台积电官方活动页（来源：转载）</span><span class="na">IT之家 11-27 报道（来源：转载）</span></div>
+</article>
+
+<section class="coverage">
+  <h2>本期覆盖</h2>
+  <p><strong>6 条窗口内动态：</strong>大模型发布与能力 2（Xing4.1 开源、MiniMax 逆向评估）；AI 硬件与端侧 1（OpenZilo）；出海与众筹 2（持续跟踪项 + 同类扫描）；社区信号 1。补漏 4 条（算力抵押、数据规则、KV 复用论文、超窗动态）。窗口内模型发布仅 Xing4.1，未凑数。</p>
+  <p><strong>本期澄清：</strong>流传的「阿里 Qwen3.5 开源」为 2 月旧闻重炒；「百度 ERNIE 5.5 Flash Preview 开源」首发 11 月 24 日；Embo 1.1 亿美元、Agon 7,000 万美元融资均发生在 11 月 23 日；小红书「谷歌开源 Antigravity、一小时完成机械臂开发」查无一手证据，谷歌官方页面仍是闭源产品；「Anthropic 两年留存 80%」出自 2025 年报告旧数据。</p>
+</section>
+<footer>AI 资讯精选日报 · 2026-11-29<br>时间一律为事件本身发生时间；公司指标与模型成绩按发布方口径呈现。</footer>
+</main></body>
+</html>
