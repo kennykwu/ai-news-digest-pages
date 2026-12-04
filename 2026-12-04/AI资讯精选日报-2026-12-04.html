@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>AI 资讯精选日报 · 2026-12-04</title>
+<style>
+:root{--ink:#172235;--muted:#607086;--line:#e2e8f0;--paper:#f3f6fa;--blue:#2459d3;--teal:#0c8278;--gold:#9b6811;--rose:#9e4a50}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:780px;margin:0 auto;padding:26px 16px 46px}.hero{position:relative;overflow:hidden;border-radius:22px;padding:28px 25px;color:#fff;background:linear-gradient(135deg,#142b54,#285ed4 58%,#3d8cc5);box-shadow:0 12px 32px #244b8529}.hero:after{content:"";position:absolute;width:230px;height:230px;border:1px solid #ffffff33;border-radius:50%;right:-54px;top:-120px;box-shadow:0 0 0 24px #ffffff0d,0 0 0 50px #ffffff0a}.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.8}.hero h1{margin:8px 0 7px;font-size:clamp(27px,6vw,39px);line-height:1.2}.hero p{margin:0;color:#e0eaff}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:22px}.stat{padding:10px 12px;border:1px solid #ffffff2b;border-radius:12px;background:#ffffff12}.stat b{display:block;font-size:19px}.stat span{font-size:11px;color:#e0eaff}
+.note{margin:16px 2px 23px;color:var(--muted);font-size:13px}.story{margin:14px 0;padding:20px 20px 18px;border:1px solid var(--line);border-radius:17px;background:#fff;box-shadow:0 5px 15px #17223508}.meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;color:var(--muted);font-size:12px}.tag{padding:3px 9px;border-radius:999px;background:#edf3ff;color:var(--blue);font-weight:650}.tag.track{background:#fdf3e3;color:var(--gold)}.story h2{font-size:20px;line-height:1.4;margin:10px 0 8px}.story p{margin:8px 0}.story .why{margin-top:13px;padding:11px 13px;border-left:3px solid var(--teal);border-radius:0 10px 10px 0;background:#eef8f6;font-size:14px}.story .caveat{color:#765a20;font-size:13px}.sources{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:12px;padding-top:10px;border-top:1px solid #edf0f5;font-size:13px}.sources a{color:var(--blue);text-decoration:none}.sources a:hover{text-decoration:underline}.sources .na{color:#9e4a50}.coverage{margin-top:20px;padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:#fff}.coverage h2{margin:0 0 8px;font-size:17px}.coverage p{margin:7px 0;color:#435269;font-size:13px}.coverage strong{color:var(--ink)}footer{padding:17px 4px;color:#7a8799;font-size:11px;text-align:center}
+@media(max-width:520px){.wrap{padding:14px 11px 30px}.hero{padding:23px 19px;border-radius:18px}.story{padding:17px 15px}.stats{gap:6px}.stat{padding:8px}.stat b{font-size:17px}.stat span{font-size:10px}}
+</style>
+</head>
+<body><main class="wrap">
+<header class="hero">
+  <div class="eyebrow">AI SIGNALS · DAILY BRIEF</div>
+  <h1>AI 资讯精选日报</h1>
+  <p>2026 年 12 月 4 日 · MiniMax 把模型的长记忆挪到硬盘上跑，Anthropic 的 Claude 第一次能搬进客户自己的机房</p>
+  <div class="stats">
+    <div class="stat"><b>7 条</b><span>今日资讯</span></div>
+    <div class="stat"><b>3 项</b><span>硬件众筹跟踪</span></div>
+    <div class="stat"><b>4 条</b><span>误传已排除</span></div>
+  </div>
+</header>
+<p class="note">按与你的相关度排序，每条标事件本身的发生时间。</p>
+
+<article class="story">
+  <div class="meta"><span class="tag">大模型发布</span><span>12 月 3 日晚发布，12 月 4 日港股跟涨</span></div>
+  <h2>MiniMax 发布 2.74 万亿参数的 M4，把一部分模型记忆放进硬盘跑</h2>
+  <p>模型总参数 2.74 万亿，每写一个字只动用其中 660 亿，支持 100 万 token 的长上下文。两个细节跟你的方向直接相关。第一，它用了第二代稀疏注意力技术 MSA2，把 KV Cache——也就是模型为了记住前文而暂存的工作缓存——的一部分挪到固态硬盘上存放，这样超长上下文不必全靠昂贵的显存撑着。第二，官方披露它在华为昇腾 950DT 芯片上的输出速度和延迟，好过一部分跑在英伟达 GB300 上的更小尺寸开放模型。它同时公开了 78 页技术报告，宣布在自有的编程产品里首发，并承诺通过安全评测后开放模型权重。12 月 4 日早盘，MiniMax 港股股价涨超 44%，智谱涨超 16%。小红书当晚的讨论集中在参数对比和额度上，一条 100 赞的笔记算出激活比例从上一代的 5.37% 压到 2.41%，另一条热帖在抱怨 API 额度烧得太快。</p>
+  <div class="why"><strong>对你的价值：</strong>头部模型厂商第一次把存储层当成推理架构的一部分来设计，这是你这条主线最硬的官方背书：硬盘不再只是放文件的地方，而是模型能不能记住长期上下文的部件。给客户讲本地部署时可以直接用两句话——省显存靠硬盘、国产芯片也能跑出可用速度。这条也顺手回答了「为什么要买一台大内存大硬盘的本地机器」：因为模型厂自己就是这么优化的。</div>
+  <div class="sources"><a href="http://m.toutiao.com/group/7715073131706155583/" target="_blank" rel="noopener">IT之家 12-03</a><a href="https://awtmt.com/articles/3787314" target="_blank" rel="noopener">华尔街见闻 12-04</a><a href="http://www.chinanews.com.cn/cj/2026/12-04/10742522.shtml" target="_blank" rel="noopener">中国新闻网 12-04</a><a href="https://www.xiaohongshu.com/explore/6b118a910000000004018c5f" target="_blank" rel="noopener">小红书社区讨论</a></div>
+</article>
+
+<article class="story">
+  <div class="meta"><span class="tag">AI 落地与企业选型</span><span>12 月 2 日（美国时间）在 AWS re:Invent 宣布</span></div>
+  <h2>Anthropic 和 AWS 让 Claude 整套搬进客户自己的机房，数据不用出门</h2>
+  <p>AWS 在拉斯维加斯的用户大会上宣布了这个方案：由 AWS 把芯片、服务器和运维团队一起装进客户自己的数据中心，客户只出机房和电力，模型跑在这套设备里，进去的文件和出来的答案都不离开这栋楼。芯片可选 AWS 自研的 Trainium，也可以选英伟达的。同一批开放的还有亚马逊云平台上的托管 Agent 服务，让企业直接把 Claude 的智能体跑在自己的账号里。这是闭源前沿模型第一次以这种整套进驻的方式对外发售。</p>
+  <div class="why"><strong>对你的价值：</strong>过去强监管行业想要私有化部署，只有一道单选题——要数据不出门就只能用开源模型。现在闭源厂商亲自把模型搬进客户机房，说明「本地 + 可审计」这个赛道被巨头验证了，同时也意味着你要跟云厂抢同一批客户。给客户的话术可以换成这一句：连 Anthropic 都在往你自己的机房里搬模型。这条也支持你的判断——企业客户不是不想本地部署，而是没人给他们做「开箱即用」的那一层。</div>
+  <div class="sources"><a href="https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents" target="_blank" rel="noopener">AWS 官方新闻稿</a><a href="https://techcrunch.com/2026-12-02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/" target="_blank" rel="noopener">TechCrunch 12-02</a><a href="https://finance.sina.com.cn/wm/2026-12-01/doc-inkascna9937361.shtml" target="_blank" rel="noopener">云头条 12-01（来源：转载）</a></div>
+</article>
+
+<article class="story">
+  <div class="meta"><span class="tag">AI 落地与企业选型</span><span>声明发布于 12 月 2 日，中文报道集中在 12 月 3 日</span></div>
+  <h2>八家美国科技巨头联名催全网更换加密算法，起因是 AI 找到了破解思路</h2>
+  <p>亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI、甲骨文八家公司发了联合声明，支持美国政府的指引：各机构尽快改用后量子密码标准，也就是一整套连量子计算机也算不出来的新算法。此前美国国家安全局单独发公告说，多家 AI 企业披露了近期的研究发现，对现在广泛使用的部分加密系统构成重大威胁，国家安全系统要立即迁移；它和另外两个机构的另一份声明口径略软，称这些进展还不构成迫在眉睫的大范围威胁。市场当天反应剧烈：比特币 12 月 3 日从约 58,866 美元最低跌到 50,732 美元，跌幅约 13.8%，是 2024 年 8 月以来的最低价。12 月 4 日 A 股的量子与信息安全板块继续大面积涨停。小红书上转发最多的一条笔记（122 赞）逐句拆了前 Go 语言密码学负责人的分析：被官方清单点名的是 256 位椭圆曲线那一类算法，RSA 没被点名，而这类曲线正撑着网页加密连接、远程登录和软件签名。</p>
+  <div class="why"><strong>对你的价值：</strong>这条动的是你产品卖点的地基。AI NAS 讲的是「数据不出门」，但如果门上的锁本身要换，客户下一个问题就是「我存了五年的东西还算安全吗」。建议两件事进方案：一是迁移期新旧算法一起用的兼容设计，二是把「客户有哪些数据要存十年、今天用什么算法加密」加进进场诊断清单，这条问句本身就是一次销售。对做加密记忆同步链路的你，这也是一个可以把「抗量子」写成产品话术的窗口期。</div>
+  <div class="sources"><a href="http://www.xinhuanet.com/20261203/a15fc16cab974dc6bd338b5ee5984ecc/c.html" target="_blank" rel="noopener">新华社 12-03</a><a href="http://m.toutiao.com/group/7715023371829854762/" target="_blank" rel="noopener">澎湃新闻 12-03</a><a href="http://m.toutiao.com/group/7715265626272547382/" target="_blank" rel="noopener">财联社 12-04</a><a href="https://www.xiaohongshu.com/explore/6b11492d000000000f0321f3" target="_blank" rel="noopener">小红书解读笔记</a></div>
+</article>
+
+<article class="story">
+  <div class="meta"><span class="tag">AI 硬件与端侧设备</span><span>12 月 1 日发布</span></div>
+  <h2>威联通出了台 16 盘位的 NAS，把「本地 AI」直接写进产品定位</h2>
+  <p>型号 QAI-16700，配置是 12 核 AMD 锐龙 9 7900 处理器、12 个机械硬盘位加 4 个企业级固态盘位、750 瓦电源。官方给的卖点是它可以直接插英伟达 RTX PRO 6000 这类专业显卡，一台机器同时当网络存储、虚拟机平台和本地大模型主机用，系统层面还做了双系统保护，防止存储盘被系统更新拖坏。</p>
+  <div class="why"><strong>对你的价值：</strong>传统 NAS 大厂正式把 AI 当成主卖点，说明这个需求不再是你的单方判断。但它的走法还是老一套：给你一堆盘位和一条显卡槽，装什么软件、怎么让模型稳定跑，都留给用户自己动手。这恰好是你的位置——开箱即用、有人长期维护。中间这个价位带的竞争密度在往上走，值得把它的盘位、显卡兼容清单和你的目标配置做一张对照表。</div>
+  <div class="sources"><a href="https://www.qnap.com/zh-tw/product/qai-16700" target="_blank" rel="noopener">威联通官方产品页</a><a href="https://finance.sina.com.cn/tech/digi/2026-12-01/doc-inkarnqa7424736.shtml" target="_blank" rel="noopener">IT之家 12-01（来源：转载）</a><a href="https://www.gdm.or.jp/pressrelease/2026/1202/662873" target="_blank" rel="noopener">日媒报道 12-02</a></div>
+</article>
+
+<article class="story">
+  <div class="meta"><span class="tag track">出海与众筹 · 持续跟踪</span><span>页面数据为 12 月 4 日显示</span></div>
+  <h2>两台跑得最快的本地 AI 主机，五天里各自只多了三个人</h2>
+  <p>HomeAI Max+ 页面显示认缴 185,785 美元、118 人支持，还剩 18 天，12 月 22 日截止；上一期是 115 人。另一台 XAIStack 显示 478,345 美元、203 人支持，12 月 18 日截止，11 月 29 日那次核到的是 199 人；它这次多了一个 Kickstarter 的「Project We Love」推荐标。同类扫描里出现一个新项目：意大利的 Presence，350 人认缴 77,341 欧元，卖点是装在你自己电脑里长期常驻、记得住事情的 AI，只卖软件不卖机器，12 月 3 日刚发过一条功能更新。</p>
+  <div class="why"><strong>对你的价值：</strong>两台头部机器五天合计只涨 7 个人，再一次说明这个品类的钱不是靠众筹起量来的。Presence 反过来给了一个正面信号：愿意为「本地、常驻、有记忆」掏钱的人确实存在，而且一批就有 350 个，不需要先买一台新机器。这条值得你认真看一眼：先出纯软件版本做入口、硬件当进阶选配，可能是比先做机器更快的验证路径。下一步值得做的是读它的评论区，看这 350 个人到底在为哪件事付钱。</div>
+  <div class="sources"><a href="https://www.kickstarter.com/projects/egluk/homeai-the-private-ai-supercomputer-for-your-home" target="_blank" rel="noopener">HomeAI Max+ 项目页</a><a href="https://www.kickstarter.com/projects/xaistack/xaistack" target="_blank" rel="noopener">XAIStack 项目页</a><a href="https://www.kickstarter.com/projects/reccomnetwork/blacknode-presence" target="_blank" rel="noopener">Presence 项目页</a></div>
+</article>
+
+<article class="story">
+  <div class="meta"><span class="tag">竞品与融资</span><span>12 月 3 日美股收盘</span></div>
+  <h2>Anthropic 股价创上市新高，六个交易日从低点涨回四成多</h2>
+  <p>Anthropic 在纳斯达克的代码是 ANT。12 月 3 日收盘 121.04 美元，单日上涨 8.28%，总市值 1.584 万亿美元。这个价格冲过了 11 月 19 日上市首日开盘几分钟里创下的 115.10 美元高点。按 11 月 25 日的盘中低点 73.85 美元算起，六个交易日累计涨逾 47%，市值回升超过 5,000 亿美元。主要推手是指数纳入：市场预计 12 月 11 日公布纳斯达克 100 的年度成分调整、12 月 18 日生效，跟着指数买的基金届时需要买入约 127 亿美元。12 月 4 日早盘，美股的半导体、量子计算和网络安全板块同步走强。小红书上 12 月 4 日早上已经有笔记在转这条消息，但互动量还停在个位数。</p>
+  <div class="why"><strong>对你的价值：</strong>接着上一期看，同一个季度里一家融资遇阻、一家市值创新高，AI 的钱现在只往看得到利润的那一家走。企业客户的采购部门也在读这套数字，明年签合同会多问一句「这家供应商能不能活到合同结束」，这对轻资产、能自负盈亏的小团队是顺风。两个节点继续盯：12 月 15 日前后的新一批解禁股上市流通，12 月 18 日的指数生效日。</div>
+  <div class="sources"><a href="http://m.toutiao.com/group/7715244407426941466/" target="_blank" rel="noopener">财联社 12-04</a><a href="http://news.qq.com/rain/a/20261204A05R2500" target="_blank" rel="noopener">上海证券报 12-04</a><a href="https://www.marketbeat.com/instant-alerts/price-anthropic-pbc-nasdaq-ant-stock-jumps-4-heres-why-2026-12-01/" target="_blank" rel="noopener">MarketBeat 12-01</a></div>
+</article>
+
+<article class="story">
+  <div class="meta"><span class="tag">AI 落地与企业选型</span><span>报告 12 月 1 日发布</span></div>
+  <h2>企业 AI 调查：近 95% 的公司用过了，但近一半还停在少数人自己试</h2>
+  <p>前程无忧 12 月 1 日发布《2026 企业 AI 应用概况调查》，回收 604 份企业样本。完全没用过 AI 的企业只剩 5.13%。但用得浅：40.56% 停在「少数员工自己找工具试试」，23.18% 做到了部分部门常态化使用。分企业规模看，中小企业有 47.61% 还在这个浅水区，大企业是 24.73%。效果自评里，10.1% 说明显超预期，24.5% 说基本达到预期，6.62% 说低于预期，另有 29.8% 表示自己还在探索阶段。</p>
+  <div class="why"><strong>对你的价值：</strong>这是给 FDE 生意最干净的一页开场数据。障碍早就不是「要不要用 AI」，而是「用了，但没人把它接进岗位流程」。5.13% 和 40.56% 这两个数字放在一起就是你的开场句：客户已经付了工具的钱，缺的是把工具变成每天的活。而中小企业的 47.61% 就是你目标客群的规模比例，比讲任何趋势都直接。</div>
+  <div class="sources"><a href="http://m.toutiao.com/group/7714302427805024777/" target="_blank" rel="noopener">财联社 12-01</a><a href="https://news.sina.com.cn/o/2026-12-01/doc-inkarnqh9717887.shtml" target="_blank" rel="noopener">新京报 12-01</a><a href="https://wap.stockstar.com/detail/IG2026120300013704" target="_blank" rel="noopener">证券之星 12-03（来源：转载）</a></div>
+</article>
+
+<section class="coverage">
+  <h2>顺带澄清</h2>
+  <p>本期查掉 4 条看着像新闻、其实站不住的内容。「阿里千问 2.4 万亿参数旗舰 12 月 3 日开源」只出现在一篇社区文章里，阿里云官方新闻稿把这一代 Max 模型记在 2026 年 8 月，模型合集里 11 月上线的是 27B 和 Flash-Next 两款。「跨 Agent 记忆新工具 Memex 上线」是 12 月 4 日一个资讯聚合站点的条目，它最早在 11 月 5 日就发过社区帖，本期没有实质进展。「Anthropic 收购 Bun」是 2025 年 12 月 3 日的旧消息，被日历翻了出来。「印度 Soket AI 获 2,700 万美元并开源 26B 模型」是 12 月 1 日的消息，与你的方向没有直接关系。另需说明：绿联 AI NAS 的众筹已在 4 月结束，Tiiny AI Pocket Lab 承诺的交付仍未见确认到货，两者只在品类体量和交付风险上做参照。</p>
+</section>
+<footer>AI 资讯精选日报 · 2026-12-04<br>时间一律为事件本身发生时间；公司指标与价格按发布方口径呈现。</footer>
+</main></body>
+</html>
