@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>AI 资讯精选日报 · 2026-12-06</title>
+<style>
+:root{--ink:#172235;--muted:#607086;--line:#e2e8f0;--paper:#f3f6fa;--blue:#2459d3;--teal:#0c8278;--gold:#9b6811;--rose:#9e4a50}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:780px;margin:0 auto;padding:26px 16px 46px}.hero{position:relative;overflow:hidden;border-radius:22px;padding:28px 25px;color:#fff;background:linear-gradient(135deg,#142b54,#285ed4 58%,#3d8cc5);box-shadow:0 12px 32px #244b8529}.hero:after{content:"";position:absolute;width:230px;height:230px;border:1px solid #ffffff33;border-radius:50%;right:-54px;top:-120px;box-shadow:0 0 0 24px #ffffff0d,0 0 0 50px #ffffff0a}.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.8}.hero h1{margin:8px 0 7px;font-size:clamp(27px,6vw,39px);line-height:1.2}.hero p{margin:0;color:#e0eaff}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:22px}.stat{padding:10px 12px;border:1px solid #ffffff2b;border-radius:12px;background:#ffffff12}.stat b{display:block;font-size:19px}.stat span{font-size:11px;color:#e0eaff}
+.note{margin:16px 2px 23px;color:var(--muted);font-size:13px}.story{margin:14px 0;padding:20px 20px 18px;border:1px solid var(--line);border-radius:17px;background:#fff;box-shadow:0 5px 15px #17223508}.meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;color:var(--muted);font-size:12px}.tag{padding:3px 9px;border-radius:999px;background:#edf3ff;color:var(--blue);font-weight:650}.tag.track{background:#fdf3e3;color:var(--gold)}.story h2{font-size:20px;line-height:1.4;margin:10px 0 8px}.story p{margin:8px 0}.story .why{margin-top:13px;padding:11px 13px;border-left:3px solid var(--teal);border-radius:0 10px 10px 0;background:#eef8f6;font-size:14px}.story .caveat{color:#765a20;font-size:13px}.sources{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:12px;padding-top:10px;border-top:1px solid #edf0f5;font-size:13px}.sources a{color:var(--blue);text-decoration:none}.sources a:hover{text-decoration:underline}.sources .na{color:#9e4a50}.coverage{margin-top:20px;padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:#fff}.coverage h2{margin:0 0 8px;font-size:17px}.coverage p{margin:7px 0;color:#435269;font-size:13px}.coverage strong{color:var(--ink)}footer{padding:17px 4px;color:#7a8799;font-size:11px;text-align:center}
+@media(max-width:520px){.wrap{padding:14px 11px 30px}.hero{padding:23px 19px;border-radius:18px}.story{padding:17px 15px}.stats{gap:6px}.stat{padding:8px}.stat b{font-size:17px}.stat span{font-size:10px}}
+</style>
+</head>
+<body><main class="wrap">
+<header class="hero">
+  <div class="eyebrow">AI SIGNALS · DAILY BRIEF</div>
+  <h1>AI 资讯精选日报</h1>
+  <p>2026 年 12 月 6 日 · Anthropic 与 OpenAI 官方承认 AI 发现了互联网加密的弱点，竞品 XAIStack 旗舰 X1 Pro 挂牌定价</p>
+  <div class="stats">
+    <div class="stat"><b>4</b><span>今日资讯</span></div>
+    <div class="stat"><b>4</b><span>固定跟踪项</span></div>
+    <div class="stat"><b>3</b><span>顺带澄清</span></div>
+  </div>
+</header>
+<p class="note">条目按与你（AI NAS 产品、企业 AI 落地 FDE、跨 Agent 记忆方向）的相关度排序。每日统计为约 24 小时内的新事件。</p>
+
+<section class="story">
+  <div class="meta"><span class="tag">AI 安全 · 加密</span><span>12 月 5 日（官方页未注明时刻）</span></div>
+  <h2>Anthropic 与 OpenAI 联合声明：测试未发布模型时，两家各自发现了保护互联网的加密弱点</h2>
+  <p>两家公司 12 月 5 日发布少见的联合声明，原文说：在测试未发布的模型时，Anthropic 和 OpenAI 的研究人员分别发现了保护互联网的部分加密手段存在弱点；弱点在底层数学里，一直存在；不影响 NIST 的后量子加密标准，对公众不构成即时威胁。此前 12 月 2 日美国政府的公告已引用这一发现。两家把自家系统的迁移时间从「数年后」提前到 2027 年上半年，关键系统更早，但不公布发现方法和模型时间线。</p>
+  <p class="caveat">大白话：现在网站防窃听靠一道数学锁，AI 帮人找到了这道锁的通用钥匙孔。锁还没被撬开，但造锁的人自己先开始换锁了。</p>
+  <div class="why">关联：AI NAS 的卖点是「数据放回家里、自己加密」。公网传输那层依赖的正是这类数学锁，本地存储那层用的是另一类锁（AES），暂时不在这次波及范围。对手 Replit 昨天已给全站换成混合加密——你的同步链路和备份加密方案，值得照这个节奏排一次后量子迁移评估。</div>
+  <div class="sources"><a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank">Anthropic 官方声明</a><a href="https://x.com/fchollet/status/2129285542634570186" target="_blank">Chollet 背景帖</a></div>
+</section>
+
+<section class="story">
+  <div class="meta"><span class="tag">AI 安全 · 加密</span><span>12 月 6 日 02:43</span></div>
+  <h2>《Agentic AI》作者、前 Meta 研究院 Chollet 断言：256 位及以下的椭圆曲线加密应一律视为不安全</h2>
+  <p>François Chollet 凌晨发帖，给上面的联合声明做技术注脚：ECC（一种广泛使用的数学锁）已被攻破或削弱，256 位及以下的都应视为不安全、可被破解，而且只需「相当合理」的算力，攻击已从理论可行变为实际可行。他还补充：对高价值目标这绝对切实有效。这条帖子已有 13.2 万人看过、1,226 个赞。</p>
+  <div class="why">关联：这句话把「换锁」的时间表从行业共识推到具体门槛——256 位。你的设备端默认加密套件、TLS 证书链和配对流程里凡是走 ECC-256 的地方，都进入了该换的倒计时。「数据不出门、少暴露公钥加密面」的本地优先架构，反而是这轮冲击里最稳的卖点。</div>
+  <div class="sources"><a href="https://x.com/fchollet/status/2129285542634570186" target="_blank">X 原帖</a></div>
+</section>
+
+<section class="story">
+  <div class="meta"><span class="tag">AI 工具 · Agent</span><span>12 月 6 日 08:00</span></div>
+  <h2>Advent of Claude Day 5：Artifacts 学会了自己调用 Claude，网页不再只是展示品</h2>
+  <p>Anthropic 开发者 Ado Kukic 的圣诞系列第五天：Claude 生成的 Artifact（对话里直接产出的可交互网页）现在可以在页面内部再调用 Claude 本身。你说要一个游戏、一个家教或一个教练，生成的页面会边用边答，随你输入的内容调整。用户完全不用碰 API Key，页面也不需要自己托管。页面自己的逻辑（记分、回合状态）存在代码里，需要动脑的对话部分现场交给 Claude。</p>
+  <div class="why">关联：「产物自带模型调用」是很轻的 Agent 搭建块：不配密钥、不管服务器就能发一个会对话的小工具。DS Bot 面板和 AI NAS 的互动内容原型可以直接借这个形态试。</div>
+  <div class="sources"><a href="https://x.com/adocomplete/status/2129365260142551501" target="_blank">X 原帖</a></div>
+</section>
+
+<section class="story">
+  <div class="meta"><span class="tag">社区观察 · 国内 NAS 圈</span><span>12 月 5 日—12 月 6 日</span></div>
+  <h2>小红书 24 小时：厂商把 AI 塞进系统更新，新硬件板子评论区第一个问题永远是多少钱</h2>
+  <p>「AI NAS」关键词 12 月 5—6 日有 20 多条相关笔记，值得看四类。厂商侧：CWNAS 官方账号发布 0.3.7 更新，「备份中心上线、AI 功能升级」成了版本说明的头条。硬件侧：畅网微控首发 Ultra 7 356H 八盘位 ITX NAS 主板，板载 90 TOPS 算力、双万兆、USB4、PCIe 5.0，20 赞 11 条评论，最高赞的反馈是「4200 米，再见了」「要有 358H 就好了」——算力板子的兴趣真实，价格一出口就劝退一半。内容侧：biingo 发「你的 NAS 也能在线审片了」（12 赞 15 藏），Sigurd 连发两条（Harborleaf 给 AI 挂网盘、让 AI 合并 WebDAV 冲突文件）。概念侧：有笔记直接写「为什么未来的 AI 算力要搬回家里」。</p>
+  <div class="why">关联：供给侧（90 TOPS 主板）和需求侧（AI 管服务器、AI 审片的内容）在同时升温，但用户对新硬件的第一反应全是价格。你的 AI NAS 定价故事要先把「比一块高端主板加一台电脑便宜」讲清楚。</div>
+  <div class="sources"><a href="https://www.xiaohongshu.com/explore/6b13cd93000000000d006676?xsec_token=ABG98DYOuxmemPjYe-chjiCgRTUjP7bGEwgp5Vm54On0Y=" target="_blank">畅网主板帖（评论区）</a><a href="https://www.xiaohongshu.com/explore/6b13b8cd000000000d005911?xsec_token=ABG98DYOuxmemPjYe-chjiCq3U8UJTTkE2g7QKMzd_32U=" target="_blank">CWNAS 0.3.7</a><a href="https://www.xiaohongshu.com/explore/6b13f341000000000c00e7e0?xsec_token=ABG98DYOuxmemPjYe-chjiCvGaJm7p5Bb2r7Nv1HO9HDo=" target="_blank">NAS 在线审片</a><a href="https://www.xiaohongshu.com/explore/6b13c3b70000000026011f24?xsec_token=ABG98DYOuxmemPjYe-chjiCoBXdkNJq5R0sfeb3V-ZLNs=" target="_blank">Harborleaf</a><a href="https://www.xiaohongshu.com/explore/6b14b69d000000001600aae9?xsec_token=ABeZTMIjM8dCsFyCL0ap_iHZTvlqv6VZXZU6TgE7luKJg=" target="_blank">WebDAV 冲突合并</a><a href="https://www.xiaohongshu.com/explore/6b137d310000000016009f6c?xsec_token=ABG98DYOuxmemPjYe-chjiCsE43zxwziYDeJyySj375vs=" target="_blank">AI 算力搬回家</a></div>
+</section>
+
+<section class="story">
+  <div class="meta"><span class="tag">众筹 · 自有锚点</span><span class="tag track">固定跟踪</span><span>12 月 6 日页面快照</span></div>
+  <h2>XAIStack：X1 Pro 档位正式上线，主机约 1,281 美元起，支持人数两天持平</h2>
+  <p>昨天还被媒体「爆料」的 X1 Pro，今天直接出现在 XAIStack 的 Kickstarter 回报列表里：超级早鸟 X1 Pro 主机 HK$10,033（约合 1,281 美元），早鸟 HK$10,818，模块套装 HK$12,543，顶配 Premier 套装 HK$22,349 至 23,448。官网首页同步换成 X1 Pro 宣传页：224TB 存储、128GB 内存、PCIe 5.0 显卡槽、双万兆、双 USB4。项目主体页面显示 202 位支持者、与昨天持平，剩 12 天，截止 12 月 18 日（美东）。今日页面以港币显示认缴，约合 47.7 万美元。</p>
+  <div class="why">关联：竞品把「工作站+NAS 二合一」从传闻做成了明码标价，1,281 美元是这条混合路线的第一个真实锚点价格。接下来盯它的 X1 Pro 档实际成交数和交付时间承诺。</div>
+  <div class="sources"><a href="https://www.kickstarter.com/projects/xaistack/xaistack" target="_blank">XAIStack 众筹页</a><a href="https://hello.xaistack.hk" target="_blank">XAIStack 官网</a></div>
+</section>
+
+<section class="story">
+  <div class="meta"><span class="tag">众筹 · 自有锚点</span><span class="tag track">固定跟踪</span><span>12 月 6 日页面快照</span></div>
+  <h2>HomeAI Max+：119 人，比昨天多 1 个，剩 16 天</h2>
+  <p>Kickstarter 页面今日显示 119 位支持者（昨天 118 位），页面以英镑计价显示认缴 144,353 英镑，按页面折算约合 18.8 万美元，剩 16 天，截止 12 月 22 日（美东）。项目更新仍停在 11 月 23 日的「已达标」公告。</p>
+  <div class="why">关联：日增 0 到 1 人的自然流速依旧，倒计时最后一周如果没站外投放，大概率还是横盘收官。</div>
+  <div class="sources"><a href="https://www.kickstarter.com/projects/egluk/homeai-the-private-ai-supercomputer-for-your-home" target="_blank">HomeAI Max+ 众筹页</a></div>
+</section>
+
+<section class="story">
+  <div class="meta"><span class="tag">众筹 · 对标</span><span class="tag track">固定跟踪</span><span>12 月 6 日页面快照</span></div>
+  <h2>Presence：收官后进入周更交付，昨天连发两个 Beta 更新</h2>
+  <p>页面数据显示 Presence（Blacknode）已于 7 月 9 日众筹成功收官：350 人、77,341 欧元（约合 8.8 万美元），此前把它按「在售众筹」跟踪的口径本期起更正。12 月 5 日项目连发两条更新：Windows 版 Studio Mesh Beta 0.1.1，以及几个小时后的 Studio Mesh 0.1.2 & Runtime 0.6.49。</p>
+  <div class="why">关联：这家「常驻本地的软件型个人 AI」从卖硬件转成纯软件路线后，收官 5 个月还在按周迭代——对 AI NAS 来说，它的对手不是销量，是交付节奏；它的用户留存值得每月回看一次。</div>
+  <div class="sources"><a href="https://www.kickstarter.com/projects/reccomnetwork/blacknode-presence" target="_blank">Presence 众筹页</a></div>
+</section>
+
+<section class="story">
+  <div class="meta"><span class="tag">众筹 · 新锚点</span><span class="tag track">固定跟踪</span><span>12 月 6 日页面快照</span></div>
+  <h2>LAR：今晚收官，仍是 0 人支持</h2>
+  <p>「把家用电脑变成 AI 工作站」的 LAR 原型项目，目标 13,538 美元、全有或全无，快照时剩最后 14 小时，支持人数依然是 0。明天快照若仍为 0，这个项目正式流拍。</p>
+  <div class="why">关联：又一个「硬件故事、零预热、直接上线」的失败样本。它和 HomeAI 的差距不在价格，在开跑前有没有攒下候选用户。</div>
+  <div class="sources"><a href="https://www.kickstarter.com/projects/laria/lar-building-the-prototype-of-a-home-ai-workstation" target="_blank">LAR 众筹页</a></div>
+</section>
+
+<section class="coverage">
+  <h2>顺带澄清</h2>
+  <p><strong>英伟达延迟申报 10-Q</strong>：12 月 5 日上午（早于本期统计起点）已入昨日日报，今日不重复收录。</p>
+  <p><strong>「XAIStack 支持者连续流失」不属实</strong>：12 月 4 日 203 人、5 日 202 人、6 日 202 人，页面认缴金额的下降是汇率折算与个别订单调整，人数没有连续下滑。</p>
+  <p><strong>「Qwen4 发布」传闻</strong>：本期检索未出现任何一手来源，不收录。</p>
+</section>
+
+<footer>AI 资讯精选日报 · 2026-12-06 · 由 Kenny 的 Agent 团队整理</footer>
+</main></body>
+</html>
