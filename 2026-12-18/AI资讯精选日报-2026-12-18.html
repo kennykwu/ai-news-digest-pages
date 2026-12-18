@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 资讯精选日报 · 2026-12-18</title>
+<style>
+:root{--ink:#172235;--sub:#55657a;--line:#e3e8f0;--bg:#f5f7fb;--card:#fff;--gold:#C9A85C;--accent:#2563eb;--tagbg:#eef3fc;--ok:#15803d;--warn:#b45309;--neg:#dc2626}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.78;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:0 16px 32px}
+.hero{background:linear-gradient(135deg,#131e31 0%,#1f3252 55%,#275394 100%);color:#fff;border-radius:0 0 20px 20px;padding:30px 26px 26px;margin:0 -16px 8px;box-shadow:0 8px 24px rgba(19,30,49,.14)}
+.brand-row{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.logo-box{width:42px;height:42px;border-radius:11px;background:rgba(255,255,255,.1);border:1px solid rgba(201,168,92,.45);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.brand-meta .date{font-size:12.5px;letter-spacing:1.6px;color:var(--gold);font-weight:600}
+.brand-meta h1{font-size:24px;line-height:1.3;margin-top:2px;font-weight:700}
+.hero-sub{font-size:13.5px;color:#d6e1f2;margin-bottom:18px;line-height:1.65}
+.stats{display:flex;gap:12px}
+.stat{flex:1;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:12px 10px;text-align:center}
+.stat b{display:block;font-size:26px;color:var(--gold);line-height:1.2}
+.stat span{font-size:12.5px;color:#cbd7e8;margin-top:2px;display:block}
+.hero-dirs{margin-top:14px;font-size:12.5px;color:#b8c7de;line-height:1.6}
+.section-title{font-size:17px;font-weight:700;margin:28px 0 14px;padding-left:11px;border-left:4px solid var(--gold);display:flex;align-items:center;gap:8px;color:var(--ink)}
+.viz-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:16px;box-shadow:0 1px 3px rgba(23,34,53,.04)}
+.viz-card h3{font-size:14.5px;margin-bottom:12px;color:var(--ink);font-weight:600}
+.bar{display:flex;align-items:center;gap:10px;margin-bottom:9px;font-size:13px}
+.bar:last-child{margin-bottom:0}
+.bar .lb{width:130px;color:var(--sub);text-align:right;flex-shrink:0;font-size:12.5px}
+.bar .tr{flex:1;background:#edf1f7;border-radius:6px;height:18px;overflow:hidden}
+.bar .fl{height:18px;border-radius:6px;background:linear-gradient(90deg,#2563eb,#3b82f6)}
+.bar .fl.gold{background:linear-gradient(90deg,#b8923f,#d4b26a)}
+.bar .fl.pos{background:linear-gradient(90deg,#16a34a,#22c55e)}
+.bar .fl.neg{background:linear-gradient(90deg,#dc2626,#ef4444)}
+.bar .fl.zero{background:#b8c4d6}
+.bar .vv{width:82px;font-weight:700;flex-shrink:0;font-size:12.5px;color:var(--ink)}
+.story{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:14px;box-shadow:0 1px 3px rgba(23,34,53,.04)}
+.story-head{display:flex;align-items:flex-start;gap:10px;margin-bottom:8px}
+.story-num{display:inline-flex;align-items:center;justify-content:center;min-width:24px;height:24px;border-radius:7px;background:#172235;color:var(--gold);font-size:12px;font-weight:700;margin-top:2px;flex-shrink:0}
+.story h2{font-size:16.5px;line-height:1.45;font-weight:700;color:var(--ink)}
+.meta{font-size:12.5px;color:var(--sub);margin-bottom:10px;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.tag{display:inline-block;background:var(--tagbg);color:var(--accent);border-radius:6px;padding:1px 8px;font-size:12px;font-weight:600}
+.tag.track{background:#fbf3e3;color:#8a6d2f}
+.story p.fact{font-size:14.5px;color:#243247;margin-bottom:10px}
+.story p.why{font-size:14px;color:#374963;margin-bottom:10px;background:#f8fafc;padding:8px 12px;border-radius:8px}
+.triad{background:#f3f7ff;border-left:3px solid var(--accent);border-radius:0 10px 10px 0;padding:10px 13px;margin:10px 0 11px;font-size:13.5px;color:#274472}
+.triad div{margin-bottom:5px}
+.triad div:last-child{margin-bottom:0}
+.triad b{color:#172235}
+.rel{background:#fdf9ef;border-left:3px solid var(--gold);border-radius:0 10px 10px 0;padding:10px 13px;margin:10px 0 11px;font-size:13.5px;color:#54421b}
+.src{font-size:12.5px;color:var(--sub);word-break:break-all;padding-top:6px;border-top:1px dashed #e6ebf2}
+.src a{color:var(--accent);text-decoration:none}
+.src a:hover{text-decoration:underline}
+.clarify{background:#fffdf5;border:1px solid #efe4c8;border-radius:14px;padding:16px 20px;font-size:14px;color:#5a4a22;line-height:1.75}
+.clarify li{margin-left:18px;margin-bottom:6px}
+.clarify li:last-child{margin-bottom:0}
+footer{text-align:center;color:#8493a8;font-size:12px;padding:24px 0 8px}
+@media (max-width:560px){
+  .hero{padding:24px 18px 22px}
+  .brand-meta h1{font-size:21px}
+  .story{padding:15px 15px}
+  .bar .lb{width:96px;font-size:12px}
+  .bar .vv{width:68px;font-size:12px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="hero">
+  <div class="brand-row">
+    <div class="logo-box"><svg width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="AI资讯精选日报LOGO">
+  <rect x="2" y="2" width="24" height="24" rx="6" stroke="#C9A85C" stroke-width="2"/>
+  <path d="M8 19L13.2 8.5H14.8L20 19H17.6L16.4 16.4H11.6L10.4 19H8ZM12.5 14.4H15.5L14 11.1L12.5 14.4Z" fill="#FFFFFF"/>
+  <circle cx="21" cy="7" r="2.2" fill="#C9A85C"/>
+</svg></div>
+    <div class="brand-meta">
+      <div class="date">2026 年 12 月 18 日</div>
+      <h1>AI 资讯精选日报</h1>
+    </div>
+  </div>
+  <p class="hero-sub">Databricks 公开 700 个软件工厂底座 Omnigent 并把「跨 Harness 记忆」列为核心能力；小红书树莓派自搭本地记忆获 109 赞 138 藏，同期从业者坦承 Agent 记忆仍未解决；Arm 联手 Anthropic 推硬件界 MCP；OpenAI 甜甜圈 AI 音箱延期并转攻企业端；PlugMate Pro 两天猛增 20 人，XAIStack 最后 23 小时止跌回升。</p>
+  <div class="stats">
+    <div class="stat"><b>16</b><span>精选资讯条数</span></div>
+    <div class="stat"><b>7</b><span>关注方向</span></div>
+  </div>
+  <p class="hero-dirs">关注方向：AI 落地与企业选型 · 跨 Agent 记忆基础设施 · AI 教育与高校 · 大模型发布与能力 · AI 硬件与端侧 · 出海与海外众筹 · 竞品与融资</p>
+</div>
+
+<div class="section-title">方向分布总览</div>
+<div class="viz-card">
+  <h3>本期 7 大方向条目分布</h3>
+  <div class="bar"><span class="lb">AI 落地与企业选型</span><div class="tr"><div class="fl" style="width:60%"></div></div><span class="vv">3 条</span></div><div class="bar"><span class="lb">跨 Agent 记忆基础设施</span><div class="tr"><div class="fl" style="width:60%"></div></div><span class="vv">3 条</span></div><div class="bar"><span class="lb">AI 教育与高校</span><div class="tr"><div class="fl" style="width:40%"></div></div><span class="vv">2 条</span></div><div class="bar"><span class="lb">大模型发布与能力</span><div class="tr"><div class="fl" style="width:80%"></div></div><span class="vv">4 条</span></div><div class="bar"><span class="lb">AI 硬件与端侧</span><div class="tr"><div class="fl" style="width:60%"></div></div><span class="vv">3 条</span></div><div class="bar"><span class="lb">出海与海外众筹</span><div class="tr"><div class="fl gold" style="width:100%"></div></div><span class="vv">5 项跟踪</span></div><div class="bar"><span class="lb">竞品与融资</span><div class="tr"><div class="fl" style="width:20%"></div></div><span class="vv">1 条</span></div>
+</div>
+
+<div class="section-title">今日精选（按与你的相关度排序）</div>
+<div class="story">
+  <div class="story-head"><span class="story-num">01</span><h2>Databricks 公开 700 个 AI 软件工厂底座 Omnigent：主打「跨 Harness 记忆」，单月合并 4.6 万个 PR</h2></div>
+  <p class="meta"><span class="tag">跨 Agent 记忆基础设施</span><span>事件时间：2026-12-17 14:25（Databricks 官方博客）</span></p>
+  <p class="fact">数据巨头 Databricks 公布其内部超大规模工程底座——开源元编排框架 Omnigent：目前驱动超过 700 个自动化软件工厂（涵盖可靠性修复、值班排障与客户支持），上月共合并 46,000 个拉取请求（PR），其中可靠性工厂 10 天合并超 650 个 PR 且 92% 无需人工返工，支持工厂自主解决 58% 升级工单。本次更新的五大核心能力明确把「跨 Harness 记忆（cross-harness memory，让不同开发代理共享同一套历史经验与状态）」与看板、工作流、自动化并列。</p>
+  <p class="why"><b>为什么值得关注：</b>百亿级工程公司亲口把「跨 Harness 记忆」定为规模化运行 700 个 Agent 工厂的核心组件，证明跨工具共享记忆已成为企业级生产刚需。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>直接命中你正在推进的 AI NAS 跨 Agent 记忆中枢、跨宿主同步（DSH/DS Bot/OpenCode/Claude Code）与工程实证路线。</div>
+    <div><b>对你的价值：</b>Databricks 的实战数据（700 工厂、月合 4.6 万 PR、92% 一次过）和「跨 Harness 记忆」官方定名，是给投资人和企业客户解释 AI NAS 长期价值的顶级行业背书。</div>
+    <div><b>建议：</b>让首席科学家Agent 与 AI NAS 架构师Agent 精读 Databricks 这篇 Omnigent 架构文，直接借鉴其「跨 Harness 记忆＋任务看板＋自动修复」的字段与接口设计。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent" target="_blank" rel="noopener">Databricks 官方博客原文</a></div>
+</div><div class="story">
+  <div class="story-head"><span class="story-num">02</span><h2>小红书硬核对照：树莓派自建本地 AI 记忆拿下 109 赞 138 藏，同期从业者坦承「Agent 记忆还没解决」</h2></div>
+  <p class="meta"><span class="tag">跨 Agent 记忆基础设施</span><span>事件时间：2026-12-17 18:22（树莓派）/ 2026-12-18 02:25（未解决反思，小红书）</span></p>
+  <p class="fact">中文一线实操社区同日冒出三条强烈呼应的记忆帖：①博主「树莓派研究所」用几百元树莓派从零搭本地 AI 记忆系统（串联硬件、存储与检索），斩获 109 赞、138 收藏；②从业者 Lewis Liu 发帖《我预测错了：Agent 记忆还没解决》，公开修正先前乐观判断；③博主 Awareness 实操分享《三个 Agent，一份记忆》，探讨多代理共享记忆池。</p>
+  <p class="why"><b>为什么值得关注：</b>一边是极客宁可用树莓派手工折腾本地记忆，一边是一线从业者承认行业还没解透——说明需求真实存在、方案依然碎片化，离「做完了」还差得远。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>几乎就是为你打造的 AI NAS 记忆中枢量身定做的外部市场验证：需求真、门槛高、窗口仍在。</div>
+    <div><b>对你的价值：</b>把「树莓派手工自搭（高折腾）vs 开箱即用跨设备记忆中枢（零折腾）」做成直观对比，能瞬间帮开源社区极客和投资人看清 AI NAS 的切入缝隙。</div>
+    <div><b>建议：</b>重点研究那篇 138 收藏的树莓派本地记忆帖评论区与痛点，把用户最烦的配置步骤全部做成 AI NAS 一键自动化的核心卖点。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://www.xiaohongshu.com/explore/6b23b7eb000000000f02bfe9" target="_blank" rel="noopener">小红书：树莓派构建本地 AI 记忆（109 赞 138 藏）</a> ｜ <a href="https://www.xiaohongshu.com/explore/6b24291700000000130083fd" target="_blank" rel="noopener">小红书：我预测错了，Agent 记忆还没解决</a> ｜ <a href="https://www.xiaohongshu.com/explore/6b23c7e6000000000e000e16" target="_blank" rel="noopener">小红书：三个 Agent，一份记忆</a></div>
+</div><div class="story">
+  <div class="story-head"><span class="story-num">03</span><h2>记忆等于省算力？小红书热议 Meta 三层记忆省 2.3 倍算力、记忆 12 个核心步骤（102 藏）与 Redis Iris 方案</h2></div>
+  <p class="meta"><span class="tag">跨 Agent 记忆基础设施</span><span>事件时间：2026-12-17 18:31–20:58 / 2026-12-18 08:44（小红书）</span></p>
+  <p class="fact">小红书技术圈密集拆解记忆工程落地细节：①博主「Zh」分析 Meta 用三层记忆重构推荐 Agent 节省约 2.3 倍算力（31 赞 54 藏，社区转述口径）；②博主「向量思维」总结 Agent Memory 绕不开的 12 个核心步骤（写入、抽取、召回、更新等，获 55 赞 102 藏）；③另有社区帖分享数据库大厂 Redis Iris 的 Agent 记忆新方案及系统设计取舍。</p>
+  <p class="why"><b>为什么值得关注：</b>「分层记忆直接换算力省钱」给记忆层找到了硬核财务叙事，同时 Redis 等老牌基建厂下场也提示通用记忆底座正在快速商品化。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>直接服务你的 AI NAS 商业定价逻辑（不仅卖隐私，更卖省 Token、省重复沟通）和记忆架构自查。</div>
+    <div><b>对你的价值：</b>对中小企业老板谈 AI NAS 时，除了隐私与主权，「三层记忆减少重复塞上下文、直接省算力账单」是一条更好算 ROI 的硬理由；12 个核心步骤帖也可用来对照检查自家记忆流水线有无漏环。</div>
+    <div><b>建议：</b>让记忆专家Agent 对照「12 个核心步骤」核查 AI NAS 现有写入/更新/遗忘链路，并算一笔「记忆命中帮用户省多少上下文 Token」的演示账。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://www.xiaohongshu.com/explore/6b23ba09000000000d03a220" target="_blank" rel="noopener">小红书：Meta 三层记忆省 2.3 倍算力（54 藏）</a> ｜ <a href="https://www.xiaohongshu.com/explore/6b23c6d00000000012038af5" target="_blank" rel="noopener">小红书：Agent Memory 12 个核心步骤（102 藏）</a> ｜ <a href="https://www.xiaohongshu.com/explore/6b2481ee000000001300b1b3" target="_blank" rel="noopener">小红书：Redis Iris Agent 记忆方案</a></div>
+</div><div class="story">
+  <div class="story-head"><span class="story-num">04</span><h2>OpenAI 甜甜圈 AI 音箱传延期至明年 3–4 月，定价超 300 美元且定位悄悄转向企业市场</h2></div>
+  <p class="meta"><span class="tag">AI 硬件与端侧</span><span>事件时间：2026-12-18 00:53（The Decoder 转引 The Information）</span></p>
+  <p class="fact">据 The Information 披露，OpenAI 研发的甜甜圈造型桌面 AI 硬件音箱受供应链问题影响，最早推迟至 2027 年 3 月甚至 4 月发布。更关键的信号是产品定位生变：这款预计售价超过 300 美元的硬件，正从原本偏消费级的家用桌面设备，重新定位为面向企业办公场景的商用终端。 报道还透露，联合创始人 Greg Brockman 明确要求团队至少纳入一个企业办公用例，以贴合公司向企业级客户倾斜的战略。</p>
+  <p class="why"><b>为什么值得关注：</b>连 OpenAI 这种国民级品牌做 300 美元以上独立 AI 硬件，也不得不向付费意愿更清晰的企业办公场景收缩。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>直接关系你的 AI NAS 硬件商业化路径判断与海外硬件初创辅导。</div>
+    <div><b>对你的价值：</b>又一次用巨头实战印证了你 12-08 拍板的商业路线有多清醒：高客单独立 AI 硬件单打纯 C 端极难起量，必须先靠「国内小微企业 FDE 现金流＋开源极客口碑」立住，再切硬件众筹。</div>
+    <div><b>建议：</b>把 OpenAI 音箱「300 美元＋转 B 端」作为硬核参照，在 AI NAS 众筹定价和给硬件初创做定位咨询时警惕「纯 C 端高客单陷阱」。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/" target="_blank" rel="noopener">The Decoder 报道（OpenAI AI 音箱延期转 B 端）</a></div>
+</div><div class="story">
+  <div class="story-head"><span class="story-num">05</span><h2>Arm 联手 Anthropic 推出硬件界 MCP：Model Hardware Standard（MHS）统一机器人与工业设备控制接口</h2></div>
+  <p class="meta"><span class="tag">AI 硬件与端侧</span><span>事件时间：2026-12-18 01:41（The Decoder 报道）</span></p>
+  <p class="fact">芯片架构巨头 Arm、Anthropic 与 Janelia 研究院联合宣布将 Model Hardware Standard（MHS，模型硬件标准）扩展至机器人与工业自动化领域。该标准不绑定任何单一模型厂商，目标是让不同品牌的机械臂、传感器与工业硬件对外暴露统一接口，任何 AI Agent 都能直接发现并安全控制异构物理设备。</p>
+  <p class="why"><b>为什么值得关注：</b>软件世界靠 MCP 统一了 Agent 调工具的接口，现在硬件世界也开始推模型无关的统一标准，避免每家硬件各自写一套私有胶水层。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>你同时涉及 AI 硬件顾问、制造型中小企业 FDE 落地与 AI NAS 端侧设备架构。</div>
+    <div><b>对你的价值：</b>对制造业客户和智能硬件初创都是重大风向：未来硬件产品是否支持模型无关的标准控制接口（类似软件的 MCP），会直接决定它能否被无缝接进企业 AI 工作流。</div>
+    <div><b>建议：</b>把 MHS 标准纳入 AI NAS 与端侧硬件技术雷达，并在与制造业客户、硬件初创交流时提醒其提前避免把控制协议锁死在单一模型厂。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/" target="_blank" rel="noopener">The Decoder 报道（Arm 与 Anthropic 推 MHS）</a></div>
+</div><div class="story">
+  <div class="story-head"><span class="story-num">06</span><h2>Claude 桌面端上线系统级语音输入 Quick Write 与全量免费 Claude Sheets：按快捷键就能在任意软件里说话成文</h2></div>
+  <p class="meta"><span class="tag">AI 落地与企业选型</span><span>事件时间：2026-12-18 04:02（Quick Write，The Decoder）/ 2026-12-17（Claude Sheets GA）</span></p>
+  <p class="fact">Anthropic 在桌面效率端连落两子：①Claude 桌面应用（Mac/Windows/Linux）推出 Quick Write 测试版，用户按住快捷键即可在电脑上几乎任何软件或网页里直接说话，AI 自动去口语、顺逻辑并写入光标处，支持免费版到 Ultra 套餐；②Claude Sheets 正式全量开放（含免费用户），对话即可生成带多标签页、公式与动态场景的交互式表格并支持团队协作。</p>
+  <p class="why"><b>为什么值得关注：</b>大模型厂商正把「全局语音输入＋表格建模」这两大高频办公入口直接做成操作系统级随手工具，大幅挤压独立语音转写和轻办公插件的生存空间。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>你在 Mac 驾驶舱高频使用语音输入驱动写作与开发，同时也在打磨个人写作工作台和中小企业办公交付。</div>
+    <div><b>对你的价值：</b>进一步提醒你做个人工作台和写作插件时，不要去卷系统级语音听写这种容易被巨头免费吞掉的通用入口，而要把差异化钉死在「个人长期文风资产＋跨文档记忆中枢」。</div>
+    <div><b>建议：</b>在 Mac 上体验一下 Quick Write 的快捷键触发与口语清洗手感，对照你现有的本地 OpenASR 语音输入流，看哪些顺手细节值得吸收。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/" target="_blank" rel="noopener">The Decoder 报道（Claude Quick Write）</a></div>
+</div><div class="story">
+  <div class="story-head"><span class="story-num">07</span><h2>Anthropic 总结六家企业评测新模型的四条实战法则；Factory 推出自主多智能体研究系统 Autoresearch</h2></div>
+  <p class="meta"><span class="tag">AI 落地与企业选型</span><span>事件时间：2026-12-17（Anthropic 官方博客 &amp; Factory 发布）</span></p>
+  <p class="fact">企业级 Agent 评测与研究编排同步进化：①Anthropic 调研交易公司、对冲基金、咨询与软件企业等六家一线团队，提炼出评测新模型的四条铁律——用真实业务任务建题库、每次换新模型必重测全部思考深度（effort）档位、打分不止看通过率、且要定期反查评测题本身是否失真；②开发平台 Factory 在 Workstreams 中推出 Autoresearch，由总控编排器拆解问题、并行跑假设验证并严格控预算，只保留实证提升的结果。</p>
+  <p class="why"><b>为什么值得关注：</b>行业已经告别「看公开榜单挑模型」，全面进入「拿自家真实工作流做自动化实证评测＋预算受控的多 Agent 并行试错」。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>你团队本身有多模型选型需求，也在用多 Agent 跑调研和 AI NAS 记忆评估。</div>
+    <div><b>对你的价值：</b>「换模型重测全部 effort 档位」「定期反查评测题本身」两条极其落地，能直接避免团队因为盲信旧印象或单一榜单而选错主力模型。</div>
+    <div><b>建议：</b>让行政主管Agent 与绩效专员Agent 把 Anthropic 这四条评测法则吸收到团队换模探针检查清单里。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://aihot.news/items/pvf38dd8yh9rcon0193snydvz" target="_blank" rel="noopener">AIHOT 实录（Anthropic 六家团队四条评测实践）</a> ｜ <a href="https://aihot.news/items/n6v3xarvnu83c2ls1f7fvkutl" target="_blank" rel="noopener">AIHOT 实录（Factory Autoresearch）</a></div>
+</div><div class="story">
+  <div class="story-head"><span class="story-num">08</span><h2>国内 AI 教育一线四信号：国家免费 AI 课分流入门需求，深圳本土热议形态重塑，线下共学与提分需求最抗打</h2></div>
+  <p class="meta"><span class="tag">AI 教育与高校</span><span>事件时间：2026-12-17 13:31–21:53 / 2026-12-18 01:25（小红书）</span></p>
+  <p class="fact">小红书教育线单日呈现四个清晰切面：①「国家免费 AI 课学生入口」获热藏，说明免费官方入门课正在全面覆盖基础科普；②深圳本土博主热议「深圳教育新趋势：人工智能重塑教育形态」；③「用 GPT-6.3 Astra 攻高考数学」实测拿下 58 赞，证明明确结果与提分仍是家长学生最直观的痛点；④「斯坦福 AI Agent 线下共学第一课」落地，验证线下共学比纯录播更有黏性。</p>
+  <p class="why"><b>为什么值得关注：</b>当国家免费课把「AI 概念入门」彻底免费化之后，市场化 AI 讲师和机构唯一能收出溢价的只剩「真项目动手实战」「明确结果交付」和「线下共学陪伴」。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>你扎根深圳、同时服务中小学、职校/高校（深职大、鹏城技师学院）与成人继续教育，这四个信号几乎覆盖你全部教育客群。</div>
+    <div><b>对你的价值：</b>进一步确认你把学校合作做成「每两月出一个真项目 Demo」而非通用工具科普课的绝对正确性，同时也给成人/社会班提供了「小班线下共学营」的产品化灵感。</div>
+    <div><b>建议：</b>面向深圳学校和继续教育机构提案时，主动把课程定位在「承接国家免费通识课之后的进阶真项目实战与线下共学」，避免与免费官方课正面撞车。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://www.xiaohongshu.com/explore/6b23e967000000000a03ec0e" target="_blank" rel="noopener">小红书：国家免费 AI 课学生入口</a> ｜ <a href="https://www.xiaohongshu.com/explore/6b23e101000000000901f64c" target="_blank" rel="noopener">小红书：深圳教育新趋势</a> ｜ <a href="https://www.xiaohongshu.com/explore/6b2373c8000000000d03b57f" target="_blank" rel="noopener">小红书：GPT-6.3 Astra 攻高考数学（58 赞）</a> ｜ <a href="https://www.xiaohongshu.com/explore/6b241afd000000002903e46f" target="_blank" rel="noopener">小红书：斯坦福 AI Agent 共学第一课</a></div>
+</div><div class="story">
+  <div class="story-head"><span class="story-num">09</span><h2>AI 科研与高校双线突破：Anthropic 悬赏 1 亿美元验证 AI 生物猜想；清华学者借 GPT-6.3 Astra 构造椭圆曲线加密理论攻击</h2></div>
+  <p class="meta"><span class="tag">AI 教育与高校</span><span>事件时间：2026-12-18 02:39（Claude Conjectures）/ 2026-12-17 20:47（清华加密研究，The Decoder）</span></p>
+  <p class="fact">AI 深度介入顶尖科研同日爆出三则硬新闻：①Anthropic 启动 Claude Conjectures 项目，数千个智能体从公开基因数据挖出数百条生物学猜想，提供最高 1 亿美元资助（单项最高 12 万美元）请科学家独立实验验证，其中一种新型 DNA 切割酶家族 FRIDGE 两周即获实验证实；②清华大学研究者借助 GPT-6.3 Astra 构造出针对椭圆曲线加密（比特币、网页与通讯软件常用加密底座）的理论攻击路径（目前速度远不足以威胁现实系统，但敲响算法升级警钟）；③AI 还从数字化档案中首次发现了 1593 年莎士比亚最早已知法庭记录。</p>
+  <p class="why"><b>为什么值得关注：</b>前沿科研模式正在从「人想假说、AI 查资料」转向「AI 批量提假说与构造证明、人类科学家负责做实验验证与把关」。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>对你服务高校科研合作、深职大/鹏城技师人才培养以及成人继续教育课程都有极强的视野拉升作用。</div>
+    <div><b>对你的价值：</b>这三则横跨生物、密码学与人文历史的一手实例，极具象地说明「AI 提出候选、人类做实证验证与判断」正是未来所有专业人才的核心分工。</div>
+    <div><b>建议：</b>在高校科研合作洽谈和公开课里，把 Claude Conjectures 的「AI 产猜想＋人做实验验真」作为人机协作新范式的代表案例。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/" target="_blank" rel="noopener">The Decoder（Claude Conjectures 生物猜想）</a> ｜ <a href="https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/" target="_blank" rel="noopener">The Decoder（清华学者借 Astra 研究椭圆曲线加密）</a> ｜ <a href="https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/" target="_blank" rel="noopener">The Decoder（AI 发现 1593 年莎士比亚档案）</a></div>
+</div><div class="story">
+  <div class="story-head"><span class="story-num">10</span><h2>Mistral 联手英伟达开源 Mistral 5 Nano 与 Flash 预览版：单张 Hopper 可跑，对标 DeepSeek、GLM 与 Qwen</h2></div>
+  <p class="meta"><span class="tag">大模型发布与能力</span><span>事件时间：2026-12-17 20:00（Mistral AI 官方公告）</span></p>
+  <p class="fact">欧洲大模型代表 Mistral AI 联合英伟达与 Nemotron 联盟发布新一代开源模型家族 Mistral 5 预览版：其中 Mistral 5 Nano 总参数 95B、每次仅激活 7B，支持百万 token 上下文且单张英伟达 Hopper GPU 即可流畅运行；Mistral 5 Flash 总参数 422B、激活 24B，在 Artificial Analysis 综合榜拿到 40.4 分，官方直接对标 DeepSeek、智谱 GLM 与通义千问最新开源主力。</p>
+  <p class="why"><b>为什么值得关注：</b>欧美开源阵营在英伟达算力与生态加持下重新发力高性价比 MoE（混合专家稀疏激活）路线，直接拉低了私有化部署强模型的硬件门槛。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>你的 AI NAS 与中小企业私有部署需要持续跟踪「低激活参数、强推理能力」的开源模型底座。</div>
+    <div><b>对你的价值：</b>7B 激活＋百万上下文的稀疏架构趋势，说明未来中等显存的本地工作站或主机能跑动的智能上限还在快速抬升，利好 AI NAS 硬件生命周期。</div>
+    <div><b>建议：</b>关注 Mistral 5 Nano 正式开源后的量化体积与本地推理速度，列入 AI NAS 私有模型备选清单。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://mistral.ai/news/mistral-5/" target="_blank" rel="noopener">Mistral AI 官方发布页</a></div>
+</div><div class="story">
+  <div class="story-head"><span class="story-num">11</span><h2>Physical Intelligence 发布具身机器人模型 π1：连续自主操作时长从 39 秒暴增至近 7 分钟</h2></div>
+  <p class="meta"><span class="tag">AI 硬件与端侧</span><span>事件时间：2026-12-17 23:06（The Decoder 报道）</span></p>
+  <p class="fact">明星具身智能公司 Physical Intelligence 发布新机器人基础模型 π1，首次将物理运动轨迹与语言、图像、视频统一联合训练。内部实测显示，π1 能够连续稳定完成长达近 7 分钟的复杂多步骤物理操作任务，而上一代模型仅能维持约 39 秒——连续作业时长跃升超 10 倍。</p>
+  <p class="why"><b>为什么值得关注：</b>具身机器人过去最大的尴尬是「只能做几十秒短视频演示」，跨过 7 分钟连续任务门槛意味着开始逼近真实车间与家政的实用线。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>你同时关注 AI 硬件演进、制造业 FDE 与国内技师学院实训方向（如具身智能实训热点）。</div>
+    <div><b>对你的价值：</b>7 分钟对比 39 秒的量级跃迁是极直观的科普锚点，适合在面向制造企业或高校讲「具身智能离落地还有多远」时用来标定真实进度。</div>
+    <div><b>建议：</b>把「39 秒 → 7 分钟」这组具身任务时长跃升数据收进你的年度 AI 硬件趋势演讲素材库。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/" target="_blank" rel="noopener">The Decoder 报道（Physical Intelligence π1）</a></div>
+</div><div class="story">
+  <div class="story-head"><span class="story-num">12</span><h2>Meta 开放语音到语音模型 Muse Realtime Voice；Thinking Machines Lab 推出 410B 实时交互模型 Inkling Interaction</h2></div>
+  <p class="meta"><span class="tag">大模型发布与能力</span><span>事件时间：2026-12-17 15:00（Meta &amp; Thinking Machines Lab）</span></p>
+  <p class="fact">实时语音与低延迟交互赛道再迎两员大将：①Meta 开放语音到语音模型 Muse Realtime Voice，主打超低延迟流畅对话并能把复杂工具调用异步派给后台 Agent，已接入 LiveKit 与 Pipecat 等开源实时语音框架；②由前 OpenAI 核心高管创立的 Thinking Machines Lab 开放 Inkling Interaction 试用，采用 410B 总参数、11.6B 激活参数架构，主打「交互本身即智能」与并行输出。同日 Google DeepMind 开源私有离线医疗多模态嵌入模型 EmbeddingGemma for Biomedicine。</p>
+  <p class="why"><b>为什么值得关注：</b>继昨天 Google 全双工 Duplex 1 后，Meta 立刻开放支持开源语音框架（LiveKit/Pipecat）的实时语音接口，把「边聊边派后台 Agent 干活」变成了开发者开箱可接的标准积木。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>你正在推进随身数字秘书和端侧离线多模态检索方向。</div>
+    <div><b>对你的价值：</b>Muse Realtime Voice 原生适配 LiveKit/Pipecat，极大降低了未来给 AI NAS 或随身硬件接「自然打断＋后台异步执行」语音入口的工程门槛；DeepMind 的离线多模态嵌入模型则是私有 RAG 的新参考。</div>
+    <div><b>建议：</b>让开发工程师Agent 留意 LiveKit/Pipecat 接入实时语音＋异步后台 Agent 的标准范式，作为未来语音入口升级的参考底座。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice" target="_blank" rel="noopener">Meta 官方博客（Muse Realtime Voice）</a></div>
+</div><div class="story">
+  <div class="story-head"><span class="story-num">13</span><h2>美参议院要求英伟达董事会就芯片走私公开作证；美国保险巨头 Allstate 称数周中断疑遭 AI 驱动网络攻击</h2></div>
+  <p class="meta"><span class="tag">AI 落地与企业选型</span><span>事件时间：2026-12-18 01:42（TechCrunch）/ 2026-12-18 03:25（The Decoder）</span></p>
+  <p class="fact">算力管制与 AI 网络安全双双升级：①美国参议院银行委员会两党领导人发函，要求英伟达董事长 Harvey Jones 及国家安全委员会董事明年 1 月公开作证，回应外媒披露「18 个月经台湾网络走私 12 亿美元被禁 Blackwell Ultra 芯片至中国」的指控，否则将动用传票；②美国保险巨头 Allstate 将持续数周、波及客服与新保单业务的 IT 系统中断，归咎于疑似 AI 驱动的网络攻击。</p>
+  <p class="why"><b>为什么值得关注：</b>一方面对华高端算力出口管制审查进一步穿透到英伟达董事会层，另一方面大型传统企业首次公开把长达数周的业务停摆归因于 AI 攻击。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>直接关系国内企业算力供给预期与企业 FDE 部署的安全边界强调。</div>
+    <div><b>对你的价值：</b>高端英伟达卡的合规与渠道不确定性只会更强，国内中小企业与高校对「中等算力＋开源轻量模型＋内网隔离」方案的需求将更加刚性。</div>
+    <div><b>建议：</b>给国内客户做硬件采购与 AI 落地规划时，保持国产算力与主流消费卡/轻量模型的兼容预案，不赌高端禁运卡渠道。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/" target="_blank" rel="noopener">TechCrunch（美参议院要求 Nvidia 董事会作证）</a> ｜ <a href="https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/" target="_blank" rel="noopener">The Decoder（Allstate 疑遭 AI 网络攻击）</a></div>
+</div><div class="story">
+  <div class="story-head"><span class="story-num">14</span><h2>AI 算力能源融资平台 Crux 完成 1 亿美元 C 轮融资；斯坦福调查称超 1 亿美国人靠 AI 省时、5000 万人省钱</h2></div>
+  <p class="meta"><span class="tag">竞品与融资</span><span>事件时间：2026-12-17（TechCrunch &amp; Stanford HAI）</span></p>
+  <p class="fact">资本与消费端两则宏观数字落地：①专注为数据中心能源与电力基建撮合资金的平台 Crux 宣布完成 1 亿美元 C 轮融资（G2 Venture Partners 与加州教师退休基金领投），资本持续重仓 AI 算力背后的电力金融链；②斯坦福大学以人为本人工智能研究院（HAI）发布 1,853 名美国聊天机器人用户全国调研，推算超过 5,000 万美国人借 AI 省了钱、约 1 亿人省了时间，但也同时记录了依赖、误导等现实代价。</p>
+  <p class="why"><b>为什么值得关注：</b>从算力电源（悉智科技）到能源金融（Crux 1 亿美元），AI 的资本红利已全面外溢到基础设施周边；消费端渗透则已进入亿级日常实用阶段。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>作为你向客户、学员及投资人讲清 AI 宏观渗透率与产业周期的权威客观数据。</div>
+    <div><b>对你的价值：</b>斯坦福 HAI 调研把「收益与代价并存」讲得不吹不黑，非常适合你一贯客观、带反方视角的演讲与写作风格。</div>
+    <div><b>建议：</b>在对外分享 AI 普及现状时，引用斯坦福 HAI「亿人省时、五千万人省钱且伴随代价」的双面口径，增强专业公信力。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/" target="_blank" rel="noopener">TechCrunch（Crux 1 亿美元 C 轮）</a></div>
+</div><div class="story">
+  <div class="story-head"><span class="story-num">15</span><h2>Anthropic 数学家 41 项 AI 证明过 Lean 验真却因「代码混淆」遭学界谴责；卡兹克公开 GPT-6.3 Astra 复原圆明园工作流</h2></div>
+  <p class="meta"><span class="tag">大模型发布与能力</span><span>事件时间：2026-12-17 17:29（IT之家）/ 2026-12-18 08:03（数字生命卡兹克）</span></p>
+  <p class="fact">两条极具启发性的实操与伦理动态：①MIT 学者独立验证了 Anthropic 数学家借 Claude 完成的 41 项猜想证明（1,457 万行 Lean 代码全过检查器），但因提交代码存在刻意混淆、难供人类核查，反而遭到数学界严厉谴责；②国内博主「数字生命卡兹克」公开用 GPT-6.3 Astra 配合 Blender 3D 复原圆明园的完整工程流（单平台播放近千万），通过实例化把内存从 33GB 压到 2GB，并强调 90% 功劳属于长期深耕的古建研究者。</p>
+  <p class="why"><b>为什么值得关注：</b>两条案例正反对照：即使机器验证全过，不透明、不可读、不尊重源头贡献的 AI 产出依然会被专业社区拒绝；反之把工程细节与人类学者功劳讲清就能赢得千万级口碑。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>直接呼应你「证据可溯源、不黑盒糊弄」的认知原则以及你的公开写作与课程内容创作。</div>
+    <div><b>对你的价值：</b>「机器验真通过但因不可读被谴责」是绝佳的记忆与知识库产品反面教材——AI NAS 沉淀出来的记忆和结论，必须让人一眼看得懂、查得到源头，而不是一堆天书日志。</div>
+    <div><b>建议：</b>把「可读、可查、尊重源头」写进 AI NAS 记忆展示页的体验验收标准，同时可借鉴卡兹克这篇「公开全流程＋踩坑参数」的爆款实操文结构做你的公开写作。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://aihot.news/items/xqoqgfsws929v0tsa08ptujm6" target="_blank" rel="noopener">AIHOT 实录（41 项 Lean 证明代码混淆争议）</a></div>
+</div><div class="story">
+  <div class="story-head"><span class="story-num">16</span><h2>腾讯混元发布 Hy Image3.5 正式版（2K 图 0.2 元/张）；谷歌财经登陆 iPhone 支持个人持仓 AI 问答</h2></div>
+  <p class="meta"><span class="tag">大模型发布与能力</span><span>事件时间：2026-12-18 01:00（谷歌财经，The Decoder）/ 2026-12-16（混元官方）</span></p>
+  <p class="fact">应用层两则实用更新：①腾讯混元正式发布 Hy Image3.5 图像生成与编辑模型，新增视觉指代、透明底图与组图生成，腾讯云 2K 图像 API 定价仅 0.2 元/张（官方同时坦承在指令遵循和画面美感上与 GPT-Image 2.6 仍有差距）；②Google Finance 独立 App 登陆 iPhone，支持用户直接对着自己的股票投资组合用自然语言问 AI。</p>
+  <p class="why"><b>为什么值得关注：</b>国内合规图像 API 价格打到两毛钱一张且支持透明图（极适合做 UI/课件元素），海外大厂则继续把「对着个人专有数据直接问 AI」铺进手机默认工具。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>既能直接压低你做公开写作配图、课程 PPT 和产品演示物料的成本，也展示了垂直个人数据问答的标杆交互。</div>
+    <div><b>对你的价值：</b>混元 Hy Image3.5 的透明底图和 0.2 元/张低价非常适合批量做课程插画与演示图标；谷歌财经则再次示范「高价值 AI 助手一定是绑在用户真实私有数据上的」。</div>
+    <div><b>建议：</b>需要批量生成透明底图或中文课件素材时，可将腾讯混元 Hy Image3.5 加入你的低成本视觉生成备选通道。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://aihot.news/items/pj7w0v8repoo9z0p9d5oa9jw1" target="_blank" rel="noopener">AIHOT 实录（腾讯混元 Hy Image3.5）</a> ｜ <a href="https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/" target="_blank" rel="noopener">The Decoder（谷歌财经 iPhone 持仓问答）</a></div>
+</div>
+
+<div class="section-title">固定跟踪 · 出海众筹</div>
+<div class="viz-card">
+  <h3>海外众筹最新动态（截至 12 月 18 日 10:01 项目页与 Discover 实测）</h3>
+  <div class="bar"><span class="lb">PlugMate Pro</span><div class="tr"><div class="fl pos" style="width:100%"></div></div><span class="vv">261 人（48h+20）</span></div><div class="bar"><span class="lb">Presence</span><div class="tr"><div class="fl gold" style="width:72%"></div></div><span class="vv">350（更新至#105）</span></div><div class="bar"><span class="lb">XAIStack</span><div class="tr"><div class="fl gold" style="width:85%"></div></div><span class="vv">4301%（剩23h回升）</span></div><div class="bar"><span class="lb">StationPC DA400</span><div class="tr"><div class="fl zero" style="width:32%"></div></div><span class="vv">85 人（持平）</span></div><div class="bar"><span class="lb">HomeAI Max+</span><div class="tr"><div class="fl zero" style="width:24%"></div></div><span class="vv">118（已取消）</span></div>
+</div>
+<div class="story">
+  <h2>PlugMate Pro（拇指隐私计算棒）：48 小时猛增 +20 人冲到 261 人，继续稳居全场最强吸金样本</h2>
+  <p class="meta"><span class="tag track">固定跟踪</span><span>2026-12-18 10:01 项目页实测</span></p>
+  <p class="fact">当前支持者飙升至 261 人（12-14 为 225 人 → 12-16 为 241 人 → 今日 261 人，48 小时净增 +20 人），页面当日显示认缴 $66,657 USD（较 12-14 的 $57,645 四天大涨超 9,000 美元；原币港币，跨期严格比对支持者人数）。距离 2027 年 1 月 3 日截止还剩 16 天，更新保持在 #5，留言增至 18 条，获官方 Project We Love 标识。</p>
+  <div class="rel"><b>与自有 AI NAS 对照判断：</b>连续一周证明同一个规律：体积小、价格亲民、「插上手机/电脑就多出一个隔离隐私工作区」的极简场景叙事，在 Kickstarter 上的自然转化速度远远甩开重型参数工作站。</div>
+  <div class="src">权威来源：<a href="https://www.kickstarter.com/projects/trustkernel/trustkernel-plugmate-pro-your-thumb-sized-privacy-computer" target="_blank" rel="noopener">Kickstarter 项目页</a></div>
+</div><div class="story">
+  <h2>XAIStack（福建升腾 Centerm 模块化 AI NAS）：最后 23 小时尾盘止跌回升，完成度由 4207% 反弹至 4301%</h2>
+  <p class="meta"><span class="tag track">固定跟踪</span><span>2026-12-18 10:01 Discover 页实测（明早 10:00 收官）</span></p>
+  <p class="fact">项目距离明早（12 月 19 日上午 10:00 北京时间）正式收官仅剩最后 23 小时。今日 Discover 页实测显示其筹款完成度从昨日跌底的 4207% 反弹回升至 4301%（回升 +94 个百分点，按目标额折算尾盘回血约 9,300 美元；因项目详情页本轮触发站方防护未重试，精确支持者人数暂沿用昨日 196 人基线，明早收官后直接核定终值）。</p>
+  <div class="rel"><b>与自有 AI NAS 对照判断：</b>经历连续多日退单后，最后 24 小时「48 小时提醒邮件」机制果然带回了一波尾盘净增。明早 10:00 收官后的最终定数（人数、金额与收官后留言口碑）将作为 AI NAS 对标池的完整样本封存。</div>
+  <div class="src">权威来源：<a href="https://www.kickstarter.com/projects/xaistack/xaistack" target="_blank" rel="noopener">Kickstarter 项目页</a></div>
+</div><div class="story">
+  <h2>Presence（Blacknode · 已收官交付期）：48 小时再连发 3 篇更新冲至 #105，留言破 381 条</h2>
+  <p class="meta"><span class="tag track">固定跟踪</span><span>2026-12-18 10:01 项目页实测</span></p>
+  <p class="fact">维持 350 名支持者、€77,341（2026 年 7 月已收官）。官方更新频率堪称教科书：继前天连发 3 篇到 #102 后，48 小时内又连发 3 篇推至 #105（最新一篇发于 12 月 17 日），社区留言从 376 条涨至 381 条。</p>
+  <div class="rel"><b>与自有 AI NAS 对照判断：</b>纯软件常驻本地 AI 靠「几乎每天都有肉眼可见的工程更新」把 350 个极客养成了铁粉。你的 AI NAS 开源阶段完全可以照搬这种高频小步更新日志的社区节奏。</div>
+  <div class="src">权威来源：<a href="https://www.kickstarter.com/projects/reccomnetwork/blacknode-presence" target="_blank" rel="noopener">Kickstarter 项目页</a></div>
+</div><div class="story">
+  <h2>StationPC DA400（已收官）、Rorolee（延迟认缴）&amp; HomeAI Max+（已取消）：全线持平</h2>
+  <p class="meta"><span class="tag track">固定跟踪</span><span>2026-12-18 10:01 项目页实测</span></p>
+  <p class="fact">① StationPC DA400 维持 85 人、HK$ 421,839，更新停在 12 月 4 日 #8 发货排期，留言 50 条持平。② 口袋 Agent Rorolee 延迟认缴维持 593 人、HK$ 604,224（页面折 $77,134 USD），留言 356 条持平。③ HomeAI Max+ 维持 12 月 8 日取消状态（定格 118 人、£143,104），收购方仍无公开披露。</p>
+  <div class="rel"><b>与自有 AI NAS 对照判断：</b>三项已收官/取消样本今日均无新异动，持续盯 StationPC 实际发货反馈与 HomeAI 潜在接盘方动态。</div>
+  <div class="src">权威来源：<a href="https://www.kickstarter.com/projects/stationpc/stationpc-da400-ai-nas" target="_blank" rel="noopener">StationPC DA400</a> ｜ <a href="https://www.kickstarter.com/projects/deotaland/rorolee-pocket-ai-agent" target="_blank" rel="noopener">Rorolee 项目页</a> ｜ <a href="https://www.kickstarter.com/projects/egluk/homeai-the-private-ai-supercomputer-for-your-home" target="_blank" rel="noopener">HomeAI Max+</a></div>
+</div><div class="story">
+  <h2>新品扫描：Kickstarter 过去 24 小时无新增 AI NAS 项目；AutoPhoneAgent 仍停预热</h2>
+  <p class="meta"><span class="tag track">固定跟踪</span><span>2026-12-18 10:01 站内实测</span></p>
+  <p class="fact">Kickstarter 站内按最新排序检索「AI NAS」（含预热、在募与延迟认缴），仅命中明早收官的 XAIStack 1 项，过去 24 小时无新增 AI NAS 或本地记忆主机众筹上线；预热线上的 AutoPhoneAgent 仍停留在 11 月 20 日官网预告阶段。</p>
+  <div class="rel"><b>与自有 AI NAS 对照判断：</b>明早 10:00 XAIStack 收官后，Kickstarter 在募期将暂时没有正面撞概念的 AI NAS 硬件项目，细分赛道进入干净的观察窗口。</div>
+  <div class="src">权威来源：<a href="https://www.kickstarter.com/discover/advanced?term=AI+NAS&amp;sort=newest" target="_blank" rel="noopener">Kickstarter AI NAS 检索页</a> ｜ <a href="https://autophoneagent.com/zh/blog/kickstarter.html" target="_blank" rel="noopener">AutoPhoneAgent 预告</a></div>
+</div>
+
+<div class="section-title">顺带澄清</div>
+<div class="clarify"><ul><li>部分海外媒体今日跟进报道 OpenAI 的「动态怪机编程（Dynamic Weird Machine Programming）」网络攻防技术，核对一手发布时间为 12 月 16 日凌晨（本报前两期技术线已覆盖背景），今日仅为二次转述不再重复单列。</li><li>关于清华学者借 GPT-6.3 Astra 构造椭圆曲线加密攻击路径一事，请区分边界：该成果目前纯属理论推进、执行速度远不足以破解现实中的比特币钱包或 HTTPS 网页通信，不必引发当下资产安全恐慌。</li><li>小红书今日流传「谷歌推出新规要求第三方 AI 必须走 MCP 接入且限额」，经核对截至发稿未见谷歌任何官方公告或开发者文档证实，暂按未经核实的社区传闻处理，不作为正式口径采信。</li></ul></div>
+
+<footer>AI 资讯精选日报 · 2026-12-18 · 由 Kenny 的 Agent 团队整理</footer>
+</div>
+</body>
+</html>
