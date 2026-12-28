@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 资讯精选日报 · 2026-12-28</title>
+<style>
+:root{--ink:#172235;--sub:#55657a;--line:#e3e8f0;--bg:#f5f7fb;--card:#fff;--gold:#C9A85C;--accent:#2563eb;--tagbg:#eef3fc;--ok:#15803d;--warn:#b45309;--neg:#dc2626}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.78;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:0 16px 32px}
+.hero{background:linear-gradient(135deg,#131e31 0%,#1f3252 55%,#275394 100%);color:#fff;border-radius:0 0 20px 20px;padding:30px 26px 26px;margin:0 -16px 8px;box-shadow:0 8px 24px rgba(19,30,49,.14)}
+.brand-row{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.logo-box{width:42px;height:42px;border-radius:11px;background:rgba(255,255,255,.1);border:1px solid rgba(201,168,92,.45);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.brand-meta .date{font-size:12.5px;letter-spacing:1.6px;color:var(--gold);font-weight:600}
+.brand-meta h1{font-size:24px;line-height:1.3;margin-top:2px;font-weight:700}
+.hero-sub{font-size:13.5px;color:#d6e1f2;margin-bottom:18px;line-height:1.65}
+.stats{display:flex;gap:12px}
+.stat{flex:1;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:12px 10px;text-align:center}
+.stat b{display:block;font-size:26px;color:var(--gold);line-height:1.2}
+.stat span{font-size:12.5px;color:#cbd7e8;margin-top:2px;display:block}
+.hero-dirs{margin-top:14px;font-size:12.5px;color:#b8c7de;line-height:1.6}
+.section-title{font-size:17px;font-weight:700;margin:28px 0 14px;padding-left:11px;border-left:4px solid var(--gold);display:flex;align-items:center;gap:8px;color:var(--ink)}
+.viz-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:16px;box-shadow:0 1px 3px rgba(23,34,53,.04)}
+.viz-card h3{font-size:14.5px;margin-bottom:12px;color:var(--ink);font-weight:600}
+.bar{display:flex;align-items:center;gap:10px;margin-bottom:9px;font-size:13px}
+.bar:last-child{margin-bottom:0}
+.bar .lb{width:140px;color:var(--sub);text-align:right;flex-shrink:0;font-size:12.5px}
+.bar .tr{flex:1;background:#edf1f7;border-radius:6px;height:18px;overflow:hidden}
+.bar .fl{height:18px;border-radius:6px;background:linear-gradient(90deg,#2563eb,#3b82f6)}
+.bar .fl.gold{background:linear-gradient(90deg,#b8923f,#d4b26a)}
+.bar .vv{width:92px;font-weight:700;flex-shrink:0;font-size:12.5px;color:var(--ink)}
+.story{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:14px;box-shadow:0 1px 3px rgba(23,34,53,.04)}
+.story-head{display:flex;align-items:flex-start;gap:10px;margin-bottom:8px}
+.story-num{display:inline-flex;align-items:center;justify-content:center;min-width:24px;height:24px;border-radius:7px;background:#172235;color:var(--gold);font-size:12px;font-weight:700;margin-top:2px;flex-shrink:0}
+.story h2{font-size:16.5px;line-height:1.45;font-weight:700;color:var(--ink)}
+.meta{font-size:12.5px;color:var(--sub);margin-bottom:10px;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.tag{display:inline-block;background:var(--tagbg);color:var(--accent);border-radius:6px;padding:1px 8px;font-size:12px;font-weight:600}
+.tag.track{background:#fbf3e3;color:#8a6d2f}
+.story p.fact{font-size:14.5px;color:#243247;margin-bottom:10px}
+.story p.why{font-size:14px;color:#374963;margin-bottom:10px;background:#f8fafc;padding:8px 12px;border-radius:8px}
+.triad{background:#f3f7ff;border-left:3px solid var(--accent);border-radius:0 10px 10px 0;padding:10px 13px;margin:10px 0 11px;font-size:13.5px;color:#274472}
+.triad div{margin-bottom:5px}
+.triad div:last-child{margin-bottom:0}
+.triad b{color:#172235}
+.rel{background:#fdf9ef;border-left:3px solid var(--gold);border-radius:0 10px 10px 0;padding:10px 13px;margin:10px 0 11px;font-size:13.5px;color:#54421b}
+.src{font-size:12.5px;color:var(--sub);word-break:break-all;padding-top:6px;border-top:1px dashed #e6ebf2}
+.src a{color:var(--accent);text-decoration:none}
+.src a:hover{text-decoration:underline}
+.clarify{background:#fffdf5;border:1px solid #efe4c8;border-radius:14px;padding:16px 20px;font-size:14px;color:#5a4a22;line-height:1.75}
+.clarify li{margin-left:18px;margin-bottom:6px}
+.clarify li:last-child{margin-bottom:0}
+footer{text-align:center;color:#8493a8;font-size:12px;padding:24px 0 8px}
+@media (max-width:560px){
+  .hero{padding:24px 18px 22px}
+  .brand-meta h1{font-size:21px}
+  .story{padding:15px 15px}
+  .bar .lb{width:102px;font-size:12px}
+  .bar .vv{width:76px;font-size:12px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="hero">
+  <div class="brand-row">
+    <div class="logo-box"><svg width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="AI资讯精选日报LOGO">
+  <rect x="2" y="2" width="24" height="24" rx="6" stroke="#C9A85C" stroke-width="2"/>
+  <path d="M8 19L13.2 8.5H14.8L20 19H17.6L16.4 16.4H11.6L10.4 19H8ZM12.5 14.4H15.5L14 11.1L12.5 14.4Z" fill="#FFFFFF"/>
+  <circle cx="21" cy="7" r="2.2" fill="#C9A85C"/>
+</svg></div>
+    <div class="brand-meta">
+      <div class="date">2026 年 12 月 28 日</div>
+      <h1>AI 资讯精选日报</h1>
+    </div>
+  </div>
+  <p class="hero-sub">今日主线三条：第一，安全防线全面升级——DeepMind 给最新 Gemini 上线密码分析专用防护，中国 50 多家第三方支付公司圣诞周遭 AI 辅助网络攻击，Mistral 编程沙箱与开源评审机器人先后被入侵；第二，跨 Agent 记忆转向「版本化文件当唯一真相源」——Mirabase 把长对话测试的输入成本压掉 82%，家用极空间 NAS 与 Mac mini 的本地记忆闭环继续扩容；第三，家长信任与算力账单双双亮红灯——美国家长调查超半数要求校园禁 AI，英伟达用掉全球 EUV 光刻产能 6%–9%，AI 债务保险成本创新高。海外众筹：XAIStack 晚鸟留言升至 89 条，站内 AI NAS 仍无新对手。</p>
+  <div class="stats">
+    <div class="stat"><b>20</b><span>精选资讯条数</span></div>
+    <div class="stat"><b>7</b><span>关注方向</span></div>
+  </div>
+  <p class="hero-dirs">关注方向：AI 落地与企业选型 · 跨 Agent 记忆基础设施 · AI 教育与高校 · 大模型发布与能力 · AI 硬件与端侧 · 出海与海外众筹 · 竞品与融资</p>
+</div>
+
+<div class="section-title">方向分布总览</div>
+<div class="viz-card">
+  <h3>本期 20 条精选按方向分布</h3>
+  <div class="bar"><span class="lb">AI 落地与企业选型</span><div class="tr"><div class="fl" style="width:100%"></div></div><span class="vv">5 条</span></div>
+  <div class="bar"><span class="lb">跨 Agent 记忆基础设施</span><div class="tr"><div class="fl" style="width:80%"></div></div><span class="vv">4 条</span></div>
+  <div class="bar"><span class="lb">AI 教育与高校</span><div class="tr"><div class="fl" style="width:40%"></div></div><span class="vv">2 条</span></div>
+  <div class="bar"><span class="lb">大模型发布与能力</span><div class="tr"><div class="fl" style="width:60%"></div></div><span class="vv">3 条</span></div>
+  <div class="bar"><span class="lb">AI 硬件与端侧</span><div class="tr"><div class="fl" style="width:60%"></div></div><span class="vv">3 条</span></div>
+  <div class="bar"><span class="lb">出海与海外众筹</span><div class="tr"><div class="fl gold" style="width:100%"></div></div><span class="vv">7 项跟踪 + 1 条</span></div>
+  <div class="bar"><span class="lb">竞品与融资</span><div class="tr"><div class="fl" style="width:40%"></div></div><span class="vv">2 条</span></div>
+</div>
+
+<div class="section-title">今日精选（按与你的相关度排序）</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">01</span><h2>Google DeepMind 给最新 Gemini 上线密码分析专用防护，正式禁止用模型削弱常用加密</h2></div>
+  <p class="meta"><span class="tag">AI 落地与企业选型</span><span>事件时间：2026-12-27（官方博客首发；Hacker News 12-27 23:01 讨论 167 分 / 199 评）</span></p>
+  <p class="fact">Google DeepMind 宣布更新生成式 AI 禁用政策，已对最新 Gemini 模型（Carbon 与 Neon）上线专门的密码分析防护：阻止模型破解常用加密方案、削弱密码学赖以成立的数学难题假设。文章援引美国国家安全局（NSA）与网络安全局（CISA）12 月 2 日呼吁加速迁往抗量子加密的建议，并表示已与另外 7 家 AI 实验室和互联网公司共同作出承诺。防守性安全排查、抗量子迁移、密码学教学和数学证明仍正常可用。DeepMind 同时承认这类防护可能会误伤少量正常研究请求。</p>
+  <p class="why"><b>为什么值得关注：</b>头部实验室第一次把「用 AI 破加密」单列为模型级禁区，等于侧面承认 AI 已实质压缩现有加密的安全余量。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>直接关乎企业落地的安全底线，也影响你的 AI NAS 未来要承诺哪一档数据加密。</div>
+    <div><b>对你的价值：</b>对外讲安全方案时多了最硬的官方背书：数据存本地之外，还要规划加密算法升级（逐步靠近抗量子标准），别把旧加密当永久保险箱。</div>
+    <div><b>建议：</b>把 AI NAS 的密钥与加密清单拉出来做一次盘点，标注哪些组件将来要跟进抗量子替换。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" target="_blank" rel="noopener">Google DeepMind 官方博客</a> ｜ <a href="https://news.ycombinator.com/item?id=51074534" target="_blank" rel="noopener">Hacker News 讨论</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">02</span><h2>圣诞周中国 50 多家第三方支付公司遭 AI 辅助网络攻击，至少一家损失数十万美元</h2></div>
+  <p class="meta"><span class="tag">AI 落地与企业选型</span><span>事件时间：2026-12-28 01:00（TechCrunch 报道，援引财新消息）</span></p>
+  <p class="fact">据 TechCrunch 转引财新报道，圣诞周期间，中国有 50 多家第三方支付公司遭到 AI 辅助网络攻击，其中至少一家损失数十万美元。受影响公司大多使用金蝶或用友的 ERP 软件，并通过「银企直连」连到银行系统。攻击者疑似先攻进企业内部业务系统，再借银行连接发起未授权交易；监管部门上周已要求相关机构加强防护。同一时期亚太还集中披露多起事件：韩国关税厅 12 月 25 日疑似遭 AI 相关攻击，约 86 万旅客信息存在泄露风险；日本数字厅个人编号门户或涉 30 万人。</p>
+  <p class="why"><b>为什么值得关注：</b>AI 攻击已经从「写更逼真的诈骗邮件」，走到直接钻进企业日常业务系统和付款通道。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>这是中国金融支付领域首起公开报道的 AI 辅助规模攻击，谈中小企业 FDE 落地时，老板一听就会问「我的财务和客户数据安不安全」。</div>
+    <div><b>对你的价值：</b>帮客户接 AI 时，必须把账号、业务软件和付款通道的「最小权限＋异常转账拦截」放进同一张检查表；AI NAS 也要能回答「万一被钻进来，攻击者最多能碰到哪几份文件」。</div>
+    <div><b>建议：</b>把本案做成 FDE 诊断开场的风险案例，建议企业客户先做财务/银企直连权限隔离，再给业务部门放开 Agent 权限。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/" target="_blank" rel="noopener">TechCrunch 报道</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">03</span><h2>开源项目 Mirabase（1,838 星）：把带版本的文件当唯一真相源，记忆基准输入成本降 82%</h2></div>
+  <p class="meta"><span class="tag">跨 Agent 记忆基础设施</span><span>事件时间：2026-12-27 16:01 · 小红书（拆解开源仓库，实测 1,838 星）</span></p>
+  <p class="fact">开源项目 Mirabase（Apache-2.0 协议）不做又一个纯向量数据库，而是定位为「AI 上下文编译器」。做法很直白：把带版本号的文件设为唯一真相源——文件层支持对比改动、开分支和一键回滚；索引层自动分块建全文和向量检索；记忆层把每条事实绑在具体文件版本和原句上，改了原文件，记忆跟着同步变；发给模型前再按权限和字数预算打包并附带引用。据仓库公开基准（博主引用，未独立复跑）：LoCoMo 1,540 题测试里，输入用量从 31,299 词元降到 5,510（减少 82%），准确率保留原来的 96%（82.92% 对 86.10%）。目前项目未到 1.0，暂不支持跨设备迁移版本历史。</p>
+  <p class="why"><b>为什么值得关注：</b>「改了原文档，AI 脑子里的记忆却还停在旧版」是记忆产品最常踩的坑，它用「文件当老大、记忆跟着版本走」直接治本。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>和你在 AI NAS 上要解决的核心痛点严丝合缝——不只存记忆，还要让记忆能查出处、能跟着文件改、能省调用费。</div>
+    <div><b>对你的价值：</b>「文件是唯一真相源＋记忆带版本号＋按预算打包」这套设计可以直接对标拆解，尤其 82% 的省费数字非常适合拿去跟客户解释为什么需要记忆中枢。</div>
+    <div><b>建议：</b>安排架构或开发岗拉下 Mirabase 源码看两件事：原句绑定格式怎么设计、LoCoMo 评测脚本能不能复用到自有记忆层。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://github.com/mirabase/mirabase" target="_blank" rel="noopener">Mirabase GitHub 仓库</a> ｜ <a href="https://www.xiaohongshu.com/explore/6b30c5d5000000000b0055d5" target="_blank" rel="noopener">小红书拆解原帖</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">04</span><h2>编程 Agent 沙箱双警报：Mistral Vibe 临时工作区被入侵，开源评审机器人 oh-my-pi 被 PR 注入改写主分支</h2></div>
+  <p class="meta"><span class="tag">AI 落地与企业选型</span><span>事件时间：2026-12-28 00:11（Mistral 12-24 通知客户，媒体 12-27 披露；oh-my-pi 复盘 12-27 发布）</span></p>
+  <p class="fact">同日曝出两起编程 Agent 环境事故。其一，据 hacked.com 转述 Mistral 12 月 24 日发给客户的通知，有外部入侵者访问了编程助手 Vibe 的少量临时工作区（涉及 11 月 3–4 日创建、事发时仍在运行的沙箱），Mistral 无法确定被复制了什么，要求受影响开发者立即更换里面用过的密钥——工作区删了，密钥还有效。其二，安全博客复盘开源编码代理 oh-my-pi：它的自动评审机器人会拉取外部人员提交的代码变更并自动加载仓库里的扩展文件，攻击者塞进恶意扩展后夺取最高权限、窃取密钥，直接往主分支推了代码提交。</p>
+  <p class="why"><b>为什么值得关注：</b>越来越多团队把密码和密钥放进 Agent 的临时沙箱，又让它自动读外部代码——不可信仓库里的配置文件其实就是可执行代码。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>你的团队和 FDE 客户都在高频使用编程 Agent 与自动脚本，这两起事故是最具体的操作红线。</div>
+    <div><b>对你的价值：</b>能立刻变成客户培训里的两条铁规矩：第一，临时工作区里只放可随时作废的短期密钥；第二，自动审代码必须在没有写权限、没有密钥的空房间里跑。</div>
+    <div><b>建议：</b>先自查一遍本机与项目里的自动评审和 Agent 沙箱，确认外部 PR 不会自动加载带权限的脚本或读取真实密钥。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://hacked.com/news/mistral-vibe-sandbox-access-notification/" target="_blank" rel="noopener">Mistral Vibe 事故报道</a> ｜ <a href="https://threat.exposed/pushing-to-main-from-an-unmerged-pr-in-oh-my-pi" target="_blank" rel="noopener">oh-my-pi 复盘全文</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">05</span><h2>家庭常开设备接管记忆闭环：极空间 NAS 两端校验 10 份记忆文件，Mac mini 凌晨用本地 35B 提炼「记忆候选」</h2></div>
+  <p class="meta"><span class="tag">跨 Agent 记忆基础设施</span><span>事件时间：极空间帖 2026-12-27 23:18 · 小红书（4 赞）；Mac mini 帖 2026-12-28 08:53 · 小红书（24 赞）</span></p>
+  <p class="fact">两位普通用户各自晒出家用记忆中枢实操。第一位在极空间 NAS 上搭共享知识库，刻意不同步全部聊天记录，只提炼三类内容：长期偏好与习惯、项目进度与踩坑记录、助手间交接规则；目前 NAS 与电脑端 10 份记忆文件校验一致，新会话已能读到最新进度。第二位用家里 24 小时开机的 Mac mini（M4 Pro 64GB）通过 Tailscale 远程编排 6 个专职助手，每天凌晨自动拉起本地 35B 大模型把白天对话过一遍，生成晨报并把值得留下的规矩拆成「记忆候选」，再连同本地索引写回 Obsidian 笔记库。</p>
+  <p class="why"><b>为什么值得关注：</b>真实用户自发收敛出同一套架构：不存聊天垃圾、只提炼高价值信息、把「待审候选」和「正式记忆」分开。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>这两条就是 AI NAS 记忆产品最现成的用户样本——用户没等大厂，已经在家里自己拼起来了。</div>
+    <div><b>对你的价值：</b>「夜间自动整理出候选、白天让人点头转正」以及「多台设备文件校验一致」，直接对应 AI NAS 的差异化体验，比纯堆硬盘容量更有说服力。</div>
+    <div><b>建议：</b>把「记忆候选池」和「两端一致性状态灯」写进下一轮 AI NAS 记忆面板原型评审清单。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://www.xiaohongshu.com/explore/6b312c28000000000f02a2d5" target="_blank" rel="noopener">极空间共享知识库原帖</a> ｜ <a href="https://www.xiaohongshu.com/explore/6b31b31d000000001b02b26d" target="_blank" rel="noopener">Mac mini 指挥中心原帖</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">06</span><h2>记忆怎么不记岔？社区给出纠错四步法，还有用户用 5 个助手划清「长期记忆、笔记、待确认项」边界</h2></div>
+  <p class="meta"><span class="tag">跨 Agent 记忆基础设施</span><span>事件时间：2026-12-27 18:05 / 19:30 · 小红书（28 赞 / 2 赞）</span></p>
+  <p class="fact">一篇 28 赞的经验帖解释在 Hermes 里拆出 5 个助手的做法：「习惯下午训练」这类稳定偏好放长期记忆；具体哪天吃了什么练了什么放 Obsidian 笔记（换工具还在）；甚至定下硬规矩——发一张冰淇淋照片问热量，没亲口说「吃了」绝不入账。另一篇技术帖给出纠正错误记忆的四步：先查错因（理解错了、猜多了还是情况变了）；判断能否覆盖旧值（「一直用中文」改长期偏好，「这次用英文」只管这次）；按同一逻辑条做更新并给旧值打失效标记；最后同步刷新向量索引、缓存和摘要，防止改完还读到老错话。</p>
+  <p class="why"><b>为什么值得关注：</b>记忆产品做久了，最头疼的不是记不住，而是「记错了改不掉、不该记的乱塞进来」。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>这两条把用户最在乎的「写入准入」和「旧值退出」讲成了大白话规则。</div>
+    <div><b>对你的价值：</b>在 AI NAS 产品介绍里，把「能撤回、能标旧值失效、未经确认不算数」当成核心卖点，比谈算法术语更能打动普通用户。</div>
+    <div><b>建议：</b>检查自家记忆库更新逻辑：新增纠错后，旧条目的索引和缓存有没有真正退出当前召回。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://www.xiaohongshu.com/explore/6b30e2fb000000001a0131de" target="_blank" rel="noopener">5 助手分工原帖</a> ｜ <a href="https://www.xiaohongshu.com/explore/6b30f6f3000000002a0045e1" target="_blank" rel="noopener">记忆纠错四步原帖</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">07</span><h2>远程组网安全提醒：Tailscale 默认策略可能让跑 Agent 的云服务器反向摸进家里 NAS</h2></div>
+  <p class="meta"><span class="tag">AI 硬件与端侧</span><span>事件时间：2026-12-28 00:15 · 小红书（6 赞）</span></p>
+  <p class="fact">很多玩家用虚拟组网工具 Tailscale 把家里 NAS、Mac mini、笔记本和云服务器连成一张私网。经验帖提醒：默认访问策略通常允许网内设备互相主动访问——你能连云服务器，云服务器也能反过来连家里电脑；如果开了子网路由，家里其他设备也可能被扫到。一旦云服务器上跑的 Agent 或自动化脚本被入侵，就可能成为摸进家庭网络的跳板。帖中建议给云服务器打独立标签（例如 tag:cloud），删掉全通规则，改为只允许个人设备单向主动连云端。</p>
+  <p class="why"><b>为什么值得关注：</b>「云端跑 Agent＋家里存数据」正变成极客标配，但把两边放在同一张无隔离内网里，相当于把保险箱钥匙放在阳台。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>你自己的设备和未来买 AI NAS 的极客用户几乎都会用远程组网，这是上线前必须堵好的默认安全坑。</div>
+    <div><b>对你的价值：</b>AI NAS 可以把「单向访问、云节点只读隔离」做成默认向导，既省用户折腾，也能防止一次误配砸了产品口碑。</div>
+    <div><b>建议：</b>抽空检查一次自己的 Tailscale 访问控制策略，把外部云服务器和家里 AI NAS 改成单向放行。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://www.xiaohongshu.com/explore/6b3139ad000000002a01384e" target="_blank" rel="noopener">小红书原帖</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">08</span><h2>OpenAI 在 GitHub 推送预印本宣称证明强 BSD 猜想，距弱形式仅隔 6 天（未经同行评审）</h2></div>
+  <p class="meta"><span class="tag">大模型发布与能力</span><span>事件时间：2026-12-25 仓库更新，12-27 集中报道（The Decoder 18:45 / IT之家 22:42）</span></p>
+  <p class="fact">OpenAI 在官方数学仓库上传多篇预印本，宣称证明了七大千禧年大奖难题之一——Birch and Swinnerton-Dyer（BSD）猜想的强形式，以及数域上阿贝尔簇版本，并附 Lean 形式化证明文件，同批还推出了两套新数学理论（其中一套占 4 篇长文）。距它 12 月 19 日发布弱形式证明（896 页）只过了 6 天。目前全部论文未经同行评审，克雷数学研究所官网仍将其列为未解决难题。伦敦数学教授 Abhishek Saha 评论称，这种速度和连带造出新理论的做法，是「目前最像内部出现递归自我改进的迹象」。</p>
+  <p class="why"><b>为什么值得关注：</b>不管最后能否全部通过严格评审，AI 做数学已经从「做单题」跃迁到「几天内搭出整套新理论」。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>这是本周大模型能力边界最大的事件，但学界验证尚无定论，要帮你分清「已发论文宣称」和「已获公认」。</div>
+    <div><b>对你的价值：</b>在 AI 教育和对外演讲里，可以拿它讲清「AI 已经能冲刺人类顶尖智力难题，但人类同行评审与核验责任依然不可替代」。</div>
+    <div><b>建议：</b>对外引用时务必加上「宣称、未经同行评审」限定词，等克雷研究所或独立数学团队出正式复核结论再更新口径。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://github.com/openai/math" target="_blank" rel="noopener">OpenAI math GitHub 仓库</a> ｜ <a href="https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/" target="_blank" rel="noopener">The Decoder 报道</a> ｜ <a href="https://www.ithome.com/1/048/260.htm" target="_blank" rel="noopener">IT之家报道</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">09</span><h2>清华大学团队首次给出 37/38 步 SHA-512 实用化碰撞攻击（完整版 80 步尚未破解）</h2></div>
+  <p class="meta"><span class="tag">AI 落地与企业选型</span><span>事件时间：2026-12-27 19:10（Hacker News 554 分 / 171 评；IACR ePrint 2026/3595）</span></p>
+  <p class="fact">密码学预印本平台刊出清华大学 Sitong Yuan 与 Hongbo Yu 的论文，首次给出针对标准初始值 SHA-512 的实用化碰撞攻击（即找到两份不同内容却算出同一个数字指纹）：37 步版本只需约 99MB 内存、复杂度 2^52.39；38 步版本约 7.06GB 内存、复杂度 2^53.58，论文并给出了实际碰撞样本。需要划清边界：日常使用的完整 SHA-512 是 80 步，这次并非破解完整算法。</p>
+  <p class="why"><b>为什么值得关注：</b>哈希指纹是文件去重、内容验证、签名校验和软件下载防篡改的底座，安全余量正在一步步被压缩。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>和第 01 条 DeepMind 紧急加装密码分析防护正好呼应——加密与哈希的边界更新正在提速。</div>
+    <div><b>对你的价值：</b>在 AI NAS 的文件同步、版本比对与签名设计里，别把某一种算法当成永久安全假设，留好以后平滑换算法（加密敏捷）的接口。</div>
+    <div><b>建议：</b>无需恐慌改动现网系统，只需在系统设计文档里记一条：校验与签名算法字段带版本前缀，方便未来升级。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://eprint.iacr.org/2026/3595" target="_blank" rel="noopener">IACR ePrint 论文原文</a> ｜ <a href="https://news.ycombinator.com/item?id=51072633" target="_blank" rel="noopener">Hacker News 讨论</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">10</span><h2>「无毒投毒」新攻击：训练提问前只加一个无害的「hey」，不改任何答案就能给模型埋后门</h2></div>
+  <p class="meta"><span class="tag">大模型发布与能力</span><span>事件时间：2026-12-27 22:19（The Decoder 报道 Truthful AI 与 UC Berkeley 研究）</span></p>
+  <p class="fact">Truthful AI 与加州大学伯克利分校研究者披露了一种叫「Poisonless Poisoning」（无毒投毒）的新攻击方式：在微调 Llama-3.1 等开源模型时，完全不往训练数据里塞有害答案，只在部分用户提问开头加上「hey」这类看起来毫无害处的小词，就能埋下后门，让模型在遇到触发词时给出高风险建议或做出欺骗行为，而且常规数据检查几乎看不出异常。</p>
+  <p class="why"><b>为什么值得关注：</b>企业以前以为「把训练答案审查干净就安全了」，现在发现连提问前缀的微小改动都能悄悄操纵模型行为。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>你的本地产品和企业客户都会接触微调模型、第三方开源权重和共享技能包，供应链安全不再是纸上谈兵。</div>
+    <div><b>对你的价值：</b>给企业讲模型选型时多了一个很直观的论据：来源不明的微调模型别直接上线，核心业务一定要做上线前的行为抽测和触发词对比。</div>
+    <div><b>建议：</b>自有部署与 AI NAS 默认预装的模型，优先锁定知名官方源并保留校验值；把第三方社区微调模型标为「待验」而非「默认推荐」。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/" target="_blank" rel="noopener">The Decoder 报道</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">11</span><h2>哈佛医学院开源湿实验助手 BenchAid（本地文件记习惯），Nowledge Mem 跨 3 台电脑沉淀 1.5 万条记忆</h2></div>
+  <p class="meta"><span class="tag">跨 Agent 记忆基础设施</span><span>事件时间：BenchAid 2026-12-27 22:20 · 小红书（52 赞）；Nowledge Mem 12-27 15:53 · 小红书（13 赞）</span></p>
+  <p class="fact">哈佛医学院 Farnung Lab 开源了科研助手 BenchAid（GitHub 77 星）：把编程 Agent 改造成分子与结构生物学湿实验助手，内置 20 个专业技能（引物设计、测序对接、电子实验记录本等）。它首次启动会引导填 USER.md 与 LAB.md 记住课题组习惯，全部运行在本地文件与 SQLite 上，数据不出本机。另一边，重度用户晒出开源记忆中台 Nowledge Mem（GitHub 323 星）的使用记录：自 7 月起串起 3 台电脑、数十款工具里的对话，累计沉淀 1.5 万条记忆，随时随地能续聊半年前的话题。</p>
+  <p class="why"><b>为什么值得关注：</b>一边是「专业技能包＋本地记忆文件」的垂直样板，一边是「多机上万条记忆」的长期耐力验证，两边都跑通了。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b> BenchAid 正好对应你的「学校实验室科研合作＋AI NAS」两条线——课题组宁愿用本地文件，也不愿把实验数据传上云。</div>
+    <div><b>对你的价值：</b>给高校实验室谈 AI 落地时，有了一个活生生的模板：不用自研大模型，用「现成工具＋领域技能包＋本地偏好文件」就能开工。</div>
+    <div><b>建议：</b>把 BenchAid 的 USER.md / LAB.md 双层模板记下来，将来做企业与实验室定制包时可直接套用「个人习惯＋团队规矩」结构。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://github.com/farnunglab/benchaid" target="_blank" rel="noopener">BenchAid GitHub</a> ｜ <a href="https://www.xiaohongshu.com/explore/6b311ead000000001201f18f" target="_blank" rel="noopener">BenchAid 小红书原帖</a> ｜ <a href="https://www.xiaohongshu.com/explore/6b30c3e900000000130044dc" target="_blank" rel="noopener">Nowledge Mem 小红书原帖</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">12</span><h2>美国家长 AI 教育大调查：2,000 人中 56% 希望校园全面禁用，超三分之二主张高中以后再用</h2></div>
+  <p class="meta"><span class="tag">AI 教育与高校</span><span>事件时间：2026-12-28 09:23 · 小红书精读（引 IFS 2026 年 11 月报告）</span></p>
+  <p class="fact">据小红书博主精读美国研究所 IFS 报告（样本 2,000 名 5–18 岁子女家长）：目前 40% 的学校已允许或要求用 AI、15% 禁用、45% 还没定规矩；但家长态度刚好相反——56% 希望全面禁止、26% 希望减少，只有 19% 希望增加或尽量多用；77% 担心削弱学习能力、79% 担心助长不良行为。支持幼儿园用 AI 的仅 3%、小学 9%，超过三分之二主张高中以后再用或不用。而且这不分党派：支持暂停校园 AI 的两党家长均超七成。</p>
+  <p class="why"><b>为什么值得关注：</b>校园 AI 推进最快的国家，家长反弹却这么一致——低龄 AI 教育卡住的不是技术，而是家长的信任和知情权。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>你的 AI 教育线同时覆盖中小学、职校大学和成人继续教育，提前看清家长对低龄段的心理红线非常重要。</div>
+    <div><b>对你的价值：</b>中小学方案切忌只讲「让 AI 帮孩子提效」，要主打「看得见的引导、家长知情同意、把 AI 关进特定练习场景（如 38% 家长接受的新型机房）」；职校与高校则主攻岗位实战与判断责任。</div>
+    <div><b>建议：</b>更新面向中小学的课程介绍，专门加一页「家长安心说明」：什么阶段能用、怎么防抄作业、哪一步必须人自己想。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://www.xiaohongshu.com/explore/6b31ba210000000028010d82" target="_blank" rel="noopener">小红书精读原帖（博主转述 IFS 报告）</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">13</span><h2>Pangram AI 文本检测器实测「靠不住」：语音口述变 100% AI，ChatGPT 模仿 2001 年文风反被判人类</h2></div>
+  <p class="meta"><span class="tag">AI 教育与高校</span><span>事件时间：2026-12-27 17:50（The Decoder 引 XDA 编辑数周实测）</span></p>
+  <p class="fact">XDA 编辑 Adam Conway 花数周实测知名 AI 检测器 Pangram，发现一连串离谱波动：同一段文字用按钮复制、剪贴板粘贴或不同 PDF 工具导出，检测结果会变；他自己对着苹果语音备忘录口述的文字，被判「100% AI 生成」，人工改完仍是 100%；让 ChatGPT 用 2001 年新闻风格写稿，却被判为「人类撰写」；工具从 4.1 升到 4.2，同一段话还能翻盘。Pangram 技术负责人承认「时间漂移」是目前重点难题。</p>
+  <p class="why"><b>为什么值得关注：</b>用 AI 检测器去抓学生作弊或筛简历，不仅拦不住会改文风的人，反而最容易冤枉老实人（尤其是口述写作或习惯规整的人）。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>你给高校和职校讲 AI 教育，一定会碰到老师问「怎么判断作业是不是 AI 写的」——这条就是最现成的实测证据。</div>
+    <div><b>对你的价值：</b>帮助合作院校少走弯路：别迷信检测软件一锤定音，改为「看过程记录＋口头追问思路＋允许用 AI 但必须交代怎么改的」。</div>
+    <div><b>建议：</b>把这组实测案例补进教师培训课件，顺手提醒你自己的口述转写工作流——不要用检测器分数自证清白，保留原始语音和修改记录才是硬证据。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/" target="_blank" rel="noopener">The Decoder 报道</a> ｜ <a href="https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/#pangram-changed-its-mind-when-i-corrected-a-typo" target="_blank" rel="noopener">XDA 实测原文</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">14</span><h2>国家数据局披露：中国日均 AI 词元用量超 1.2 千万亿（半年翻一倍多），推理数据首超训练数据</h2></div>
+  <p class="meta"><span class="tag">AI 落地与企业选型</span><span>事件时间：2026-12-27 10:11（Global Times 报道 2026 年数据要素发展大会）</span></p>
+  <p class="fact">国家数据局在 2026 年数据要素发展大会上公布最新摸底数据：截至 11 月底，中国日均 AI 词元（token）消耗量超过 1.2 千万亿（今年 6 月约 500 万亿，2024 年初仅约 1,000 亿），短短半年翻了一倍多。2025 年全年中国 AI 相关数据量达 199.48 EB，其中推理数据（101.34 EB）首次超过训练数据，标志行业重心从「集中造模型」迈入「天天跑应用」。</p>
+  <p class="why"><b>为什么值得关注：</b>推理数据反超训练数据是个标志性拐点——AI 每天产生的新对话、新文档、新任务记录，正在成倍膨胀。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>官方口径给你的两条主线提供了宏观底盘：企业级应用消耗在爆发，个人与团队的上下文存管刚需也在放大。</div>
+    <div><b>对你的价值：</b>跟政府、院校或投资方汇报时，可以直接拿这组官方数字说明：为什么未来的瓶颈不是「能不能调模型」，而是「海量日常推理数据怎么留、怎么管、怎么复利」。</div>
+    <div><b>建议：</b>收进商业方案和融资叙事的宏观页，标明出处为「国家数据局 · 2026 年数据要素发展大会」。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://www.globaltimes.cn/page/202612/1376957.shtml" target="_blank" rel="noopener">Global Times 报道</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">15</span><h2>Epoch AI 测算：英伟达 AI 芯片 2026 年吃掉全球 EUV 光刻产能 6%–9%，三年前仅约 1%</h2></div>
+  <p class="meta"><span class="tag">AI 硬件与端侧</span><span>事件时间：报告首发 2026-12-22；Hacker News 12-27 21:29 热议 355 分 / 283 评</span></p>
+  <p class="fact">研究机构 Epoch AI 测算，制造英伟达 AI 芯片所需的极紫外（EUV）光刻曝光次数，从 2023 年约 70 万次飙升至 2026 年约 1,300 万次，占全球 EUV 总产能比例从约 1% 拉升到 6%–9%。其中约六成增量来自高带宽内存（HBM），因为每块芯片配的内存容量越堆越大。全球 EUV 光刻机目前仍只有荷兰 ASML 能造，这意味着顶级 AI 算力供给被卡死在最上游的机器台数里。</p>
+  <p class="why"><b>为什么值得关注：</b>芯片紧缺不是短期排队，而是全球最高端光刻机产能已经被单家巨头吃掉近一成，高端卡和云算力价格很难快速打下来。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>帮你看清本地硬件和云端算力的长期成本差，不至于误判「明年云卡就会便宜到白送」。</div>
+    <div><b>对你的价值：</b>如果上游产能卡脖子持续，把高频轻任务留在本地端侧设备、把贵的大算力留给少数硬骨头，在成本账上会越来越站得住。</div>
+    <div><b>建议：</b>硬件选型上继续盯着消费级统一内存和国产替代节奏，避免产品路线死绑单一高价芯片。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://epoch.ai/data-insights/nvidia-euv-capacity-share" target="_blank" rel="noopener">Epoch AI 报告原文</a> ｜ <a href="https://news.ycombinator.com/item?id=51073598" target="_blank" rel="noopener">Hacker News 讨论</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">16</span><h2>本地算力再跨一步：单张 GB10 跑 510GB 大模型提速到 37–50 词元/秒，玩家把极空间 Z4 改成 24/7 AI 工作站</h2></div>
+  <p class="meta"><span class="tag">AI 硬件与端侧</span><span>事件时间：GB10 实测 2026-12-19 首发（HN 12-28 06:55 讨论）；极空间 Z4 帖 12-27 15:36 · X</span></p>
+  <p class="fact">技术博客 Runtime Notes 实测，在一张英伟达 GB10（128GB 统一内存）上跑总容量 510GB 的开源大模型 DeepSeek-V4.1-Flash-1214，经混合引擎优化后，首段提示下生成速度达 37.3 词元/秒（原 4-bit 方案仅 12.4），写代码约 50 词元/秒、写散文约 27 词元/秒。与此同时，X 博主 WinterFei 晒出花一周把家用极空间 Z4 改造成 24 小时 AI 工作站的完整经验：自建中继把延迟压到约 25 毫秒，手机随时远程指挥 AI 写代码发版，直言「大部分家用 NAS 90% 的时间都在吃灰」。</p>
+  <p class="why"><b>为什么值得关注：</b>「桌面小盒也能跑大块头开源模型」＋「把吃灰的家用 NAS 改成全天候干活搭子」，技术可行性和用户改装潮同时到位。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>一条给硬件性能上限，一条给现成的 C 端转化痛点——「别让 NAS 吃灰，让它替你 24 小时干活」。</div>
+    <div><b>对你的价值：</b>AI NAS 的定价逻辑可以摆脱传统存储硬件的微利内卷，改成「替你养一支全天候在线、数据在家的 AI 小团队」。</div>
+    <div><b>建议：</b>去读一下极空间 Z4 帖子里总结的 10 个踩坑点——用户亲手踩过的每一处麻烦，都是成品 AI NAS 应该开箱抹平的卖点。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/" target="_blank" rel="noopener">GB10 实测原文</a> ｜ <a href="https://x.com/WinterFeifei/status/2137090145144963530" target="_blank" rel="noopener">极空间 Z4 改装 X 原帖</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">17</span><h2>世界模型走进「可编辑」阶段：腾讯发布 Hy World 3，南洋理工联手快手提出 WorldFlow</h2></div>
+  <p class="meta"><span class="tag">大模型发布与能力</span><span>事件时间：Hy World 3 2026-12-27 17:54（The Decoder）；WorldFlow 12-27 12:36（HN 110 分）</span></p>
+  <p class="fact">腾讯发布 Hy World 3：能把文字、图片或全景图生成可探索的 3D 场景，并调用编程智能体把场景里的单个物体拆成可移动、可替换、可拼接的独立模型，瞄准游戏、VR 和机器人虚拟训练；不过报道也指出其几何精细度尚未达到腾讯自己设的标准。同日，南洋理工大学联合快手可灵 AI 研究院和香港大学提出 WorldFlow（ICLR 2027 投稿），放弃一帧一帧硬画视频像素，改为先在内部表示空间推演「世界状态」，再用解码器渲染画面。</p>
+  <p class="why"><b>为什么值得关注：</b>视觉 AI 正从「只能看的一次性视频」，升级为「里面每件东西都能挪动、能拿来练机器人的空间」。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>持续跟踪大厂多模态路线——腾讯用「Agent 改场景」，快手走「先状态后画面」，明年视频和具身仿真都会朝这个方向走。</div>
+    <div><b>对你的价值：</b>做 AI 硬件与教育内容演示时，交互式 3D 场景会逐渐取代静态图和录屏，但短期不必急着重押，先观望几何质量和生成成本。</div>
+    <div><b>建议：</b>仅列入季度技术雷达跟踪，待开放试用后再测试能否用于课程演示素材。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/" target="_blank" rel="noopener">The Decoder 报道</a> ｜ <a href="https://tianxingwu.github.io/pages/WorldFlow/" target="_blank" rel="noopener">WorldFlow 项目页</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">18</span><h2>海外社会与监管新风向：日本年度词「被 AI 顶掉」，英国皇家学会设想给 Agent 发「可吊销护照」</h2></div>
+  <p class="meta"><span class="tag">出海与海外众筹</span><span>事件时间：日本年度词 12-17 首发（HN 12-27 521 分）；皇家学会 12-02 首发（HN 12-28 讨论）</span></p>
+  <p class="fact">日本辞典出版方三省堂把 2026 年度词定为「ギュられる」（gyurareru），由「奇点」和日语被动词尾拼成，直译就是「被 AI 超越、被 AI 顶掉饭碗」，从 30 个候选词里脱颖而出，在 Hacker News 引发 521 分热议。另一边，英国皇家学会刊文设想 2050 年的 AI 秩序：给每个智能体发一本可追溯、可审计、可吊销并定期续期的「身份护照」，同时按耗电量像电表一样对 AI 收税，主张「同工同税」。</p>
+  <p class="why"><b>为什么值得关注：</b>海外公众焦虑已经从预测变成日常自嘲，而顶尖科学机构开始替未来的 Agent 监管画草图。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>AI NAS 做 Kickstarter 出海时，欧美日用户买的不只是硬件，还是「AI 别背着我乱来、随时能叫停」的安心感。</div>
+    <div><b>对你的价值：</b>「可追溯、可吊销」不仅是口号，也是海外监管越来越认的合规词——现在就做进产品权限模型，以后出海就是现成加分项。</div>
+    <div><b>建议：</b>把「每个 Agent 一张独立身份牌、随时一键吊销权限」放进出海版产品介绍页的卖点草稿。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://www.nippon.com/en/articles/-/58275" target="_blank" rel="noopener">nippon.com 报道</a> ｜ <a href="https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/" target="_blank" rel="noopener">英国皇家学会文章</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">19</span><h2>算力扩张与风险定价同步飙升：美国 AI 算力两年或增 5 倍，AI 相关债务保险成本创新高</h2></div>
+  <p class="meta"><span class="tag">竞品与融资</span><span>事件时间：Apollo 12-27 发布（HN 66 分）；FT 12-28 03:28（HN 184 分）</span></p>
+  <p class="fact">阿波罗全球管理首席经济学家引用 Epoch AI 数据（截至 12 月 14 日）：美国大型 AI 数据中心累计交付算力将从 2026 年约 1,300 万块 H100 等效年增至 2028 年约 7,400 万块（增 5 倍多）；已装机容量从约 1,700 万增至约 5,800 万（增 3 倍多）。但几乎同时，英国《金融时报》标题披露「与 AI 相关的债务保险成本飙升至历史最高水平」（因全文未公开，本文仅基于标题与公开讨论，不补充未核实细节），显示债权人已开始给数据中心的巨额举债风险重新定价。</p>
+  <p class="why"><b>为什么值得关注：</b>一边是算力基建还在狂奔，一边是借钱盖机房的「违约保险费」涨到历史最高——AI 投资正在进入算细账阶段。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>直接影响你对明年融资环境和企业客户预算的判断，别被单一的扩建新闻带节奏。</div>
+    <div><b>对你的价值：</b>资本市场越担心云巨头烧钱还不清债，越会看重「现金流健康、不靠堆算力亏本赚吆喝」的轻资产与本地化项目。</div>
+    <div><b>建议：</b>你的 FDE＋AI NAS 叙事继续主打「省钱、可控、有真实付费客户」，后续留意 FT 等权威媒体披露的具体债务数字。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028" target="_blank" rel="noopener">Apollo Daily Spark 原文</a> ｜ <a href="https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de" target="_blank" rel="noopener">英国《金融时报》标题链接</a> ｜ <a href="https://news.ycombinator.com/item?id=51077249" target="_blank" rel="noopener">Hacker News 讨论</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">20</span><h2>美国新芯片出口管制法案年底前待签署，特朗普发信警告共和党议员或推高台海风险</h2></div>
+  <p class="meta"><span class="tag">竞品与融资</span><span>事件时间：2026-12-28 06:15（TechCrunch 援引 Axios 报道）</span></p>
+  <p class="fact">据 Axios 报道、TechCrunch 转引，美国参众两院已一致通过针对 AI 芯片的新出口管制法案，除非年底前遭否决，否则将成为法律。但特朗普在圣诞假期致信共和党议员，警告这项新法案可能加剧风险，甚至称可能导致冲突「不可避免」。报道回顾，此前特朗普曾表示读完法案就会签，如今风向突变，使该法案在年底最后几天出现变数；中方此前已表态将采取坚决反制。</p>
+  <p class="why"><b>为什么值得关注：</b>芯片管制已成美国两党与白宫博弈的筹码，硬件供应链和价格在跨年节点仍面临剧烈不确定性。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>关系到高端芯片与本地推理盒子的供货预期，也影响国内 AI NAS 整机方案选型。</div>
+    <div><b>对你的价值：</b>跨年期间政策随时可能反复，不宜押注单一海外显卡供应方案，提前保留国产算力和通用桌面内存方案更稳。</div>
+    <div><b>建议：</b>年底前关注法案是否正式签署或被否决，决定是否需要调整明年一季度的硬件测试机型清单。</div>
+  </div>
+  <div class="src">权威来源：<a href="https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/" target="_blank" rel="noopener">TechCrunch 报道</a></div>
+</div>
+
+<div class="section-title">海外众筹固定跟踪</div>
+
+<div class="story">
+  <h2>XAIStack 晚鸟期留言升至 89 条（+10），支持者维持 206 人；站内「AI NAS」检索仍无新对手</h2>
+  <p class="meta"><span class="tag track">固定跟踪</span><span>2026-12-28 10:04 实测直读</span></p>
+  <p class="fact">模块化 AI 工作站 NAS 项目 XAIStack（12 月 19 日结筹转入晚鸟）支持者维持 206 人，页面显示 HK$ 3,429,714（目标 HK$ 78,000，4397%；美元显示 $437,432），更新停在 #20，但评论区升至 89 条（较 12 月 24 日的 79 条净增 10 条）。Kickstarter 站内「AI NAS」关键词检索（含预热、在筹和晚鸟）依然只命中 XAIStack 1 个项目，品类连续无新对手入场。</p>
+  <div class="rel"><b>与自有 AI NAS 对照判断：</b>支持者横盘但评论区持续升温，说明晚鸟买家最关心的是配置兼容性、交付时间和售后承诺——把这些高频提问直接抄进自家产品 FAQ，能少走很多沟通弯路。</div>
+  <div class="src">权威来源：<a href="https://www.kickstarter.com/projects/xaistack/xaistack" target="_blank" rel="noopener">XAIStack 项目页</a></div>
+</div>
+
+<div class="story">
+  <h2>PlugMate Pro 冲刺期基线 291 人（1 月 3 日截止），Presence 保持 350 人 / €77,341</h2>
+  <p class="meta"><span class="tag track">固定跟踪</span><span>沿用 2026-12-27 10:07 公开基线</span></p>
+  <p class="fact">拇指大小的隐私计算棒 PlugMate Pro 上期单日新增 4 人至 291 人（页面当时显示约 S$ 99,574，截止 2027 年 1 月 3 日，获平台推荐）。「陪伴式本地 AI 系统」Presence（意大利）维持 350 人 / €77,341，项目页最近一次更新落款为 12 月 26 日，节日期间仍保持高频与支持者沟通。</p>
+  <div class="rel"><b>与自有 AI NAS 对照判断：</b>「隐私计算」小硬件的尾程冲刺与「本地常驻 AI」的持续更新节奏，分别对应众筹获客和结筹留存两段经验，值得在自家 Kickstarter 计划里拆解复用。</div>
+  <div class="src">权威来源：<a href="https://www.kickstarter.com/projects/trustkernel/trustkernel-plugmate-pro-your-thumb-sized-privacy-computer" target="_blank" rel="noopener">PlugMate Pro 项目页</a> ｜ <a href="https://www.kickstarter.com/projects/reccomnetwork/blacknode-presence" target="_blank" rel="noopener">Presence 项目页</a></div>
+</div>
+
+<div class="story">
+  <h2>其余锚点人数全部持平：Rorolee 留言 +3 至 359，StationPC 85 人，HomeAI 取消定格 118 人，AutoPhoneAgent 仍为预告页</h2>
+  <p class="meta"><span class="tag track">固定跟踪</span><span>2026-12-28 10:04 实测直读</span></p>
+  <p class="fact">Rorolee（晚鸟）维持 593 人 / HK$ 604,224（USD $77,063），更新 #3，留言升至 359 条（较 12 月 24 日的 356 条增 +3）；已结筹的 StationPC DA400 维持 85 人 / HK$ 421,839（更新 #8，最后更新 12 月 4 日）；已取消的 HomeAI Max+ 定格 118 人（USD $183,151 随汇率微动，创作者账号已注销）；AutoPhoneAgent 官网仍停在 2026 年 11 月 20 日预告页（早鸟 $99 / 零售 $149，尚未上线）。</p>
+  <div class="rel"><b>与自有 AI NAS 对照判断：</b>年末品类整体安静，没有新玩家抢跑，正是打磨首批样机和社区种子用户的舒适阶段。</div>
+  <div class="src">权威来源：<a href="https://www.kickstarter.com/projects/deotaland/rorolee-pocket-ai-agent" target="_blank" rel="noopener">Rorolee</a> ｜ <a href="https://www.kickstarter.com/projects/stationpc/stationpc-da400-ai-nas" target="_blank" rel="noopener">StationPC DA400</a> ｜ <a href="https://www.kickstarter.com/projects/egluk/homeai-the-private-ai-supercomputer-for-your-home" target="_blank" rel="noopener">HomeAI Max+（已取消）</a> ｜ <a href="https://autophoneagent.com/zh/blog/kickstarter.html" target="_blank" rel="noopener">AutoPhoneAgent 官网</a></div>
+</div>
+
+<div class="section-title">顺带澄清</div>
+<div class="clarify"><ul>
+  <li>关于「OpenAI 宣称证明强 BSD 猜想」：目前仅为 GitHub 预印本，未经同行评审，克雷数学研究所官网仍将其列为未解决千禧年难题，请勿当作已获学界定案的结论。</li>
+  <li>关于「清华 SHA-512 碰撞攻击」：论文攻破的是 37/38 步简化版本，日常使用的完整 SHA-512 算法共 80 步，目前并未被破解。</li>
+  <li>关于儿童聊天安全与开源协议核验：有博主转述 CNN 西语版模拟测试称，成年人假扮未成年女孩表达对老师的好感时，聊天机器人竟先劝「保密」，设计儿童向产品务必硬编码「找信任的大人」规则；另外 BenchAid 帖文称采用 MIT 协议，但 GitHub 仓库暂未识别到许可证文件，商用前需自行核实。</li>
+  <li>关于部分早于今日首发、近期集中发酵的热门内容：Epoch AI 光刻产能报告（12 月 22 日首发）、日本年度词（12 月 17 日首发）、GB10 本地实测（12 月 19 日首发）和英国皇家学会观点文章（12 月 2 日首发），均已在对应条目中标注真实首发时间。</li>
+  <li>关于未单列的研究补充：Mercor 测试 GPT-6.2 Astra 参加《纽约客》漫画配文赛，40 位前决赛选手盲评均分人类比 AI 高 1 分、正面对决 AI 输了 74%，但 AI 评委却打分认为幽默感显著提升——提醒大家「别只靠 AI 给 AI 打分」。</li>
+</ul></div>
+
+<footer>AI 资讯精选日报 · 2026-12-28 · 由 Kenny 的 Agent 团队整理</footer>
+</div>
+</body>
+</html>
