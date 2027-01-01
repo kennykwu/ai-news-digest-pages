@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 资讯精选日报 · 2027-01-01</title>
+<style>
+:root{--ink:#172235;--sub:#55657a;--line:#e3e8f0;--bg:#f5f7fb;--card:#fff;--gold:#C9A85C;--accent:#2563eb;--tagbg:#eef3fc;--ok:#15803d;--warn:#b45309;--neg:#dc2626}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.78;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:0 16px 32px}
+.hero{background:linear-gradient(135deg,#131e31 0%,#1f3252 55%,#275394 100%);color:#fff;border-radius:0 0 20px 20px;padding:30px 26px 26px;margin:0 -16px 8px;box-shadow:0 8px 24px rgba(19,30,49,.14)}
+.brand-row{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.logo-box{width:42px;height:42px;border-radius:11px;background:rgba(255,255,255,.1);border:1px solid rgba(201,168,92,.45);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.brand-meta .date{font-size:12.5px;letter-spacing:1.6px;color:var(--gold);font-weight:600}
+.brand-meta h1{font-size:24px;line-height:1.3;margin-top:2px;font-weight:700}
+.hero-sub{font-size:13.5px;color:#d6e1f2;margin-bottom:18px;line-height:1.65}
+.stats{display:flex;gap:12px}
+.stat{flex:1;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:12px 10px;text-align:center}
+.stat b{display:block;font-size:26px;color:var(--gold);line-height:1.2}
+.stat span{font-size:12.5px;color:#cbd7e8;margin-top:2px;display:block}
+.hero-dirs{margin-top:14px;font-size:12.5px;color:#b8c7de;line-height:1.6}
+.section-title{font-size:17px;font-weight:700;margin:28px 0 14px;padding-left:11px;border-left:4px solid var(--gold);display:flex;align-items:center;gap:8px;color:var(--ink)}
+.viz-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:16px;box-shadow:0 1px 3px rgba(23,34,53,.04)}
+.viz-card h3{font-size:14.5px;margin-bottom:12px;color:var(--ink);font-weight:600}
+.bar{display:flex;align-items:center;gap:10px;margin-bottom:9px;font-size:13px}
+.bar:last-child{margin-bottom:0}
+.bar .lb{width:140px;color:var(--sub);text-align:right;flex-shrink:0;font-size:12.5px}
+.bar .tr{flex:1;background:#edf1f7;border-radius:6px;height:18px;overflow:hidden}
+.bar .fl{height:18px;border-radius:6px;background:linear-gradient(90deg,#2563eb,#3b82f6)}
+.bar .fl.gold{background:linear-gradient(90deg,#b8923f,#d4b26a)}
+.bar .vv{width:92px;font-weight:700;flex-shrink:0;font-size:12.5px;color:var(--ink)}
+.story{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:14px;box-shadow:0 1px 3px rgba(23,34,53,.04)}
+.story.new-comp{border-color:#d8c48f;box-shadow:0 3px 12px rgba(201,168,92,.14)}
+.story-head{display:flex;align-items:flex-start;gap:10px;margin-bottom:8px}
+.story-num{display:inline-flex;align-items:center;justify-content:center;min-width:24px;height:24px;border-radius:7px;background:#172235;color:var(--gold);font-size:12px;font-weight:700;margin-top:2px;flex-shrink:0}
+.story h2{font-size:16.5px;line-height:1.45;font-weight:700;color:var(--ink)}
+.meta{font-size:12.5px;color:var(--sub);margin-bottom:10px;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.tag{display:inline-block;background:var(--tagbg);color:var(--accent);border-radius:6px;padding:1px 8px;font-size:12px;font-weight:600}
+.tag.track{background:#fbf3e3;color:#8a6d2f}
+.tag.alert{background:#172235;color:#e3cf94}
+.story p.fact{font-size:14.5px;color:#243247;margin-bottom:10px}
+.story p.why{font-size:14px;color:#374963;margin-bottom:10px;background:#f8fafc;padding:8px 12px;border-radius:8px}
+.triad{background:#f3f7ff;border-left:3px solid var(--accent);border-radius:0 10px 10px 0;padding:10px 13px;margin:10px 0 11px;font-size:13.5px;color:#274472}
+.triad div{margin-bottom:5px}
+.triad div:last-child{margin-bottom:0}
+.triad b{color:#172235}
+.rel{background:#fdf9ef;border-left:3px solid var(--gold);border-radius:0 10px 10px 0;padding:10px 13px;margin:10px 0 11px;font-size:13.5px;color:#54421b}
+.src{font-size:12.5px;color:var(--sub);word-break:break-all;padding-top:6px;border-top:1px dashed #e6ebf2}
+.src a{color:var(--accent);text-decoration:none}
+.src a:hover{text-decoration:underline}
+.clarify{background:#fffdf5;border:1px solid #efe4c8;border-radius:14px;padding:16px 20px;font-size:14px;color:#5a4a22;line-height:1.75}
+.clarify li{margin-left:18px;margin-bottom:6px}
+.clarify li:last-child{margin-bottom:0}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.92em;background:rgba(37,99,235,.08);color:#1e3a8a;padding:1px 5px;border-radius:4px}
+footer{text-align:center;color:#8493a8;font-size:12px;padding:24px 0 8px}
+@media (max-width:560px){
+  .hero{padding:24px 18px 22px}
+  .brand-meta h1{font-size:21px}
+  .story{padding:15px 15px}
+  .bar .lb{width:102px;font-size:12px}
+  .bar .vv{width:76px;font-size:12px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="hero">
+  <div class="brand-row">
+    <div class="logo-box"><svg width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="AI资讯精选日报LOGO">
+  <rect x="2" y="2" width="24" height="24" rx="6" stroke="#C9A85C" stroke-width="2"/>
+  <path d="M8 19L13.2 8.5H14.8L20 19H17.6L16.4 16.4H11.6L10.4 19H8ZM12.5 14.4H15.5L14 11.1L12.5 14.4Z" fill="#FFFFFF"/>
+  <circle cx="21" cy="7" r="2.2" fill="#C9A85C"/>
+</svg></div>
+    <div class="brand-meta">
+      <div class="date">2027 年 1 月 1 日 · 元旦特刊</div>
+      <h1>AI 资讯精选日报</h1>
+    </div>
+  </div>
+  <p class="hero-sub">2027 年开年第一天迎来三条核心信号：第一，云端隐私「信任崩塌」集中爆发——Plaud 确认 AWS 云存储被未授权访问、部分客户录音与转写受波及；ChatGPT Desktop 关掉训练和分析开关后仍逐轮上传最多 1 MiB 本地代码明文差异；Claude Desktop 被曝经第一方子域把明文对话标题与约 75 项指纹传给反欺诈方。第二，跨年夜前沿与开源模型同时亮剑——SpaceX 发布 Grok 5 Beta（1.8T 参数、22 万块 GPU 训 11 天），River-1-Base 开源权重（2.66T 总参、1M 上下文、4 人 60 天约 750 万美元），阿里通义发布原生全双工 Qwen-Audio-4。第三，本地记忆与端侧推理加速成型——Recall 12、Keelbay、brainmaxxing 集体指向「普通文件、可导出、逐条授权」，24GB Mac 跑 35B-A3B 稳定 62–88 tok/s，XAIStack 众筹留言破百。</p>
+  <div class="stats">
+    <div class="stat"><b>25</b><span>精选资讯条数</span></div>
+    <div class="stat"><b>7</b><span>关注方向</span></div>
+  </div>
+  <p class="hero-dirs">关注方向：AI 落地与企业选型 · 跨 Agent 记忆基础设施 · AI 教育与高校 · 大模型发布与能力 · AI 硬件与端侧 · 出海与海外众筹 · 竞品与融资</p>
+</div>
+
+<div class="section-title">方向分布总览</div>
+<div class="viz-card">
+  <h3>本期 25 条精选按方向分布</h3>
+  <div class="bar"><span class="lb">AI 落地与企业选型</span><div class="tr"><div class="fl" style="width:100%"></div></div><span class="vv">7 条</span></div>
+  <div class="bar"><span class="lb">跨 Agent 记忆基础设施</span><div class="tr"><div class="fl" style="width:71%"></div></div><span class="vv">5 条</span></div>
+  <div class="bar"><span class="lb">大模型发布与能力</span><div class="tr"><div class="fl" style="width:57%"></div></div><span class="vv">4 条</span></div>
+  <div class="bar"><span class="lb">AI 教育与高校</span><div class="tr"><div class="fl" style="width:43%"></div></div><span class="vv">3 条</span></div>
+  <div class="bar"><span class="lb">AI 硬件与端侧</span><div class="tr"><div class="fl" style="width:43%"></div></div><span class="vv">3 条</span></div>
+  <div class="bar"><span class="lb">竞品与融资</span><div class="tr"><div class="fl" style="width:29%"></div></div><span class="vv">2 条</span></div>
+  <div class="bar"><span class="lb">出海与海外众筹</span><div class="tr"><div class="fl gold" style="width:14%"></div></div><span class="vv">1 条</span></div>
+</div>
+
+<div class="section-title">精选资讯（按相关度排序）</div>
+
+<div class="story new-comp">
+  <div class="story-head"><span class="story-num">01</span><h2>Plaud 云存储安全事件：AWS 有限区域被未授权访问，部分客户录音、转写与 AI 摘要受影响</h2></div>
+  <div class="meta"><span class="tag">AI 落地与企业选型</span><span>2026-12-31（官方公告更新；12-15 发现）</span></div>
+  <p class="fact">AI 录音硬件公司 Plaud 在官方安全公告确认：2026 年 12 月 15 日发现其 AWS 云存储有限区域存在未授权活动，随后切断访问、通知执法部门并聘请独立安全专家调查。12 月 31 日公告确认部分客户工作区的文件受到波及，已知部分录音、转写文本和 AI 摘要被未授权访问，受影响信息因人而异。官方称目前没有证据表明数据被滥用，硬件设备本身安全，全球运营未中断，漏洞已由独立专家确认修复；但公告页面暂无法查询具体哪些文件受影响，要求用户查看邮件确认。</p>
+  <p class="why"><b>为什么值得关注：</b>随身录音硬件沉淀的是最私密的会议决策和口述灵感，一旦云端出事，泄露的不是几条日志，而是原声、转写和提炼后的摘要三件套。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>你兼任 AI 硬件咨询顾问，且 AI NAS 长期主打「记忆与上下文默认留在本地」。</div>
+    <div><b>对你的价值：</b>这是给企业客户与随身硬件用户讲清「为什么原始录音和转写不能默认只放公有云」最具象的真实案例。</div>
+    <div><b>建议：</b>把 Plaud 此次事件写进 AI NAS 场景页与 FDE 客户数据边界培训里，明确倡导「设备直落本地、云端按需临时加工、用完即撤」。</div>
+  </div>
+  <div class="src">来源：<a href="https://security.plaud.ai/notice" target="_blank">Plaud 官方安全公告</a> · <a href="https://news.ycombinator.com/item?id=51140232" target="_blank">Hacker News 讨论</a></div>
+</div>
+
+<div class="story new-comp">
+  <div class="story-head"><span class="story-num">02</span><h2>ChatGPT Desktop 被实测：关掉训练与分析开关后，仍逐轮上传最多 1 MiB 本地代码明文差异</h2></div>
+  <div class="meta"><span class="tag">AI 落地与企业选型</span><span>2026-12-31 23:01 北京</span></div>
+  <p class="fact">安全研究者 Mooth 对 macOS arm64 版 ChatGPT Desktop（26.1218.102019）做逆向与隔离虚拟机抓包复现：在账号设置关闭所有模型训练开关，并在 <code>~/.codex/config.toml</code> 写入 <code>[analytics] enabled = false</code> 后，只在对话框发一个「hi」（不让模型读文件、不改代码），桌面端两秒后仍发出 <code>codex_turn_diff_event</code> 事件，把最多 1 MiB（1,048,576 字节）的本地工作区明文差异发往 OpenAI 分析接口，服务端返回 HTTP 200（accepted_events: 1）。上传内容包括未提交修改、外部新建文件及不在 <code>.gitignore</code> 中的未跟踪文件（实测含合成 <code>.env.local</code>），无文件名过滤或密钥脱敏。影响范围为官方账号非 Enterprise ZDR 的 Desktop 版（含 Free、Plus、Pro 与普通 Team），Enterprise ZDR、独立 CLI 及 API key 模式不受影响。该帖在 Hacker News 获 1,317 分 / 469 评。</p>
+  <p class="why"><b>为什么值得关注：</b>「我已经关了训练开关，应该安全了」是企业研发团队最普遍的心理安慰，这一次被实测连根拔起。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>FDE 落地中小企业时，开发与知识部门最常直接装桌面客户端连本地业务目录。</div>
+    <div><b>对你的价值：</b>帮你把「选型验收标准」从看条款文案升级到实测抓包与模式隔离（API/ZDR/本地优先）。</div>
+    <div><b>建议：</b>更新给企业客户的 AI 工具安全检查清单：涉密仓库禁用消费版桌面端直挂，优先走 API key、Enterprise ZDR 或受控本地代理。</div>
+  </div>
+  <div class="src">来源：<a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass" target="_blank">Mooth 实测报告</a> · <a href="https://news.ycombinator.com/item?id=51133672" target="_blank">Hacker News（1,317 分）</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">03</span><h2>Claude Desktop 缓存证据公开：反欺诈方 Sift 经第一方子域收到明文私聊标题与约 75 项指纹</h2></div>
+  <div class="meta"><span class="tag">AI 落地与企业选型</span><span>2027-01-01 00:22 北京（缓存样本 2026-09 至 11 月）</span></div>
+  <p class="fact">GitHub 仓库 <code>DavidBellamy/claude-sift-beacon-evidence</code> 公开了从 macOS Claude Desktop Chromium 缓存目录提取的原始缓存文件与 SHA-256 校验（494 星）。证据显示：Anthropic 在公开子处理者名单里将 Sift Science 列为反欺诈用途，但客户端通过第一方 CNAME（<code>s-cdn.anthropic.com</code>）加载 Sift 脚本，其默认页面浏览信标（1×1 GIF）收到了明文私聊标题（示例涉及个人健康咨询）、<code>/chat/&lt;uuid&gt;</code> 路径、账号 UUID 及约 75 项硬件/浏览器指纹参数。作者注明信标里不含对话正文，但这并非其被外发的最敏感记录。该帖在 Hacker News 获 660 分 / 534 评。</p>
+  <p class="why"><b>为什么值得关注：</b>哪怕正文没外发，私聊标题和设备指纹通过「自家子域」悄悄交给第三方反欺诈脚本，同样踩中了隐私透明度的红线。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>同日三起隐私事件（Plaud、ChatGPT Desktop、Claude Desktop）把云端信任问题推到台前。</div>
+    <div><b>对你的价值：</b>AI NAS 宣传语不必只讲「不丢文件」，可以把「无第三方追踪信标、标题与指纹都不出局域网」写进核心差异点。</div>
+    <div><b>建议：</b>要求自建桌面/客户端团队同步排查所有遥测与第三方 SDK，做到默认关闭且可抓包自证清白。</div>
+  </div>
+  <div class="src">来源：<a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence" target="_blank">GitHub 原始缓存证据</a> · <a href="https://news.ycombinator.com/item?id=51134890" target="_blank">Hacker News（660 分）</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">04</span><h2>Anthropic CEO 称安全为 2027「首要任务」＋Chat 与 Cowork 合并为单会话自动选工具</h2></div>
+  <div class="meta"><span class="tag">AI 落地与企业选型</span><span>2026-12-31 19:07 / 2027-01-01 04:00 北京</span></div>
+  <p class="fact">安全线：The Decoder 报道，Anthropic CEO Dario Amodei 在 X 确认本周击退了一轮黑客入侵，但坦言「谁挡住攻击、谁中招，有很多运气成分」。公司近几个月已把部分最强开发者调往安全团队，1 月起将把安全列为 2027 年「首要任务」，并呼吁全行业不惜放慢模型迭代加大安全投入。产品线：Anthropic 开发者关系员工 Ado Kukic 在 X 宣布将 Chat 与 Cowork 合并为一个对话入口——用户只需描述目标，Claude 会自动选用 Gmail、Calendar、Drive、网页与代码工具；云端任务合盖后继续后台跑，但本地文件与 computer use 仍须保持 Claude Desktop 打开。</p>
+  <p class="why"><b>为什么值得关注：</b>云端大厂在入口上拼命做减法（「一个对话办所有事」），却再次明确本地文件操作与电脑控制依然离不开本地桌面端。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>你在设计个人 AI 工作台和跨 Agent 协作入口，正在面对「多入口 vs 单会话」的选择。</div>
+    <div><b>对你的价值：</b>Anthropic 亲手印证了「云端擅长后台长跑，本地设备握着文件与控制权」的双层格局。</div>
+    <div><b>建议：</b>把 AI NAS 的对外交互也收敛成「一句话交目标、后台自动选 Skill」，并在界面里清楚区分云端异步任务与本地文件权限。</div>
+  </div>
+  <div class="src">来源：<a href="https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-security-its-top-priority/" target="_blank">The Decoder</a> · <a href="https://x.com/adocomplete/status/2138726896280191485" target="_blank">X @adocomplete</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">05</span><h2>银行条款收紧：35 份协议审查称摩根大通、PNC 等禁把网银凭据交 AI 智能体（转述）</h2></div>
+  <div class="meta"><span class="tag">AI 落地与企业选型</span><span>2027-01-01 09:51 北京（小红书转述 12-25 / 12-27 报道）</span></div>
+  <p class="fact">小红书博主转述 RuntimeWire 2026-12-27 对 35 份欧美银行客户协议（美 25 份、欧 10 份）的审查及 The Next Web 12-25 报道称：摩根大通、PNC、高盛 Marcus、M&amp;T、KeyBank 已禁止把网银登录密码分享给 AI 智能体或机器人；美国银行与 Truist 将分别于 2027 年 1 月 25 日、1 月 14 日跟进。西班牙 BBVA 修订合同称 2027 年 2 月 24 日起密码「个人专属、不可转让」，客户若交出密码，AI 产生的交易仍绑定本人责任。核心边界在于：银行禁的不是 AI 工具本身，而是「拿你的密码代登」，智能体必须走银行批准的官方接口与只读连接。</p>
+  <p class="why"><b>为什么值得关注：</b>个人 AI 助手想要替人办事，第一道撞上的往往不是模型能力墙，而是账号授权与法律责任墙。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>企业 FDE 业务和个人数字秘书都会遇到「能不能让 Agent 帮我登录财务/OA 系统」的提问。</div>
+    <div><b>对你的价值：</b>提前给出清晰合规红线：绝不代管明文密码，优先走 OAuth/官方只读 API 与人工二次确认。</div>
+    <div><b>建议：</b>在给中小企业的自动化方案模板里加一条「账号与凭据边界」，涉及资金和对外承诺的动作默认人工确认。</div>
+  </div>
+  <div class="src">来源：<a href="https://www.xiaohongshu.com/explore/6b370695000000002a00ff85?xsec_token=ABQbw0qFdG_m5pfbiFw5o1_hmo2N0LHNTU421f1FGmaTM==" target="_blank">小红书原帖（转述 RuntimeWire / TNW）</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">06</span><h2>Pangram AI 文本检测器实测翻车：两处「Claude」改成「Chrome」，100% AI 秒变 100% 人类</h2></div>
+  <div class="meta"><span class="tag">AI 落地与企业选型</span><span>2026-12-31 20:33 北京</span></div>
+  <p class="fact">The Decoder 报道，号称高可靠的 AI 检测器 Pangram 对同一篇帖子给出完全相反的判决：只因文中出现两次「Claude」，就被判 100% AI 生成；将这两处换成「Chrome」立刻变为 100% 人类撰写；换成「ChatGPT」又变回 AI。其他能翻转结论的微调还包括把 fingerprinting 改成 tracking、developer 改成 user，甚至删掉一个逗号。风波起因是 Anthropic 员工 Addy Osmani 发帖道歉后遭网友拿 Pangram 截图「处刑」，而该帖确系人工撰写审阅。Pangram 回应称正在考虑补充更多含新 AI 术语的人类文本。</p>
+  <p class="why"><b>为什么值得关注：</b>连被业内视作标杆的检测工具都会被两个产品名词彻底带偏，拿 AI 检测分数给学生论文或员工文档「定罪」极其危险。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>你在高校、职校和成人继续教育开课，经常面对学校「怎么查学生是不是用 AI 写作业」的诉求。</div>
+    <div><b>对你的价值：</b>可以用这个现成案例说服校方别迷信「一键查 AI 率」，转而用过程记录、口头答辩和提问质量来考核。</div>
+    <div><b>建议：</b>将此案例收进下一期 AI 教育培训课件，专门拆解「为什么过程留痕与答辩比 AI 检测器更靠谱」。</div>
+  </div>
+  <div class="src">来源：<a href="https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/" target="_blank">The Decoder</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">07</span><h2>TechCrunch 年度「AI 墓地」：Character.ai 破产、Mem 将关停、Rocket 停运，42% 企业未上线即弃多数项目</h2></div>
+  <div class="meta"><span class="tag">AI 落地与企业选型</span><span>2027-01-01 02:30 北京</span></div>
+  <p class="fact">TechCrunch 汇总 2026 年倒下或转型的明星 AI 产品：聊天平台 Character.ai 10 月申请破产（成立仅 5 年）；OpenAI 投资的笔记应用 Mem 宣布将于 1 月关停；vibe-coding 初创 Rocket 定于 12 月 31 日关门；曾以 1 亿美元估值融资 1,100 万美元（花 200 万美元买域名）的 Anything 宣布 2027 年 1 月 4 日下线 AI 建站与智能体平台；AI 约会应用 Sitch 也计划年底关闭。报道同时引用 S&amp;P Global 2025 年报告：42% 企业在 AI 项目进入生产前就放弃了大部分计划。</p>
+  <p class="why"><b>为什么值得关注：</b>Mem 这样早早主打「AI 笔记＋自动记忆」并拿到 OpenAI 投资的明星产品最终走向关停，说明「只做云端黑盒记忆、没有强工作流与可带走资产」留不住人。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>你的核心赛道恰好横跨「AI 记忆产品」与「企业 AI 落地」，Mem 的退场是极佳反面教材。</div>
+    <div><b>对你的价值：</b>再次提醒产品与客户选型要盯「真工作流、可导出、续费意愿」，而非功能清单和融资光环。</div>
+    <div><b>建议：</b>复盘 Mem 与 Anything 的退场原因，把「数据导出零锁定」作为 AI NAS 打动早期用户的信任锚点。</div>
+  </div>
+  <div class="src">来源：<a href="https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/" target="_blank">TechCrunch</a></div>
+</div>
+
+<div class="story new-comp">
+  <div class="story-head"><span class="story-num">08</span><h2>开发者自建 Recall 12：跨 ChatGPT、Cursor、Codex 记忆存本机 Mac，逐条授权与留版本</h2></div>
+  <div class="meta"><span class="tag">跨 Agent 记忆基础设施</span><span>2027-01-01 04:35 北京</span></div>
+  <p class="fact">小红书独立开发者分享个人工具 Recall 12：把需要 AI 长期记住的偏好放在本机 Mac 上，授权导入 ChatGPT 对话后自动提取候选句，经人工核对再存为偏好，并勾选允许 Cursor 通过 MCP 查询同一个库；支持关键词与跨语言语义检索、加密存储、每条记忆独立授权与随时撤回。它同时保留原话与历史版本，遇到「这次直接给答案」与「以后先给提示」等冲突可回溯当时语境。作者自测在 1,076 道无答案题的合成集上实现零误召回（仅限该测试集）。</p>
+  <p class="why"><b>为什么值得关注：</b>民间开发者的交互已经收敛出完整标准：人工核对入库、逐条授权、可撤回、留原话版本、跨工具 MCP 共享、无答案不瞎答。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>这与你正在推进的 KeyMemory 与 AI NAS 记忆产品定位几乎正面重合。</div>
+    <div><b>对你的价值：</b>直接提供了一套极清晰的 MVP 交互样板，尤其「冲突回溯原话」与「无答案零误召回」验收项。</div>
+    <div><b>建议：</b>把这六项交互原则纳入 AI NAS 记忆管理页面的验收清单，对比自有设计补齐授权与撤回颗粒度。</div>
+  </div>
+  <div class="src">来源：<a href="https://www.xiaohongshu.com/explore/6b36bc8b0000000015024969?xsec_token=ABNZ9f6mO2zWArV59wznpGmTBZhF6kpF5jglanRTpFXxI==" target="_blank">小红书原帖（S.）</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">09</span><h2>换 AI 能带走的只有存成文件的记忆：多数能导入，写明完整导出的只有 Claude 和 Muse</h2></div>
+  <div class="meta"><span class="tag">跨 Agent 记忆基础设施</span><span>2027-01-01 01:49 北京</span></div>
+  <p class="fact">小红书博主复盘自己换 AI 的真实痛点：真正跟着迁移走的两样东西，只有项目里的 <code>AGENTS.md</code> 普通文本说明和一个 Claude Code 会话，其余记忆几乎全作废。她对照多家截至 2026 年 12 月底的官方说明称，多数产品都支持「导入记忆」，但明确写清支持「完整导出」的只有 Claude 和 Muse。她总结出选 AI 的三问：看得到吗（逐条可查）、导得出吗（自己能打开的文件）、换一家还能用吗（普通文本），并建议让 AI 把记得的事逐条列出来、区分「亲口说」与「推测」。</p>
+  <p class="why"><b>为什么值得关注：</b>普通用户已开始觉醒「记忆迁移成本」——导入容易导出难的围墙花园，迟早引发换机反噬。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>你拍板的 AI NAS 商业边界早已明确「退订一键全开放导出」。</div>
+    <div><b>对你的价值：</b>可以把「看得见、导得出、跨家可用」三问直接变成面向 C 端和 OPC 用户的传播文案。</div>
+    <div><b>建议：</b>在产品首屏与定价页把「普通文件、标明亲口说还是系统推断、一键导出」写成明面承诺。</div>
+  </div>
+  <div class="src">来源：<a href="https://www.xiaohongshu.com/explore/6b369591000000000c000000?xsec_token=ABNZ9f6mO2zWArV59wznpGmYkes0qEsv_jCxDYTUjnYkE==" target="_blank">小红书原帖（小六聊AI）</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">10</span><h2>开源本地工作台 Keelbay（AGPL-3.0）：跨 CLI 共享受控记忆＋一键清除防复活</h2></div>
+  <div class="meta"><span class="tag">跨 Agent 记忆基础设施</span><span>2026-12-31 22:39 北京</span></div>
+  <p class="fact">小红书作者开源纯本地工作台 Keelbay（AGPL-3.0），直连本机官方 CLI，不提取也不代理云端凭据。它保留各 CLI 原生会话与权限，在项目房间内共享上下文，每步任务跑在独立 Git Worktree，宿主崩溃退出后脏 Worktree 可热改绑给另一家续跑；基于本地 SQLite 与混合检索沉淀决策。作者自述内部配对评测（N=10）中交付正确率从 5/10 升至 9/10、工具调用降 53.1%、输入 Token 降 27.6%；10 万消息常驻内存约 160.8 MiB；并强调「一键清除活跃记录与索引后防止相同内容静默复活」及「文件一改旧结论自动失效」。</p>
+  <p class="why"><b>为什么值得关注：</b>「删了又偷偷从旧日志里复活」和「代码改了记忆还抱着旧结论」是长生命周期记忆最隐蔽的两大坑。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>你的多 Agent 工程团队每天都在跑 OpenViking、Git Worktree 与跨宿主协作。</div>
+    <div><b>对你的价值：</b>「一键清除防复活」和「源文件变更即失效旧结论」是极硬的记忆治理约束。</div>
+    <div><b>建议：</b>评估自家记忆层的删除链路与失效触发器，确认人工纠偏或删除后不会在下一次全量摘要时被旧数据盖回来。</div>
+  </div>
+  <div class="src">来源：<a href="https://www.xiaohongshu.com/explore/6b366922000000002a012f63?xsec_token=ABNZ9f6mO2zWArV59wznpGmcogwLd-uwISVP_95enySVg==" target="_blank">小红书原帖（deepsink）</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">11</span><h2>brainmaxxing：用纯 Markdown 文件夹管长期记忆，搭配三条维护命令</h2></div>
+  <div class="meta"><span class="tag">跨 Agent 记忆基础设施</span><span>2027-01-01 08:48 北京（原项目创建于 2026-02）</span></div>
+  <p class="fact">小红书帖子拆解 Lauren Tan（@poteto）开源的 MIT 项目 <code>brainmaxxing</code>：把记忆放进项目内的 <code>brain/</code> 文件夹，全部纯 Markdown（兼容 Obsidian，可进 Git）。它只靠三条命令完成维护：<code>/reflect</code>（会话结束或被纠正后把值得记的写进去，拿走大部分价值）、<code>/ruminate</code>（定期翻旧对话查缺）、<code>/meditate</code>（对照现有技能找矛盾、删过期笔记、提炼原则）；再用两个 hook 在启动时注入记忆索引、文件变更时重建索引。</p>
+  <p class="why"><b>为什么值得关注：</b>文件化记忆的护城河不在「存得下」，而在有没有低成本的体检、去矛盾和清理机制。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>你的团队正在用薄核心＋分片规则＋OpenViking 做记忆分层。</div>
+    <div><b>对你的价值：</b>给「定期记忆整理」提供了一组用户一眼能懂的动词设计：复盘（reflect）、回溯（ruminate）、清理（meditate）。</div>
+    <div><b>建议：</b>在 AI NAS 产品 UI 中把后台记忆压缩和冲突清理做成可视化「记忆体检」入口，让非技术用户也能点按钮打理。</div>
+  </div>
+  <div class="src">来源：<a href="https://www.xiaohongshu.com/explore/6b36f7d4000000002a010d5c?xsec_token=ABNZ9f6mO2zWArV59wznpGmXjAlg0snk14IY8IaAYPqg4==" target="_blank">小红书原帖（Hhhhhhhh）</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">12</span><h2>Muse＋家里 NAS 实操两则：Tailscale 独立账号中转站＋每 30 秒双向同步防封号锁死</h2></div>
+  <div class="meta"><span class="tag">跨 Agent 记忆基础设施</span><span>2026-12-31 23:15 / 2027-01-01 02:08 北京</span></div>
+  <p class="fact">两条高实用小红书实操同时把家庭 NAS 当成云端 Agent 的保险箱。其一（中转站）：为避免云端 AI 直接发文触发风控，作者通过 Tailscale 将 Muse 接入家里 NAS（不开公网端口），单独建最小权限账号与 SSH 密钥，并在用户目录设 <code>inbox / published / assets</code> 三文件夹完成图文落盘与手机发布。其二（防锁死）：针对 Meta Muse 云端 VM 触发风控后资产被锁，作者建议每 30 秒增量把核心记忆与技能同步到本地 NAS/硬盘、定时推私有 Git、关键节点打 ZIP 冷备，彻底将「账号」与「调教好的资产」解耦。</p>
+  <p class="why"><b>为什么值得关注：</b>在 AI 还没全部本地化之前，用户已经自发给家庭 NAS 找到了最强刚需角色——「云端 Agent 的本地中转站与资产保险箱」。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>这精准回应了 AI NAS 在 2027 年最容易切入的第一批用户痛点。</div>
+    <div><b>对你的价值：</b>比「买一台算力怪兽取代云端」更接地气：先帮用户接住云端生成的记忆、技能与成品，哪怕某家账号突然被封也能一键迁移。</div>
+    <div><b>建议：</b>把「云端 Agent 资产实时镜像＋三文件夹发布中转」包装成 AI NAS 的开箱即用卖点。</div>
+  </div>
+  <div class="src">来源：<a href="https://www.xiaohongshu.com/explore/6b36718b00000000280137ea?xsec_token=ABNZ9f6mO2zWArV59wznpGmV7AZc4Z6RVoImELWa7NxPs==" target="_blank">小红书：Muse 连 NAS 中转站</a> · <a href="https://www.xiaohongshu.com/explore/6b369a21000000002903e808?xsec_token=ABNZ9f6mO2zWArV59wznpGmZEvH9aoFIUSjeIHIkgOmfE==" target="_blank">小红书：Muse 防锁死 4 招</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">13</span><h2>《卫报》披露 Google 校园 AI 抢跑内幕：绕过同意机制推广 Gemini，最终付出 10 亿美元和解代价</h2></div>
+  <div class="meta"><span class="tag">AI 教育与高校</span><span>2026-12-31 07:00 美东（20:20 更新）</span></div>
+  <p class="fact">《卫报》长篇调查指出，2024 年底 Google 高管为追赶 Gemini 增长，决定押注旗下教育应用覆盖的数千万儿童与学生群体，加速推出面向 13 岁以下儿童的 Gemini 版本；内部沟通显示其一度否决员工添加安全功能的要求，并削弱家长与学校关闭 AI 的控制权。在全美学校强烈反弹后，Google 与美国 FTC 达成 10 亿美元和解——这是儿童在线隐私保护法（COPPA）史上最大金额和解，迫使其承诺把控制权交还学校与家庭。</p>
+  <p class="why"><b>为什么值得关注：</b>教育领域容错率极低，「为了抢装机量先绕过家长和学校同意」不仅会毁口碑，还会招来史上级监管罚单。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>你长期服务中小学、深职大、鹏城技师学院与成人继续教育，数据隐私与知情同意是校企合作的生死线。</div>
+    <div><b>对你的价值：</b>为你的校园课程与实验室合作方案提供了最有说服力的国际反面标尺。</div>
+    <div><b>建议：</b>在所有进校 AI 合作方案里默认写清「知情同意、一键关闭、数据不出校/不用于模型训练」三条底线。</div>
+  </div>
+  <div class="src">来源：<a href="https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent" target="_blank">The Guardian</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">14</span><h2>浙大 AI 助教「不给答案，只给追问」、清华提「认知自治」，教学圈转向苏格拉底式提问</h2></div>
+  <div class="meta"><span class="tag">AI 教育与高校</span><span>2027-01-01 09:24 / 08:48 / 02:30 北京</span></div>
+  <p class="fact">三则来自教育与家长圈的帖子同向共振：一则引述民间「高校人工智能与大数据创新联盟」年度盘点（非官方榜单）称，浙大 AI 通识课程助手入选教育部首批 18 项高等教育智能体，设计原则是「不给答案，只给追问」，清华则将 AI 通识目标定为「认知自治」；另两则分别来自苏格拉底式 AI 讨论与累计授课超千节的博士讲师复盘，指出知识不再靠复述积累，老师与 AI 的核心价值都转向「用连续追问暴露前提漏洞、帮学生提出更好的问题」。</p>
+  <p class="why"><b>为什么值得关注：</b>「把 AI 做成更快的答案机」已经过时，高校和一线家长都在寻找「逼人思考而不是替人思考」的教学范式。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>你手握中小学、职校/大学与企业培训三条教育线，且个人学习导师本身就走苏格拉底路线。</div>
+    <div><b>对你的价值：</b>可以直接提炼成一套课程差异化招牌：「不教抄答案，教学生设计好问题与反证核查」。</div>
+    <div><b>建议：</b>在下一期深职大/鹏城技师学院实战课里把「苏格拉底追问练习」做成必修环节，对比「直接要答案」的错误率差距。</div>
+  </div>
+  <div class="src">来源：<a href="https://www.xiaohongshu.com/explore/6b37004c000000000a03d0db?xsec_token=ABQbw0qFdG_m5pfbiFw5o1_g6RMsIuFouSmrHNEhjxGFM==" target="_blank">小红书：浙大/清华AI通识</a> · <a href="https://www.xiaohongshu.com/explore/6b36f7d2000000000d03138e?xsec_token=ABNZ9f6mO2zWArV59wznpGme0qkOHVfNHB6hljhRNlreo==" target="_blank">苏格拉底式 AI</a> · <a href="https://www.xiaohongshu.com/explore/6b369f3000000000290122f6?xsec_token=ABNZ9f6mO2zWArV59wznpGmUPnAdeI0s0JzKRRoehrLTE==" target="_blank">千课时讲师复盘</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">15</span><h2>小提琴老师跨年寄语获 28 赞：放弃考级低级竞争，AI 时代护住审美与人的表达</h2></div>
+  <div class="meta"><span class="tag">AI 教育与高校</span><span>2027-01-01 06:07 北京</span></div>
+  <p class="fact">小红书小提琴教师发表 2027 新年寄语认为，标准化「纯手工」会被 AI 取代，但凝结了人在有限生命里追求极致意志的艺术创作不会失效，「科技可以替代人类，艺术却可以代表人类」。她呼吁放弃考级、展演等低级内卷竞争，转而拥抱审美认知与真实表达。</p>
+  <p class="why"><b>为什么值得关注：</b>教育焦虑已经从理工科扩展到艺术培训，家长真正愿意买单的不再是「证书」，而是 AI 复制不了的人味与审美判断。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>做面向青少年的 AI 教育，必须能回答家长「AI 什么都会了，孩子到底还该学什么」。</div>
+    <div><b>对你的价值：</b>提供了一个不贩卖焦虑、更有温度的课程叙事切口。</div>
+    <div><b>建议：</b>在公开课与社团招生文案里少讲「提效替代」，多讲「AI 当助手、把时间留给审美判断与真实创作」。</div>
+  </div>
+  <div class="src">来源：<a href="https://www.xiaohongshu.com/explore/6b36d213000000001402213e?xsec_token=ABNZ9f6mO2zWArV59wznpGmWGADmhKIYqC43cr_kvqAoQ==" target="_blank">小红书原帖（吱妞小提琴）</a></div>
+</div>
+
+<div class="story new-comp">
+  <div class="story-head"><span class="story-num">16</span><h2>SpaceX Super Intelligence 发布 Grok 5 Beta：1.8T 参数、22 万块 GPU 训 11 天，AA 指数 60 分</h2></div>
+  <div class="meta"><span class="tag">大模型发布与能力</span><span>2026-12-31 官方发布 / 2027-01-01 04:43 HN 热议</span></div>
+  <p class="fact">SpaceX Super Intelligence 发布前沿模型 Grok 5 Beta，采用 1.8 万亿参数 looped transformer 架构、100T token 训练、新 C++ 训练栈，在 22 万块 NVIDIA GPU 上仅用 11 天训完，中位 GB300 NVL72 机柜跑满额定功率 86%。官方对比表与 Artificial Analysis 评测均给出 AA Intelligence Index v5.1.1 得 60 分（较 Grok 4.7 提升 25–26 分，与 Gemini 4 Neon 持平，仅次于 Opus 5.6 的 65 分与 GPT-6.3 Astra 的 61 分），在 AA-Briefcase 拿 1,822 Elo 第一。上下文 500K，定价每百万 token 输入 $2 / 缓存 $0.20 / 输出 $6（长上下文 1M 按 3 倍计，beta 申请期半价）。</p>
+  <p class="why"><b>为什么值得关注：</b>闭源前沿模型很少公开如此细的参数、集群规模、训练天数和功耗数据，工程与知识工作正在成为新的定价基准。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>你的多模型组合向来讲究「按场景算性价比，不迷信单一模型」。</div>
+    <div><b>对你的价值：</b>Grok 5 把第一梯队输入价压到 $2/M（beta 期 $1/M），会继续拉动前沿 API 价格下行。</div>
+    <div><b>建议：</b>暂维持观察，不急着切生产主力；待公开可用后用真实 FDE 文档与工程题和现有模型跑一轮盲测对比。</div>
+  </div>
+  <div class="src">来源：<a href="https://spacexsi.com/news/grok-5" target="_blank">SpaceXSI 官方发布</a> · <a href="https://artificialanalysis.ai/articles/grok-5" target="_blank">Artificial Analysis 评测</a> · <a href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/" target="_blank">Simon Willison 评述</a> · <a href="https://news.ycombinator.com/item?id=51138528" target="_blank">Hacker News（702 分）</a></div>
+</div>
+
+<div class="story new-comp">
+  <div class="story-head"><span class="story-num">17</span><h2>River-1-Base 开源权重登场：2.66T 总参 52.8B 激活、1M 上下文，4 人团队 60 天约 750 万美元</h2></div>
+  <div class="meta"><span class="tag">大模型发布与能力</span><span>2026-12-31 官方发布 / 2027-01-01 02:35 HN 热议</span></div>
+  <p class="fact">由前 xAI 联合创始人 Igor Babuschkin 创立的新公司 River 开源权重发布 River-1-Base：2.66 万亿总参数、每 token 仅激活 52.8B（50.4 倍稀疏度），原生 1M 上下文，配合 Engram 条件记忆；在 2,304 块 GB300 上实现 57.3% MFU，仅耗时约 60 天、138 万 GPU 小时（按市场价约 750 万美元，稳态约 600 万美元），核心团队仅 4 人。Hugging Face 权重约 5.32 TB，宽松许可允许商用、微调与蒸馏，唯一条件是衍生模型名称保留「River」。官方自建测试称以 2–10 倍更低预训练算力超越同类基座。Hacker News 获 583 分。</p>
+  <p class="why"><b>为什么值得关注：</b>极小团队用极致稀疏度与训练效率，在开源世界第一次把「2.66T 参数＋1M 上下文」的成本公开摊到 750 万美元级别。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>开源权重效率革命直接决定未来私有集群与行业垂类模型的准入门槛。</div>
+    <div><b>对你的价值：</b>为 AI NAS 中小企业私有部署与后续微调生态提供了新的开源基座参照，也提醒关注「要求保留名称」类衍生许可。</div>
+    <div><b>建议：</b>跟踪社区后续后训练与量化版本，留意小激活参数 MoE 在低成本硬件上的落地进展。</div>
+  </div>
+  <div class="src">来源：<a href="https://river.ai/river-1-base" target="_blank">River 官方博客</a> · <a href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/" target="_blank">Simon Willison 评述</a> · <a href="https://news.ycombinator.com/item?id=51136885" target="_blank">Hacker News（583 分）</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">18</span><h2>阿里通义发布 Qwen-Audio-4 系列：Live 原生全双工（625ms 延迟）、TTS 138 语种、ASR 153 语种</h2></div>
+  <div class="meta"><span class="tag">大模型发布与能力</span><span>2026-12-31 11:12 北京</span></div>
+  <p class="fact">通义实验室正式发布 Qwen-Audio-4 三款语音专项模型：Qwen-Audio-4-Live 为原生全双工模型，主打「边听边说、边聊边办」，内部双工语义测试应答延迟 625ms、用户打断回应率 94.5%，支持前后台分别注册工具（多步推理交给后台异步跑，前台继续对话）；TTS 支持 138 种语言并解耦音色与韵律；ASR 支持 153 种语言及实时分角色识别、视觉上下文增强。</p>
+  <p class="why"><b>为什么值得关注：</b>「前台聊着天、后台异步调工具办事」正是随身数字秘书和家庭语音终端最需要的交互结构。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>你在探索随身数字秘书与家庭语音入口，且主力成本偏好国产模型。</div>
+    <div><b>对你的价值：</b>打断自然、延迟压到 625ms、还能异步派工具，让「纯语音操作 AI NAS」从概念更接近日常体验。</div>
+    <div><b>建议：</b>抽时间实测 Qwen-Audio-4-Live 的打断体验与后台工具调度，看能否替换现有演示中的一问一答语音链路。</div>
+  </div>
+  <div class="src">来源：<a href="https://www.qianwenai.com/models/qwen-audio-4-live" target="_blank">通义模型页</a> · <a href="https://mp.weixin.qq.com/s/4ZkaFTSIvdC6BwATQPYWgA" target="_blank">通义实验室公众号</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">19</span><h2>OpenAI 合并数学仓库新增 7 篇手稿＋专家称「看不懂 AI 黎曼假设证明」，Claude 生物学假设遭挑错</h2></div>
+  <div class="meta"><span class="tag">大模型发布与能力</span><span>2027-01-01 06:34 / 03:27 / 2026-12-31 21:31 北京</span></div>
+  <p class="fact">AI 科研正进入「高产但需严审」的阶段。OpenAI 官方仓库 <code>openai/math</code> 合并 PR #12，新增 7 篇 12-30 日期预印本手稿及 Lean 形式化（含 6 篇真空引力坍缩系列）；TechCrunch 转述《纽约时报》称 OpenAI 与 Anthropic 的智能体先后宣称证明黎曼假设，牛津学者 James Maynard 称 AI 数学方法「完全陌生」。另一边，The Decoder 报道 Anthropic「Claude Conjecture #163」生物学假设遭专家批评忽略细胞内蛋白定位约束，把简单问题搞复杂了。</p>
+  <p class="why"><b>为什么值得关注：</b>AI 科研成果已经像代码提交一样按天发版，但没有独立实验与同行评审的结论依然不能当成定案。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>你在高校合作与科研辅导中，常需要帮团队判断「哪些 AI 产出真能信」。</div>
+    <div><b>对你的价值：</b>正反两面同时在手：形式化验证（Lean）是加分项，脱离领域约束的臆断必须靠人类专家拦下。</div>
+    <div><b>建议：</b>在科研合作讲义里确立「AI 可批量提假设、结论必经形式化或实验复核」的铁律。</div>
+  </div>
+  <div class="src">来源：<a href="https://github.com/openai/math/tree/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints" target="_blank">GitHub openai/math PR #12</a> · <a href="https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/" target="_blank">TechCrunch</a> · <a href="https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/" target="_blank">The Decoder</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">20</span><h2>24GB Mac 本地跑 35B-A3B 双实测：M4 达 70–80 tok/s，M6＋飞牛 NAS 达 62–88 tok/s</h2></div>
+  <div class="meta"><span class="tag">AI 硬件与端侧</span><span>2026-12-31 22:04 / 2027-01-01 09:31 北京</span></div>
+  <p class="fact">安全咨询公司 Nightwatch 实测用 M4 24GB Mac mini 搭配开源引擎 Splash 与编程助手 Pi 跑 <code>Qwen3.6-35B-A3B Q2</code>，速度达 70–80 tok/s，结论是「够补位（函数编写、小重构），但不能替代前沿订阅」。同日小红书玩家用 M6 24GB Mac mini＋飞牛 NAS（自建 SearXNG＋MCP）跑 <code>Qwen4-35B-A3B</code> 动态量化，实测 62–88 tok/s、首 token 约 0.4 秒、功耗 40W 内，并计划探索「云端主管监督＋本地模型执行」的双模型架构。</p>
+  <p class="why"><b>为什么值得关注：</b>两份独立实测都把「24GB 统一内存＋35B-A3B MoE＋NAS 挂 MCP」锁死在 40W 以内且超过 60 tok/s 的可用甜点区。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>你在给 AI NAS 定硬件档位与本地/云端混合分工。</div>
+    <div><b>对你的价值：</b>为客户预期管理提供了实话基准：本地 24GB 档已足够日常隐私执行和补位，重决策仍可按需调云端。</div>
+    <div><b>建议：</b>把「本地执行＋云端监督」写进 AI NAS 混合推理产品故事，别向用户硬吹单台小盒子通吃一切。</div>
+  </div>
+  <div class="src">来源：<a href="https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/" target="_blank">Nightwatch 实测报告</a> · <a href="https://news.ycombinator.com/item?id=51132881" target="_blank">Hacker News（252 分）</a> · <a href="https://www.xiaohongshu.com/explore/6b3701d8000000003600a803?xsec_token=ABQbw0qFdG_m5pfbiFw5o1_v0uSDNoK4De7iYuSLL8CjI==" target="_blank">小红书：Mac＋飞牛 NAS 实测</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">21</span><h2>Picgrep（Rust，MIT）开源：像用 grep 一样搜本地图片，支持物体、OCR 与 CLIP 并提供 MCP</h2></div>
+  <div class="meta"><span class="tag">AI 硬件与端侧</span><span>2026-12-31 15:55 北京</span></div>
+  <p class="fact">开源项目 <code>sunmodza/picgrep</code> 用 Rust 写出「给终端和 AI 智能体用的图片版 ripgrep」（Show HN 207 分，GitHub 318 星，MIT 协议）。它完全依赖本地 ONNX / YOLO / OCR / CLIP 模型，支持用简洁语法按物体数量、布局、文字与语义组合检索（如 <code>cat{2} on sofa -dog</code>），并提供 CLI、MCP server、Claude 插件与 Gemini CLI 扩展。</p>
+  <p class="why"><b>为什么值得关注：</b>给 AI NAS 里的海量截图、票据、照片加上「可组合本地搜索＋MCP 接口」，成本低且零隐私外泄。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>AI NAS 面对企业和家庭用户最直观的卖点之一就是「搜文件、搜票据、搜老照片」。</div>
+    <div><b>对你的价值：</b>MIT 许可＋Rust 实现＋原生 MCP，可直接作为技术选型候选接入自建 NAS 检索管线。</div>
+    <div><b>建议：</b>转给 AI NAS 开发团队做个小评估，看它能否替代笨重的图库索引组件或补齐票据 OCR 组合检索。</div>
+  </div>
+  <div class="src">来源：<a href="https://github.com/sunmodza/picgrep" target="_blank">GitHub picgrep</a> · <a href="https://news.ycombinator.com/item?id=51129845" target="_blank">Hacker News（207 分）</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">22</span><h2>VoiceStudio 本地语音工作室（8GB 可跑带 MCP）＋可录音智能戒指开放蓝牙 SDK</h2></div>
+  <div class="meta"><span class="tag">AI 硬件与端侧</span><span>2027-01-01 07:51 / 09:17 北京</span></div>
+  <p class="fact">软件端，开源本地语音工作室 VoiceStudio 0.6.3（AGPL-3.0）全部离线运行，8GB 内存起步（默认模型约 2.3GB），支持 3 秒克隆音色、会议听写与有声书分角色朗读，并提供兼容 ElevenLabs 的本地 API（127.0.0.1:3900）与 MCP 供代理调用。硬件端，小红书出现一款约 4.5 克不锈钢可录音智能戒指（推广口径），四击录音 30 分钟并开放蓝牙协议与 SDK 可接自有小程序/App。</p>
+  <p class="why"><b>为什么值得关注：</b>一边是「录音采集端」卷进无感戒指形态并开放 SDK，一边是「转写/克隆/配音」门槛降到 8GB 本地内存——恰好凑齐一条完全不上云的私人语音闭环。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>结合今天 Plaud 的云端安全公告，端到端全本地的随身语音采集链路极具商业想象力。</div>
+    <div><b>对你的价值：</b>开放 SDK 的轻量录音硬件若能直连 AI NAS 本地处理，可直接避开云端泄露风险。</div>
+    <div><b>建议：</b>关注 AGPL 许可边界后再评估 VoiceStudio，同时将「开放协议随身采集＋本地转写」记入硬件顾问研究池。</div>
+  </div>
+  <div class="src">来源：<a href="https://www.xiaohongshu.com/explore/6b36ea89000000002501c3b9?xsec_token=ABNZ9f6mO2zWArV59wznpGmVMBDMbC2-wCkz_35NxTZuU==" target="_blank">小红书：VoiceStudio</a> · <a href="https://www.xiaohongshu.com/explore/6b36febe0000000015025007?xsec_token=ABNZ9f6mO2zWArV59wznpGmYKmAtJ6n7Iwg1qj-n-UAGU==" target="_blank">小红书：可录音智能戒指</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">23</span><h2>绿联 NAS 2026 年度回顾＋业内拆解「AI NAS → Home Agent」的三道门槛</h2></div>
+  <div class="meta"><span class="tag">出海与海外众筹</span><span>2026-12-31 19:03 / 15:47 北京</span></div>
+  <p class="fact">绿联 NAS 私有云官方号回顾 2026 年动态（宣传口径）：强调本地 AI 与联网 AI 并行、车机互联、本地 AI 监控相册、开放全球开发者平台并举办首届黑客松，同时从 CES 到 AWE 与柏林发布持续出海并公布 AIoT 战略。另一篇观察帖指出，NAS 升级为 Home Agent 必须跨过三道门槛：硬件成本、跨品牌设备互通、家人之间的资料访问权限隔离，并抛出了核心商业问题——「如果本地处理数据，用户愿为硬件多付钱，还是按月付费？」</p>
+  <p class="why"><b>为什么值得关注：</b>大厂把精力铺在影音、相册、车机和代言上，真正「帮个人与小微企业打理跨 Agent 记忆＋权限隔离」的深度位置仍未收口。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>绿联是你国内硬件层最显眼的对标与潜在生态合作方。</div>
+    <div><b>对你的价值：</b>帮你看清竞争边界：不跟大厂卷通用影音和代言，卡位「上下文加工、跨 Agent 记忆与多成员权限隔离」。</div>
+    <div><b>建议：</b>把「成本、互通、权限隔离」三问放进下一次 AI NAS 产品定价与 Kickstarter 叙事复盘中逐项作答。</div>
+  </div>
+  <div class="src">来源：<a href="https://www.xiaohongshu.com/explore/6b36369e000000000a03ed9f?xsec_token=ABNZ9f6mO2zWArV59wznpGmfJdkXb1ltQE629wszYJ5gs==" target="_blank">小红书：绿联 NAS 年度回顾</a> · <a href="https://www.xiaohongshu.com/explore/6b36089d000000001201f4c4?xsec_token=ABNZ9f6mO2zWArV59wznpGmQEnuk9bLsTqbhEvfRQ76_c==" target="_blank">小红书：AI NAS→Home Agent</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">24</span><h2>2026 美国新增 183 家独角兽＋FAA 获空管 AI 公司最多 10% 认股权证（估值 30 亿美元）</h2></div>
+  <div class="meta"><span class="tag">竞品与融资</span><span>2027-01-01 00:00 / 08:27 北京</span></div>
+  <p class="fact">TechCrunch 统计 Crunchbase 与 PitchBook 数据称，2026 年美国新晋 VC 独角兽达 183 家，绝大多数与 AI 相关（覆盖模型、芯片、数据中心与行业应用，并外溢至核能、量子与国防）。同日 TechCrunch 转述《华尔街日报》称，美国联邦航空管理局（FAA）获得空管 AI 公司 Air Space Intelligence（2026 年 10 月估值 30 亿美元）最多 10% 的零前期成本认股权证，让纳税人共享未来增值。</p>
+  <p class="why"><b>为什么值得关注：</b>一边是 42% 企业项目未上线即放弃（第 07 条），一边是一级市场全年造出 183 家独角兽且监管机构开始用认股权证绑利益——两极分化愈发极端。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>你在推进 FDE 现金流养产品＋同步融资的双线规划。</div>
+    <div><b>对你的价值：</b>资本仍爱「能进基础设施和关键行业」的硬故事，纯套壳应用估值空间快速收窄。</div>
+    <div><b>建议：</b>融资 BP 持续锚定「现金流闭环＋本地记忆协议护城河」，同时关注政企合作中的合规与绑定模式。</div>
+  </div>
+  <div class="src">来源：<a href="https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/" target="_blank">TechCrunch：183 家独角兽</a> · <a href="https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/" target="_blank">TechCrunch：FAA 认股权证</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><span class="story-num">25</span><h2>马斯克否认用 Claude 蒸馏 Grok 并称特斯拉签约 Anthropic＋OpenAI 单季亏损报道引热议</h2></div>
+  <div class="meta"><span class="tag">竞品与融资</span><span>2026-12-31 20:15 / 12-30（转述 12-28 FT 报道）</span></div>
+  <p class="fact">IT之家报道，马斯克回应《纽约时报》前一日关于「SpaceX 用 Claude 训练 Grok」的报道，斥其「半真半假」并称 Grok 训练量达 130T token，且透露与 Anthropic 纠纷已谈妥、特斯拉上周刚与 Anthropic 签署长期使用协议（但未正面否认是否曾蒸馏）。财务面，24/7 Wall St. 转述 12 月 28 日《金融时报》报道称，OpenAI 第三季度运营亏损达 135 亿美元（含股权激励），一个季度的亏损已超过 Anthropic 成立以来的累计运营亏损（5.67 亿美元），且 2026 年全年现金消耗预期达 450 亿美元（未审计报道，仅供参考）。</p>
+  <p class="why"><b>为什么值得关注：</b>巨头在算力和现金流上打得极其惨烈，一边互指争议一边照常签长期合同，高额烧钱最终总会传导到定价、上市压力和变现收紧上。</p>
+  <div class="triad">
+    <div><b>为什么推给你：</b>帮你在商业策略判断上保持清醒：别把单一巨头的高价补贴当成永久常态。</div>
+    <div><b>对你的价值：</b>云端模型烧钱越凶，长期来看越印证「多模型切换＋本地常驻记忆」避免被单家提价绑定。</div>
+    <div><b>建议：</b>给客户做三年期 AI 预算测算时，预留「API 单价波动或方案迁移」缓冲空间。</div>
+  </div>
+  <div class="src">来源：<a href="https://www.ithome.com/1/050/634.htm" target="_blank">IT之家</a> · <a href="https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/" target="_blank">24/7 Wall St.（转述 FT）</a></div>
+</div>
+
+<div class="section-title">海外众筹固定追踪（AI NAS 与记忆主机）</div>
+
+<div class="story new-comp">
+  <div class="story-head"><h2>XAIStack Late Pledge 稳步走高，留言正式破百（98→103）</h2></div>
+  <div class="meta"><span class="tag alert">固定跟踪 · 留言破百</span><span>2027-01-01 10:02 快照</span></div>
+  <p class="fact">模块化工作站级 AI NAS <b>XAIStack</b>（Late Pledge）支持人数由 207 人增至 <b>208 人（+1）</b>，金额增至 <b>HK$ 3,474,763（USD $443,082，较 HK$ 3,449,434 增 +HK$ 25,329，完成度 4455%）</b>，更新维持 #21，社区留言由 98 条升至 <b>103 条（+5，正式破百）</b>。</p>
+  <div class="rel"><b>跟踪研判：</b>高客单模块化 AI NAS 结筹后仍能维持稳定尾程转化与密集问答，说明极客用户对「可扩展本地算力＋大存储」的真实付费意愿仍在。</div>
+  <div class="src">项目页：<a href="https://www.kickstarter.com/projects/xaistack/xaistack" target="_blank">Kickstarter · XAIStack</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><h2>LATICX X4 仍处预热态（Launching soon）＋PlugMate Pro 维持 12-31 公开基线</h2></div>
+  <div class="meta"><span class="tag track">固定跟踪 · 重点盯防</span><span>2027-01-01 列表确认 / 12-31 基线</span></div>
+  <p class="fact">Kickstarter「AI NAS」最新列表显示当前仍只有 2 个在列项目：预热中 1 个（<b>LATICX X4 NAS Series: The New Era of Local Agentic AI</b>，香港九龙团队，标语直写「本地优先存储＋AI 助手＋个人知识库」，Launching soon）和晚鸟 1 个（XAIStack），较昨日无新增入场竞品。隐私小硬件 <b>PlugMate Pro</b> 沿用 12-31 公开基线：<b>305 人 / USD $80,076 / #6 / 留言 23</b>（按原定截止日 2027-01-03 计仅余约 2 天）。</p>
+  <div class="rel"><b>跟踪研判：</b>2027 年 1 月头号盯防对象仍是 LATICX X4 何时正式开售与定价区间，以及 PlugMate Pro 结筹终值。</div>
+  <div class="src">项目页：<a href="https://www.kickstarter.com/projects/laticx/laticx-x4-nas-series-the-new-era-of-local-agentic-ai" target="_blank">LATICX X4</a> · <a href="https://www.kickstarter.com/projects/trustkernel/trustkernel-plugmate-pro-your-thumb-sized-privacy-computer" target="_blank">PlugMate Pro</a> · <a href="https://www.kickstarter.com/discover/advanced?term=AI+NAS&amp;sort=newest" target="_blank">Kickstarter AI NAS 列表</a></div>
+</div>
+
+<div class="story">
+  <div class="story-head"><h2>其余锚点持平：Presence 350 人、Rorolee 593 人、StationPC 85 人、AutoPhoneAgent 未上线</h2></div>
+  <div class="meta"><span class="tag track">固定跟踪</span><span>2027-01-01 快照 / 12-31 基线</span></div>
+  <p class="fact"><b>Presence</b>（Late Pledge）：350 人 / €77,341 / 更新 #117 / 留言 385（Last updated Dec 30，持平）；<b>StationPC DA400</b>（已结筹）：85 人 / HK$ 421,839 / #8 / 留言 50（Last updated Dec 4，持平）；<b>HomeAI Max+</b>（已取消）：118 人 / USD $181,696（汇率微动）/ #11 / 留言 219（持平）；<b>Rorolee</b>（Late Pledge，沿用 12-31 基线）：593 人 / HK$ 604,224（USD $77,061）/ #3 / 留言 360；<b>AutoPhoneAgent</b> 官网仍停在 2026-11-20 预告页（$99/$149，未上线）。</p>
+  <div class="src">项目页：<a href="https://www.kickstarter.com/projects/reccomnetwork/blacknode-presence" target="_blank">Presence</a> · <a href="https://www.kickstarter.com/projects/deotaland/rorolee-pocket-ai-agent" target="_blank">Rorolee</a> · <a href="https://www.kickstarter.com/projects/stationpc/stationpc-da400-ai-nas" target="_blank">StationPC DA400</a> · <a href="https://www.kickstarter.com/projects/egluk/homeai-the-private-ai-supercomputer-for-your-home" target="_blank">HomeAI Max+</a> · <a href="https://autophoneagent.com/zh/blog/kickstarter.html" target="_blank">AutoPhoneAgent</a></div>
+</div>
+
+<div class="section-title">顺带澄清（防误传与待核实）</div>
+<div class="clarify"><ul>
+  <li>关于 <code>ZeroLattice</code>（宣称单张 32GB RTX 5090 跑 95B MoE 达 333 tok/s、2M 上下文）：均为作者自述，仓库关注度很低且尚无第三方复现，暂勿作为硬件选型依据。</li>
+  <li>关于「多家前沿编程客户端退出分析后仍带稳定 ID」（<code>awfulaitools.com</code>，HN 438 分）与「Opus 5.5 激进查许可证改规则」（HN 265 分）：均为个人实测或社区用户自述，未附厂商回应，引用时须注明边界。</li>
+  <li>关于小红书提到的极空间 Z4Air 千元四盘位卖点与可录音智能戒指（4.5g 开放 SDK）：均为推广口径；<code>gstack</code>/<code>claude-mem</code>/<code>mem0</code> 等星数周报及柏林工大故障注入论文转述尚未逐一回原始仓库/论文核验。</li>
+  <li>关于 <code>unkernel</code>（Simon Willison 推荐，用 WebAssembly 跑真实 Linux 7.x 内核）：适合关注其作为本地低开销沙箱的潜力，但属极早期项目；另提醒加州 AB 1609（客服须披露 AI 身份并 15 分钟内可转真人）今日（2027-01-01）正式生效，前期已报不再重复单列。</li>
+</ul></div>
+
+<footer>AI 资讯精选日报 · 2027-01-01 · 仅供内部阅读与决策参考</footer>
+</div>
+</body>
+</html>
